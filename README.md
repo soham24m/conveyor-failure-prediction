@@ -22,7 +22,7 @@ If that archive is unavailable, place the extracted 2nd_test directory at the pa
 
 ## Method details
 
-Per file, the scripts compute RMS, absolute peak, Pearson kurtosis, crest factor, skewness, and squared envelope-spectrum energy within ±5 Hz of 236 Hz after a 3rd-order 156–316 Hz Butterworth band-pass. IsolationForest is fit only on the initial 14% and higher anomaly scores mean more anomalous. The threshold is training mean plus three population standard deviations. Three consecutive above-threshold files trigger an alarm. RMS uses the same threshold rule. A lead time is measured from the first alarm file to the final file, at ten-minute intervals.
+Per file, the scripts compute RMS, absolute peak, Pearson kurtosis, crest factor, skewness, and squared envelope-spectrum energy within ±5 Hz of 236 Hz after a 3rd-order 2.5–5 kHz Butterworth resonance band-pass. The simulator's periodic knocks excite a damped 4 kHz ring-down, whose envelope repeats at 236 Hz. IsolationForest is fit only on the initial 14% and higher anomaly scores mean more anomalous. The threshold is training mean plus three population standard deviations. Three consecutive above-threshold files trigger an alarm. RMS uses the same threshold rule. A lead time is measured from the first alarm file to the final file, at ten-minute intervals.
 
 ## Outputs
 
@@ -31,3 +31,15 @@ Per file, the scripts compute RMS, absolute peak, Pearson kurtosis, crest factor
 - `results/day4_config.json`: simulation settings and seeds.
 - `figures/day4_rms_and_iforest.png`: first baseline run RMS and five-feature IsolationForest score.
 - `results/ims_results.csv`, `results/ims_features.csv`, `results/ims_config.json`, `figures/ims_baseline.png`: created only after IMS data is supplied.
+
+## Proof the simulation is real
+
+The saved run 1 signals, per-file feature and score table, data checks, plots, animation, and browser viewer are in `data/sim/`, `results/day4_data_check.md`, `figures/proof/`, and `docs/proof.html`. Regenerate the run 1 proof artifacts from the simulator with:
+
+```bash
+python3 src/create_day4_proof.py
+```
+
+Regenerate the ten-run result tables and the Day 4 overview figure with `python3 src/sim_experiment.py` first. Open `docs/proof.html` in a browser to view the proof page.
+
+View the generated proof page: [docs/proof.html](docs/proof.html).

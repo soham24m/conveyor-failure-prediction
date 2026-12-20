@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 4 Simulation Proof</title>
+  <style>
+    body{font:16px/1.5 system-ui,sans-serif;max-width:1100px;margin:2rem auto;padding:0 1rem;color:#18212b}
+    h1,h2{line-height:1.2} table{border-collapse:collapse;width:100%;margin:1rem 0 2rem}th,td{border:1px solid #ccd3db;padding:.55rem;text-align:left}th{background:#eef2f6}
+    figure{margin:1.5rem 0 2.5rem}img{display:block;max-width:100%;height:auto;border:1px solid #d5dbe2}figcaption{margin-top:.5rem}code{background:#f1f3f5;padding:.1rem .25rem}
+  </style>
+</head>
+<body>
+  <h1>Day 4 simulation proof</h1>
+  <p>Every plot and data file on this page was generated from <code>src/sim_experiment.py</code> using run 1 seed 2024. The model score is the IsolationForest fit to the saved run 1 features.</p>
+  <h2>Saved data check</h2>
+  <table>
+    <thead><tr><th>Check</th><th>Value</th></tr></thead>
+    <tbody>
+      <tr><td>Signal array shape</td><td>(600, 10000), files × samples</td></tr>
+      <tr><td>Signal archive size</td><td>22,209,335 bytes (21.18 MiB)</td></tr>
+      <tr><td>Sampling rate / duration</td><td>20,000 Hz / 0.5 s per file</td></tr>
+      <tr><td>Files / fault start</td><td>600 / file index 350</td></tr>
+      <tr><td>Training file indices / rows</td><td>0–83 inclusive / 84 rows</td></tr>
+      <tr><td>Post-fault rows included in training</td><td>No</td></tr>
+      <tr><td>Seed</td><td>2024</td></tr>
+      <tr><td>First six-feature alarm</td><td>File 501</td></tr>
+    </tbody>
+  </table>
+  <figure><img src="../figures/proof/01_raw_waveform.png" alt="Healthy and late-fault saved simulated waveform"><figcaption>The file 580 waveform shows larger periodic knocks than healthy file 50.</figcaption></figure>
+  <figure><img src="../figures/proof/02_spectrum.png" alt="FFT spectra with shaft and fault frequencies marked"><figcaption>The FFT compares both stored signals and marks the 33.3 Hz shaft and 236 Hz fault frequencies.</figcaption></figure>
+  <figure><img src="../figures/proof/03_envelope_spectrum.png" alt="Hilbert envelope spectra around the 236 Hz target"><figcaption>Look for the stronger envelope-spectrum component near the marked 236 Hz target in file 580.</figcaption></figure>
+  <figure><img src="../figures/proof/04_waterfall.png" alt="File by envelope frequency amplitude heatmap"><figcaption>The envelope heatmap shows the 236 Hz component growing after the fault start at file 350.</figcaption></figure>
+  <figure><img src="../figures/proof/05_feature_trends.png" alt="Four feature trends over files"><figcaption>The green band marks the 84 training files; the dashed line marks fault start.</figcaption></figure>
+  <figure><img src="../figures/proof/06_model_used_this_data.png" alt="IsolationForest score, training set, threshold and alarm"><figcaption>The score and first alarm come from the fitted model trained on the saved run 1 features.</figcaption></figure>
+  <figure><img src="../figures/proof/07_ten_runs.png" alt="Lead times for each run and method"><figcaption>Each run has one bar per method when that method produced an alarm; missing bars indicate no alarm.</figcaption></figure>
+  <figure><img src="../figures/proof/signal_growth.gif" alt="Animation of saved signal waveform and envelope spectrum across files"><figcaption>The animation steps through 100 file indices from the saved run 1 waveform and its envelope spectrum.</figcaption></figure>
+</body>
+</html>

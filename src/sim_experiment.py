@@ -28,7 +28,9 @@ def make_signal(rng: np.random.Generator, index: int, noise_scale: float = 1.0,
     x = noise_scale * rng.normal(0, 0.20, n) + load * 0.35 * np.sin(2*np.pi*33.333*t)
     # Impacts recur at the specified BPFO; amplitude ramps after fault initiation.
     phase = (t * 236.0) % 1.0
-    knock = np.exp(-phase * 80.0)
+    # Periodic bearing impacts excite a damped 4 kHz resonance. The envelope
+    # of this ring-down repeats at the 236 Hz outer-race fault frequency.
+    knock = np.exp(-phase * 60.0) * np.sin(2*np.pi*4000.0*t)
     growth = max(0, index - fault_start + 1) / max(1, FILES - fault_start)
     x += (0.015 + 0.95 * growth) * knock
     return x
@@ -42,8 +44,8 @@ def run(seed: int, noise_scale: float = 1.0, fault_hz: float = 236.0,
     for i in range(FILES):
         x = make_signal(rng, i, noise_scale, fault_start)
         fs.append(features(x, FS, fault_hz))
-        if retain_signals and seed == 2024:
-            sigs.append((float(np.sqrt(np.mean(x*x))),))
+        if retain_signals:
+            sigs.append(x.astype(np.float32))
     f = np.asarray(fs)
     train_n = TRAIN_N
     train = np.arange(train_n)
@@ -66,7 +68,7 @@ def run(seed: int, noise_scale: float = 1.0, fault_hz: float = 236.0,
         out.append({"seed": seed, "scenario": "baseline", "method": name,
                     "alarm_file_index": alarm, "lead_time_hours": lead,
                     "detected": alarm is not None, "false_warning_before_fault": false})
-    return f, predictions, out
+    return f, predictions, out, (np.stack(sigs) if retain_signals else None)
 
 
 def summarize(rows: list[dict], scenario: str) -> list[dict]:
@@ -90,7 +92,7 @@ def main():
     for scenario, noise, hz, contam in scenarios:
         rows=[]
         for seed in range(10):
-            f,pred,r=run(2024+seed,noise,hz,contam)
+            f,pred,r,_=run(2024+seed,noise,hz,contam)
             for row in r: row["scenario"]=scenario
             rows.extend(r)
             if scenario=="baseline":

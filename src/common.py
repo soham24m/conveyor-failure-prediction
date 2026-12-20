@@ -13,7 +13,9 @@ def features(x: np.ndarray, fs: float, fault_hz: float = 236.0) -> np.ndarray:
     time = [rms, peak, float(kurtosis(x, fisher=False, bias=False)),
             peak / max(rms, np.finfo(float).tiny), float(skew(x, bias=False))]
     # A modest resonance band around the impacts, followed by envelope spectrum.
-    lo, hi = max(10.0, fault_hz - 80.0), min(fs * 0.48, fault_hz + 80.0)
+    # Simulated impacts excite a 4 kHz structural resonance. Demodulate this
+    # band to recover the 236 Hz impact repetition in the Hilbert envelope.
+    lo, hi = 2500.0, min(fs * 0.48, 5000.0)
     sos = butter(3, [lo, hi], btype="bandpass", fs=fs, output="sos")
     env = np.abs(hilbert(sosfiltfilt(sos, x)))
     spec = np.abs(np.fft.rfft(env - env.mean())) ** 2
