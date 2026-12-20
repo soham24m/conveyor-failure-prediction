@@ -1,0 +1,20 @@
+{
+  "fs_hz": 20000,
+  "file_seconds": 0.5,
+  "files": 600,
+  "interval_minutes": 10,
+  "fault_start_file": 350,
+  "train_files": 84,
+  "seeds": [
+    2024,
+    2025,
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033
+  ]
+}

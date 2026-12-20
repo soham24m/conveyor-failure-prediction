@@ -1,0 +1,1 @@
+Place the extracted NASA IMS `2nd_test` directory here. The expected layout is `data/ims/2nd_test/<timestamp-named files>`. Dataset download and extraction instructions are in the project README. Raw archive data are not committed.
