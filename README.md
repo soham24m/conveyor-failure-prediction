@@ -1,45 +1,61 @@
-# Conveyor bearing failure prediction baseline
+# Industrial Physical AI: bearing failure prediction
 
-Python implementation of the Day 4 synthetic cold-start experiment and Day 5 IMS bearing baseline. Synthetic data and any real data are saved separately. The scripts use fixed seeds and write machine-readable results below `results/`.
+This repository contains an earlier Day 4/5 synthetic experiment and a new,
+teaching-oriented bearing pipeline. The new pipeline extracts eleven vibration
+features, fits baseline-only anomaly detectors, applies a five-snapshot alarm
+rule, and includes a simple RUL extrapolation. `SIMULATED` results come from
+the included generator. Results from IMS measurements must be labelled `REAL`.
+No real IMS dataset is currently present in this checkout.
 
-## Setup and commands
+## Setup and run
 
-From this folder, with Python 3.10 or newer:
+Use Python 3.10 or newer:
 
 ```bash
 python3 -m pip install -r requirements.txt
-python3 src/sim_experiment.py
-python3 src/ims_baseline.py
+python3 -m pytest -q
+python3 scripts/run_simulated.py
 ```
 
-The Day 4 run extracted features from 6,000 half-second signals and fit the models for the baseline and four stress scenarios in 42.80 seconds on the implementation machine (Python 3.14, Apple Silicon). Runtime varies by CPU. Day 5 needs the IMS archive placed as described below.
+For the earlier experiments, run `python3 src/sim_experiment.py` and (after
+placing the IMS data) `python3 src/ims_baseline.py`. Those older scripts use a
+different six-feature model and three-check alarm. Their previously recorded
+numbers do not reproduce the new method.
 
-## IMS data setup
+## Data
 
-Download `IMS.zip` from the [NASA IMS Bearings dataset page](https://data.nasa.gov/dataset/ims-bearings) (the resource is labelled `IMS.zip`; NASA also lists the historical mirror at [NASA PCoE data repository](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/)). Extract it and copy the directory named `2nd_test` under `data/ims/`, so individual timestamp-named text files are at `data/ims/2nd_test/<timestamp>`. Do not rename or reformat the files. The loader reads the first numeric column, corresponding to bearing 1.
-
-If that archive is unavailable, place the extracted 2nd_test directory at the path above. `python3 src/ims_baseline.py` will report the missing path and exit without producing fabricated real-data results.
-
-## Method details
-
-Per file, the scripts compute RMS, absolute peak, Pearson kurtosis, crest factor, skewness, and squared envelope-spectrum energy within ±5 Hz of 236 Hz after a 3rd-order 2.5–5 kHz Butterworth resonance band-pass. The simulator's periodic knocks excite a damped 4 kHz ring-down, whose envelope repeats at 236 Hz. IsolationForest is fit only on the initial 14% and higher anomaly scores mean more anomalous. The threshold is training mean plus three population standard deviations. Three consecutive above-threshold files trigger an alarm. RMS uses the same threshold rule. A lead time is measured from the first alarm file to the final file, at ten-minute intervals.
-
-## Outputs
-
-- `results/day4_results.csv`: mean and sample SD lead time, detected runs, and pre-fault false warnings by scenario and method.
-- `results/day4_run_details.csv`: per-seed Day 4 outcomes.
-- `results/day4_config.json`: simulation settings and seeds.
-- `figures/day4_rms_and_iforest.png`: first baseline run RMS and five-feature IsolationForest score.
-- `results/ims_results.csv`, `results/ims_features.csv`, `results/ims_config.json`, `figures/ims_baseline.png`: created only after IMS data is supplied.
-
-## Proof the simulation is real
-
-The saved run 1 signals, per-file feature and score table, data checks, plots, animation, and browser viewer are in `data/sim/`, `results/day4_data_check.md`, `figures/proof/`, and `docs/proof.html`. Regenerate the run 1 proof artifacts from the simulator with:
+Put extracted timestamp-named IMS files in `data/ims/1st_test`, `2nd_test`,
+and `4th_test`. The `4th_test` folder is the 3rd test in the project brief.
+See [data/README.md](data/README.md). Raw data are git-ignored. To inspect file
+counts, channel counts, timestamps, gaps, and malformed files, run:
 
 ```bash
-python3 src/create_day4_proof.py
+python3 scripts/inspect_ims.py
 ```
 
-Regenerate the ten-run result tables and the Day 4 overview figure with `python3 src/sim_experiment.py` first. Open `docs/proof.html` in a browser to view the proof page.
+For the NASA archive download, see the [NASA IMS dataset page](https://data.nasa.gov/dataset/ims-bearings).
 
-View the generated proof page: [docs/proof.html](docs/proof.html).
+## Method
+
+Each file is expected to contain 20,480 rows and four or eight tab-separated
+channels, sampled at 20 kHz. The configured bearing frequencies are shaft
+33.3 Hz, BPFO 236.4 Hz, BPFI 296.9 Hz, BSF 139.9 Hz, and FTF 14.8 Hz. The
+features are RMS, absolute peak, kurtosis, skewness, crest factor, log RMS in
+0–1, 1–3, 3–6, and 6–10 kHz, plus envelope-spectrum peak-to-median ratios over
+1–3× BPFO and 1–3× BPFI. Mahalanobis uses the first nine features after
+standardization with Ledoit-Wolf covariance. The envelope features are left
+out of that general novelty distance because they are targeted defect
+indicators and could otherwise be counted twice. The baseline is the initial
+10%, 15%, 20%, 30%, or 40% of the run; threshold is baseline mean plus three
+standard deviations; five consecutive exceedances trigger an alarm.
+
+RUL is an exploratory straight-line projection of the smoothed anomaly score
+to a failure score taken from a reference run. Real fault onset is unknown in
+IMS, and a reference score level does not make the estimate ground truth.
+
+## Previous saved work
+
+The prior synthetic run and its plots remain under `results/day4_*.csv`,
+`figures/`, `docs/proof.html`, and `reports/Day4_Day5_Report.md`. The saved
+simulation is synthetic, not real-machine evidence. See
+[docs/EXPLAINED.md](docs/EXPLAINED.md) for a file-by-file guide.

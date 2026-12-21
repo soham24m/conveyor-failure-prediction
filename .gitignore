@@ -1,4 +1,7 @@
 __pycache__/
 *.py[cod]
+.pytest_cache/
+data/ims/
+results/real/*
+!results/real/.gitkeep
 results/mplconfig/
-data/ims/2nd_test/
