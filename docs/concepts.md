@@ -70,3 +70,9 @@ parallel models or an ensemble.
 
 Whether the IMS bearings are coupled enough to justify a multi-agent system
 was **not tested** in this project; it remains an open question.
+
+The follow-up channel-agent prototype ranks the strongest active channel on
+the available four-column run, but has no fault-source labels and does not
+verify the columns' physical bearing mapping. Its leakage sweep is synthetic;
+it tests a stated score-mixing assumption and is not a measurement of IMS
+coupling.

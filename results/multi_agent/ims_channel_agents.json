@@ -1,0 +1,35 @@
+{
+  "data_note": "One IMS run; four columns are called channels because physical bearing mapping and fault labels are not verified here.",
+  "valid_snapshots": 967,
+  "baseline_snapshots": 135,
+  "independent_agents": [
+    {
+      "channel": "channel_1",
+      "first_alarm_index": 532,
+      "first_alarm_timestamp": "2004.02.16.03.12.39",
+      "valid_snapshots": 967
+    },
+    {
+      "channel": "channel_2",
+      "first_alarm_index": 775,
+      "first_alarm_timestamp": "2004.02.17.19.42.39",
+      "valid_snapshots": 967
+    },
+    {
+      "channel": "channel_3",
+      "first_alarm_index": 891,
+      "first_alarm_timestamp": "2004.02.18.15.02.39",
+      "valid_snapshots": 967
+    },
+    {
+      "channel": "channel_4",
+      "first_alarm_index": 655,
+      "first_alarm_timestamp": "2004.02.16.23.42.39",
+      "valid_snapshots": 967
+    }
+  ],
+  "coordinator_candidate_counts": {
+    "channel_1": 435
+  },
+  "coordinator_note": "Candidate ranking only; no ground-truth fault-source labels are available."
+}

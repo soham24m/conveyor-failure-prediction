@@ -136,3 +136,39 @@ The bearing life utility defaults to p=10/3 for the IMS double-row roller
 bearing. Observed revolutions are calculated from valid snapshots, 10 minutes
 per snapshot, and the 2000 rpm experiment speed. See [docs/concepts.md](docs/concepts.md)
 for the concept notes and model distinctions.
+
+## Multi-agent prototype
+
+Run the small channel-agent and coordinator demo with:
+
+```bash
+python3 scripts/run_multi_agent_demo.py
+```
+
+Each sample agent monitors one of the four numeric IMS channels. It uses the
+first 135 RMS values as its baseline and raises a local alarm after three
+consecutive scores exceed three baseline standard deviations. The coordinator
+receives those channel scores and, once agents alert, reports the highest-score
+channel as a **candidate source**. This ranking is not a verified diagnosis.
+
+On the available IMS run, independent channel alarms began at snapshot 532 for
+channel 1, 775 for channel 2, 891 for channel 3, and 655 for channel 4. The
+coordinator selected channel 1 as its candidate on 435 snapshots with at least
+one active alert. The data have no fault-source labels, and the mapping from
+these four columns to physical bearings has not been verified here, so these
+observations do not establish which bearing caused the vibration.
+
+The same script runs 100 repeat simulations at each assumed neighbor-leakage
+level from 0.0 to 0.9. A single known fault is injected into simulated channel
+2. At leakage 0.2, independent agents raised an average of 0.55 false channel
+alerts (out of the other three channels); the coordinator ranked the injected
+channel first in 100% of post-fault snapshots. At leakage 0.6, independent
+agents averaged 3.00 alerted channels, including 2.00 false channels, while
+the coordinator again ranked the injected source first in 100% of snapshots.
+These results describe the declared synthetic score-leakage setup only. They
+do not measure coupling on the IMS rig.
+
+The outputs are [results/multi_agent/ims_channel_agents.json](results/multi_agent/ims_channel_agents.json)
+and [results/multi_agent/synthetic_leakage_sweep.csv](results/multi_agent/synthetic_leakage_sweep.csv).
+The leakage levels, threshold, noise, topology, and trial count are named in
+the simulation code so the assumptions can be changed and rerun.

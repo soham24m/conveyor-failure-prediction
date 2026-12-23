@@ -1,0 +1,11 @@
+coupling,mean_independent_alerted_channels,mean_independent_false_alert_channels,coordinator_source_accuracy,trials,assumption
+0.0,1.0,0.0,1.0,100,synthetic neighbor score leakage; not measured IMS coupling
+0.1,1.0,0.0,1.0,100,synthetic neighbor score leakage; not measured IMS coupling
+0.2,1.55,0.55,1.0,100,synthetic neighbor score leakage; not measured IMS coupling
+0.3,2.22,1.22,1.0,100,synthetic neighbor score leakage; not measured IMS coupling
+0.4,2.63,1.63,1.0,100,synthetic neighbor score leakage; not measured IMS coupling
+0.5,2.98,1.98,1.0,100,synthetic neighbor score leakage; not measured IMS coupling
+0.6,3.0,2.0,1.0,100,synthetic neighbor score leakage; not measured IMS coupling
+0.7,3.0,2.0,1.0,100,synthetic neighbor score leakage; not measured IMS coupling
+0.8,3.0,2.0,1.0,100,synthetic neighbor score leakage; not measured IMS coupling
+0.9,3.0,2.0,0.9986250000000001,100,synthetic neighbor score leakage; not measured IMS coupling
