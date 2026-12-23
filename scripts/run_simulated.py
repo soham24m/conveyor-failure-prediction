@@ -3,15 +3,13 @@ from pathlib import Path
 import json
 import sys
 
-import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from src.data.simulator import simulate_run
-from src.features.bearing import FEATURE_NAMES, feature_matrix
+from src.features.bearing import feature_matrix
 from src.detection.models import MahalanobisDetector, alarm_index, baseline_threshold
-from src.rul.estimate import estimate_rul
 
 
 def main():

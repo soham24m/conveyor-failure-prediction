@@ -1,0 +1,29 @@
+{
+  "valid_snapshots": 967,
+  "baseline_snapshots": 135,
+  "ewma_alpha": 0.15,
+  "interval_hours": 0.16666666666666666,
+  "hi_detector": "six-feature IsolationForest; fitted on first 135 snapshots",
+  "hi_transform": "baseline-standardized score -> softplus -> log10 -> EWMA(alpha=0.15)",
+  "failure_level_proxy": 0.6802839118311463,
+  "failure_level_note": "Median of final 10 valid HI values; end-of-record proxy, not confirmed failure level.",
+  "onsets": {
+    "iforest_6": 627,
+    "rms": 532,
+    "iforest_5": 647
+  },
+  "cutoffs": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "extrapolation_horizon_multiplier": 2.0,
+  "notes": [
+    "Single IMS run and single bearing.",
+    "Dataset is incomplete and has one excluded truncated snapshot.",
+    "T_act and T_hat are relative hours since selected alarm onset.",
+    "No verified failure timestamp; errors compare forecasts with an end-of-record proxy crossing.",
+    "Cutoffs at or after T_act are retrospective fit diagnostics, not prospective forecasts.",
+    "Exponential growth is a physics-motivated assumption, not a PINN."
+  ]
+}

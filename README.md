@@ -5,7 +5,9 @@ teaching-oriented bearing pipeline. The new pipeline extracts eleven vibration
 features, fits baseline-only anomaly detectors, applies a five-snapshot alarm
 rule, and includes a simple RUL extrapolation. `SIMULATED` results come from
 the included generator. Results from IMS measurements must be labelled `REAL`.
-No real IMS dataset is currently present in this checkout.
+The Kaggle mirror yielded 968 `2nd_test` files before the download ran out of
+disk space. One was truncated, so the baseline uses 967 valid files out of the
+984 expected. The data are under the git-ignored `data/ims/2nd_test/`.
 
 ## Setup and run
 
@@ -33,7 +35,7 @@ counts, channel counts, timestamps, gaps, and malformed files, run:
 python3 scripts/inspect_ims.py
 ```
 
-For the NASA archive download, see the [NASA IMS dataset page](https://data.nasa.gov/dataset/ims-bearings).
+This checkout's data came from the [Kaggle bearing-dataset mirror](https://www.kaggle.com/datasets/vinayak123tyagi/bearing-dataset), which redistributes the NASA/IMS run. The original source is the [NASA IMS dataset page](https://data.nasa.gov/dataset/ims-bearings). The Kaggle archive is large and needs several gigabytes of free space to download and extract.
 
 ## Method
 
@@ -59,3 +61,78 @@ The prior synthetic run and its plots remain under `results/day4_*.csv`,
 `figures/`, `docs/proof.html`, and `reports/Day4_Day5_Report.md`. The saved
 simulation is synthetic, not real-machine evidence. See
 [docs/EXPLAINED.md](docs/EXPLAINED.md) for a file-by-file guide.
+
+## Day 9: physics-based degradation model and bearing life
+
+The Day 9 health index reuses the six-feature IsolationForest score, standardizes
+it using only the first 135 snapshots, applies a positive softplus mapping,
+log10-transforms it, and smooths it with EWMA alpha 0.15. The monotone
+exponential model is physics-motivated by accelerating damage growth; it is not
+a PINN. Both linear and exponential fits use only post-onset observations up to
+each prospective cutoff. Onset sensitivity uses the `iforest_6` alarm at 627,
+RMS at 532, and `iforest_5` at 647.
+
+Run the analysis and life report with:
+
+```bash
+python3 scripts/run_degradation.py
+python3 scripts/bearing_life_report.py
+```
+
+The second command reports revolutions observed and computes ISO 281 L10 only
+when both `--C` and `--P` are supplied. No ZA-2115 load rating is assumed.
+
+### Prospective fit results
+
+Times are hours since each onset. `T_act` is the first measured crossing of
+`L_f`; `error_h = T_hat - T_act`. Held-out RMSE is in health-index units.
+`L_f` is the median of the last 10 valid HI values.
+Only the RMS-onset 25% cutoff occurs before its observed proxy crossing. The
+other cutoff rows are retrospective fit diagnostics because `T_act` already
+occurred by the training cutoff; their errors should not be read as prospective
+forecast performance.
+
+| Onset | Cutoff | Model | T_hat (h) | T_act (h) | Error (h) | Held-out RMSE |
+|---|---:|---|---:|---:|---:|---:|
+| iforest_6 (627) | 25% | Linear | 12.166 | 12.500 | -0.334 | 0.434 |
+| iforest_6 (627) | 25% | Exponential | 12.166 | 12.500 | -0.334 | 0.434 |
+| iforest_6 (627) | 50% | Linear | 18.076 | 12.500 | 5.576 | 0.172 |
+| iforest_6 (627) | 50% | Exponential | 18.076 | 12.500 | 5.576 | 0.172 |
+| iforest_6 (627) | 75% | Linear | 25.076 | 12.500 | 12.576 | 0.079 |
+| iforest_6 (627) | 75% | Exponential | 25.076 | 12.500 | 12.576 | 0.079 |
+| rms (532) | 25% | Linear | 26.549 | 28.333 | -1.785 | 0.480 |
+| rms (532) | 25% | Exponential | 26.544 | 28.333 | -1.789 | 0.480 |
+| rms (532) | 50% | Linear | 28.724 | 28.333 | 0.391 | 0.480 |
+| rms (532) | 50% | Exponential | 28.724 | 28.333 | 0.391 | 0.480 |
+| rms (532) | 75% | Linear | 39.822 | 28.333 | 11.488 | 0.216 |
+| rms (532) | 75% | Exponential | 39.822 | 28.333 | 11.489 | 0.216 |
+| iforest_5 (647) | 25% | Linear | 8.943 | 9.167 | -0.224 | 0.387 |
+| iforest_5 (647) | 25% | Exponential | 9.041 | 9.167 | -0.126 | 0.606 |
+| iforest_5 (647) | 50% | Linear | 17.325 | 9.167 | 8.158 | 0.055 |
+| iforest_5 (647) | 50% | Exponential | 17.325 | 9.167 | 8.158 | 0.055 |
+| iforest_5 (647) | 75% | Linear | 19.426 | 9.167 | 10.259 | 0.053 |
+| iforest_5 (647) | 75% | Exponential | 19.426 | 9.167 | 10.260 | 0.053 |
+
+See [results/ims_degradation.csv](results/ims_degradation.csv) for all 18
+onset/cutoff/model combinations and [results/ims_degradation.json](results/ims_degradation.json)
+for configuration and interpretation notes. The figure is
+[figures/ims_degradation_fit.png](figures/ims_degradation_fit.png).
+
+**Figure caption:** L_f is the end-of-record level of an incomplete run, not a
+confirmed failure level.
+
+### Limitations
+
+- This is one incomplete run of one bearing; do not generalize its results.
+- There is no verified failure time. `T_act` is an observed crossing of a
+  proxy level, not actual failure time, and forecast errors are relative to it.
+- `L_f` is the end-of-record proxy, not a confirmed failure level.
+- Exponential growth is a physics-motivated assumption and may not describe
+  this bearing's degradation.
+- Only 967 valid snapshots were analyzed; 17 expected snapshots are missing or
+  unusable.
+
+The bearing life utility defaults to p=10/3 for the IMS double-row roller
+bearing. Observed revolutions are calculated from valid snapshots, 10 minutes
+per snapshot, and the 2000 rpm experiment speed. See [docs/concepts.md](docs/concepts.md)
+for the concept notes and model distinctions.

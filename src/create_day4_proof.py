@@ -1,8 +1,6 @@
 """Save and visualize real output from the Day 4 simulator (seed 2024)."""
 from __future__ import annotations
 
-import csv
-import sys
 from pathlib import Path
 
 import matplotlib
@@ -14,7 +12,7 @@ import pandas as pd
 from scipy.signal import butter, hilbert, sosfiltfilt
 from sklearn.ensemble import IsolationForest
 
-from sim_experiment import FILES, FS, FAULT, INTERVAL_H, TRAIN_N, run
+from sim_experiment import FILES, FS, FAULT, TRAIN_N, run
 from common import features as extract_features, first_consecutive
 
 ROOT=Path(__file__).resolve().parents[1]
