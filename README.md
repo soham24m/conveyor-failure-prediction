@@ -172,3 +172,60 @@ The outputs are [results/multi_agent/ims_channel_agents.json](results/multi_agen
 and [results/multi_agent/synthetic_leakage_sweep.csv](results/multi_agent/synthetic_leakage_sweep.csv).
 The leakage levels, threshold, noise, topology, and trial count are named in
 the simulation code so the assumptions can be changed and rerun.
+
+## Digital twin of a running bearing (simulated)
+
+This is a software bearing that produces vibration chunks while it runs. A
+local Python generator passes timestamped chunks to a twin object; the twin
+updates its estimated condition after each chunk. This is a simulated data
+stream, not a network connection or real bearing data.
+
+```text
+Machine -> stream -> Twin -> current condition
+```
+
+The demo runs a 30-minute simulated timeline with impact, lubrication loss,
+overload, intermittent race fault, and progressive degradation. It also runs
+20 repeat simulations for each event kind. Fault waveforms, durations, severities,
+speed ramp, CUSUM limits, and progressive trend durations are assumptions with
+named parameters in `src/twin/` and `scripts/run_twin_demo.py`.
+
+Run it with:
+
+```bash
+python3 scripts/run_twin_demo.py
+```
+
+### Batch results
+
+Detection delay is seconds from the injected event start to the first twin
+transient/progressive state. False alarms are distinct alarm episodes on the
+60-second healthy lead-in, expressed per hour. Correct class compares the twin
+state with transient versus progressive ground truth in this simulation.
+
+| Simulated kind | Runs | Detection rate | Mean delay (s) | False alarms / healthy hour | Class correct rate |
+|---|---:|---:|---:|---:|---:|
+| impact | 20 | 100% | 0.00 | 21.00 | 100% |
+| lubrication_loss | 20 | 100% | 0.00 | 0.00 | 100% |
+| overload | 20 | 100% | 0.00 | 0.00 | 100% |
+| intermittent_race_fault | 20 | 100% | 0.00 | 0.00 | 100% |
+| progressive_fault | 20 | 100% | 140.25 | 0.00 | 100% |
+
+Figures: [SIMULATED twin timeline](figures/twin_timeline.png) and
+[SIMULATED event-class confusion](figures/twin_confusion.png). Ground truth,
+state-change log, detailed trace, and metrics are under `results/twin/`.
+
+### Limitations
+
+- SIMULATED only; no transient-fault recordings from a real bearing were used.
+- Fault shapes, speeds, loads, severity, and durations are assumed signal-level
+  models, not measured parameters for the IMS rig.
+- State rules use simple thresholds and CUSUM, so apparent 100% detection in
+  these runs is not evidence of real-machine performance. The impact healthy
+  lead-in had 21 alarm episodes per hour after scaling its short 60-second
+  observation, which is a clear false-alarm weakness.
+- This is a signal-level model, not finite-element or geometry-resolved physics.
+- A 20,480-sample payload is sent once per simulated second (about 1.024 s of
+  samples at 20 kHz); timestamps represent gateway message time.
+- Default dropout probability is zero; dropout behavior is configurable and
+  tested separately.

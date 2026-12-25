@@ -1,0 +1,25 @@
+time,state,reason
+0.0,healthy,Residual is within the learned healthy range.
+180.0,transient_event,Residual rose recently and remains elevated.
+200.0,recovered,Residual returned below the event-end threshold after an alarm.
+201.0,healthy,Residual is within the learned healthy range.
+420.0,transient_event,Residual rose recently and remains elevated.
+510.0,recovered,Residual returned below the event-end threshold after an alarm.
+511.0,healthy,Residual is within the learned healthy range.
+660.0,transient_event,Residual rose recently and remains elevated.
+720.0,recovered,Residual returned below the event-end threshold after an alarm.
+721.0,healthy,Residual is within the learned healthy range.
+900.0,transient_event,Residual rose recently and remains elevated.
+945.0,recovered,Residual returned below the event-end threshold after an alarm.
+946.0,healthy,Residual is within the learned healthy range.
+990.0,transient_event,Residual rose recently and remains elevated.
+1035.0,recovered,Residual returned below the event-end threshold after an alarm.
+1036.0,healthy,Residual is within the learned healthy range.
+1372.0,transient_event,Residual rose recently and remains elevated.
+1374.0,recovered,Residual returned below the event-end threshold after an alarm.
+1375.0,healthy,Residual is within the learned healthy range.
+1397.0,transient_event,Residual rose recently and remains elevated.
+1398.0,recovered,Residual returned below the event-end threshold after an alarm.
+1399.0,healthy,Residual is within the learned healthy range.
+1417.0,transient_event,Residual rose recently and remains elevated.
+1538.0,progressive_degradation,Residual remained elevated beyond the transient duration range.

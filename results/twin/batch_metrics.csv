@@ -1,0 +1,6 @@
+kind,runs,detection_rate,mean_detection_delay_s,false_alarms_per_healthy_hour,class_correct_rate
+impact,20,1.0,0.0,21.0,1.0
+lubrication_loss,20,1.0,0.0,0.0,1.0
+overload,20,1.0,0.0,0.0,1.0
+intermittent_race_fault,20,1.0,0.0,0.0,1.0
+progressive_fault,20,1.0,140.25,0.0,1.0

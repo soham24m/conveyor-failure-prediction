@@ -1,0 +1,38 @@
+{
+  "label": "SIMULATED",
+  "demo_duration_s": 1800,
+  "events": [
+    {
+      "kind": "impact",
+      "start_s": 180,
+      "end_s": 200,
+      "severity": 1.0
+    },
+    {
+      "kind": "lubrication_loss",
+      "start_s": 420,
+      "end_s": 510,
+      "severity": 0.8
+    },
+    {
+      "kind": "overload",
+      "start_s": 660,
+      "end_s": 720,
+      "severity": 0.5
+    },
+    {
+      "kind": "intermittent_race_fault",
+      "start_s": 900,
+      "end_s": 1080,
+      "severity": 1.0
+    }
+  ],
+  "progressive_start_s": 1200,
+  "batch_runs_per_kind": 20,
+  "assumptions": [
+    "signal-level model, not finite-element physics",
+    "fault severity and durations are assumed",
+    "gateway stream is simulated locally; no actual network",
+    "state thresholds are simple assumed rules"
+  ]
+}
