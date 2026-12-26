@@ -1,0 +1,183 @@
+{
+  "label": "REAL IMS observation",
+  "run": "2nd_test",
+  "valid_snapshots": 967,
+  "channel_used": "first numeric channel; physical bearing mapping UNVERIFIED",
+  "window_method": "mean signal of 5 consecutive snapshots",
+  "windows": {
+    "early_baseline": {
+      "start_index": 50,
+      "end_index_inclusive": 54,
+      "diagnosis": {
+        "likely_cause": "healthy",
+        "display": "healthy",
+        "time_class": null,
+        "ranked": [
+          {
+            "cause": "healthy",
+            "score": 0.6,
+            "evidence": "all rule evidence remains near the healthy reference"
+          },
+          {
+            "cause": "outer_race",
+            "score": 0.16124461810631097,
+            "evidence": "BPFO family is 1.16 times baseline across 1x\u20133x harmonics"
+          },
+          {
+            "cause": "inner_race",
+            "score": 0.0,
+            "evidence": "BPFI family is 1.00 times baseline across 1x\u20133x harmonics"
+          },
+          {
+            "cause": "roller",
+            "score": 0.0,
+            "evidence": "2xBSF family is 0.98 times baseline across 1x\u20133x harmonics"
+          },
+          {
+            "cause": "impact",
+            "score": 0.0,
+            "evidence": "kurtosis ratio 1.00, crest ratio 0.90, strongest defect-line ratio 1.16"
+          },
+          {
+            "cause": "lubrication_loss",
+            "score": 0.0,
+            "evidence": "3\u201310 kHz / 0\u20133 kHz energy ratio is 1.00 times baseline; impulsiveness ratio 1.00"
+          },
+          {
+            "cause": "overload",
+            "score": 0.0,
+            "evidence": "shaft 1x ratio 1.29, 2x ratio 0.96; strongest defect-line ratio 1.16"
+          }
+        ],
+        "relative_evidence": {
+          "bpfo": 1.161244618106311,
+          "bpfi": 1.0,
+          "bsf": 0.9779537207879649,
+          "ftf": 1.035831097663822,
+          "kurtosis": 1.0,
+          "crest_factor": 0.9005664288167401,
+          "high_low_energy": 1.0,
+          "shaft_1x": 1.293026768755656,
+          "shaft_2x": 0.959216428809564
+        }
+      }
+    },
+    "iforest_6_alarm": {
+      "start_index": 627,
+      "end_index_inclusive": 631,
+      "diagnosis": {
+        "likely_cause": "outer_race",
+        "display": "outer_race",
+        "time_class": null,
+        "ranked": [
+          {
+            "cause": "outer_race",
+            "score": 3.2410727420439693,
+            "evidence": "BPFO family is 4.24 times baseline across 1x\u20133x harmonics"
+          },
+          {
+            "cause": "lubrication_loss",
+            "score": 0.4018221086260853,
+            "evidence": "3\u201310 kHz / 0\u20133 kHz energy ratio is 1.60 times baseline; impulsiveness ratio 0.95"
+          },
+          {
+            "cause": "inner_race",
+            "score": 0.18423390164960884,
+            "evidence": "BPFI family is 1.18 times baseline across 1x\u20133x harmonics"
+          },
+          {
+            "cause": "overload",
+            "score": 0.11387344274052787,
+            "evidence": "shaft 1x ratio 1.53, 2x ratio 1.43; strongest defect-line ratio 4.24"
+          },
+          {
+            "cause": "healthy",
+            "score": 0.0,
+            "evidence": "all rule evidence remains near the healthy reference"
+          },
+          {
+            "cause": "roller",
+            "score": 0.0,
+            "evidence": "2xBSF family is 0.88 times baseline across 1x\u20133x harmonics"
+          },
+          {
+            "cause": "impact",
+            "score": 0.0,
+            "evidence": "kurtosis ratio 0.95, crest ratio 0.93, strongest defect-line ratio 4.24"
+          }
+        ],
+        "relative_evidence": {
+          "bpfo": 4.241072742043969,
+          "bpfi": 1.1842339016496088,
+          "bsf": 0.88218777754966,
+          "ftf": 0.9643116535618769,
+          "kurtosis": 0.9538199414865307,
+          "crest_factor": 0.9297144589333778,
+          "high_low_energy": 1.602733162939128,
+          "shaft_1x": 1.5278564995591666,
+          "shaft_2x": 1.4270254102769795
+        }
+      }
+    },
+    "last_valid": {
+      "start_index": 962,
+      "end_index_inclusive": 966,
+      "diagnosis": {
+        "likely_cause": "outer_race",
+        "display": "outer_race",
+        "time_class": null,
+        "ranked": [
+          {
+            "cause": "outer_race",
+            "score": 2.2224450015568804,
+            "evidence": "BPFO family is 3.22 times baseline across 1x\u20133x harmonics"
+          },
+          {
+            "cause": "lubrication_loss",
+            "score": 0.8097547037252483,
+            "evidence": "3\u201310 kHz / 0\u20133 kHz energy ratio is 2.21 times baseline; impulsiveness ratio 0.98"
+          },
+          {
+            "cause": "inner_race",
+            "score": 0.41898791407856595,
+            "evidence": "BPFI family is 1.42 times baseline across 1x\u20133x harmonics"
+          },
+          {
+            "cause": "healthy",
+            "score": 0.0,
+            "evidence": "all rule evidence remains near the healthy reference"
+          },
+          {
+            "cause": "roller",
+            "score": 0.0,
+            "evidence": "2xBSF family is 0.94 times baseline across 1x\u20133x harmonics"
+          },
+          {
+            "cause": "impact",
+            "score": 0.0,
+            "evidence": "kurtosis ratio 0.98, crest ratio 0.88, strongest defect-line ratio 3.22"
+          },
+          {
+            "cause": "overload",
+            "score": 0.0,
+            "evidence": "shaft 1x ratio 0.80, 2x ratio 1.97; strongest defect-line ratio 3.22"
+          }
+        ],
+        "relative_evidence": {
+          "bpfo": 3.2224450015568804,
+          "bpfi": 1.418987914078566,
+          "bsf": 0.9407703232531699,
+          "ftf": 0.8994204865390254,
+          "kurtosis": 0.9819071647282145,
+          "crest_factor": 0.8810464461255935,
+          "high_low_energy": 2.2146320555878725,
+          "shaft_1x": 0.7952044727996735,
+          "shaft_2x": 1.9726569743477602
+        }
+      }
+    }
+  },
+  "recalled_readme_fact": "outer-race failure on bearing 1 in 2nd_test (UNVERIFIED, verify against the readme)",
+  "consistency_statement": "consistent with the recalled readme fact, which is UNVERIFIED and must be verified against the readme",
+  "limitation": "One bearing channel in one run, with no independently verified fault labels. This check is not validation."
+}

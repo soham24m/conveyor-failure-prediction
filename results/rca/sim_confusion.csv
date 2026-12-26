@@ -1,0 +1,8 @@
+cause,healthy,impact,inconclusive,inner_race,lubrication_loss,outer_race,overload,roller,label
+healthy,57,0,3,0,0,0,0,0,SIMULATED
+impact,5,27,28,0,0,0,0,0,SIMULATED
+inner_race,0,0,0,60,0,0,0,0,SIMULATED
+lubrication_loss,0,0,20,0,40,0,0,0,SIMULATED
+outer_race,0,0,0,0,0,60,0,0,SIMULATED
+overload,19,0,1,0,0,0,40,0,SIMULATED
+roller,0,0,0,0,0,0,0,60,SIMULATED

@@ -1,0 +1,7 @@
+time,state,components_not_healthy,reason,label
+0,healthy,[],Residual is within the learned healthy range.,SIMULATED
+299,transient_event,"[{'component': 'bearing', 'state': 'transient_event', 'health_index': 7.6028643136225975, 'reason': 'Residual rose recently and remains elevated.'}]",Residual rose recently and remains elevated.,SIMULATED
+330,recovered,"[{'component': 'bearing', 'state': 'recovered', 'health_index': 19.47226713556676, 'reason': 'Residual returned below the event-end threshold after an alarm.'}]",Residual returned below the event-end threshold after an alarm.,SIMULATED
+331,healthy,[],Residual is within the learned healthy range.,SIMULATED
+600,transient_event,"[{'component': 'gearbox', 'state': 'transient_event', 'health_index': 11.1892048041414, 'reason': 'Gear mesh amplitude or sideband energy rose recently.'}]",Gear mesh amplitude or sideband energy rose recently.,SIMULATED
+721,progressive_degradation,"[{'component': 'gearbox', 'state': 'progressive_degradation', 'health_index': 78.18939409919187, 'reason': 'Gear mesh residual remained elevated beyond transient duration.'}]",Gear mesh residual remained elevated beyond transient duration.,SIMULATED

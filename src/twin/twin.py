@@ -10,6 +10,10 @@ try:
 except ModuleNotFoundError:
     from ..common import features
 from .stream import MESSAGE_PERIOD_S, SAMPLE_RATE_HZ, OUTER_RACE_ORDER
+try:
+    from components.base import Component
+except ModuleNotFoundError:
+    from ..components.base import Component
 
 HEALTHY_MESSAGES = 10  # Learn expected healthy level from the first ten messages.
 EWMA_ALPHA = 0.15  # Smooth the residual health index across messages.
@@ -22,7 +26,7 @@ DATA_GAP_MULTIPLIER = 1.5  # A timestamp gap larger than this many periods sets 
 NOISE_SCALE_EPSILON = 1e-8  # Prevent zero scale for a constant synthetic baseline.
 
 
-class BearingTwin:
+class BearingTwin(Component):
     """Update a current-condition summary from each incoming machine message."""
 
     def __init__(self):
@@ -36,7 +40,7 @@ class BearingTwin:
         self.elevated_since: float | None = None
         self.episode_ended_at: float | None = None
         self.history: deque[tuple[float, float]] = deque(maxlen=int(PROGRESSIVE_MIN_S) + 2)
-        self.latest: dict = {"time": None, "rpm": None, "health_index": None,
+        self.latest: dict = {"time": None, "component": "bearing", "rpm": None, "health_index": None,
                              "residual": None, "state": "healthy",
                              "reason": "Waiting for simulated machine messages.", "features": None}
         self.previous_t: float | None = None
@@ -103,7 +107,7 @@ class BearingTwin:
             state, reason = "healthy", "Residual is within the learned healthy range."
         old_health = self.latest["health_index"]
         health = normalized if old_health is None else EWMA_ALPHA * normalized + (1 - EWMA_ALPHA) * old_health
-        self.latest = {"time": t, "rpm": rpm, "health_index": float(health),
+        self.latest = {"time": t, "component": "bearing", "rpm": rpm, "health_index": float(health),
                        "residual": float(residual), "state": state, "reason": reason,
                        "features": feature_vector.tolist()}
         return self.current_condition()

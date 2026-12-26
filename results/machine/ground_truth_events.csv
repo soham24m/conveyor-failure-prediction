@@ -1,0 +1,3 @@
+kind,start_s,end_s,severity,label,component
+impact,300,330,1.0,SIMULATED,bearing
+tooth_crack_or_chip,600,1200,1.0,SIMULATED,gearbox

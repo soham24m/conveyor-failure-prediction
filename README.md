@@ -229,3 +229,151 @@ state-change log, detailed trace, and metrics are under `results/twin/`.
   samples at 20 kHz); timestamps represent gateway message time.
 - Default dropout probability is zero; dropout behavior is configurable and
   tested separately.
+
+## Root cause analysis (bearings)
+
+The RCA code reuses the existing bearing frequency constants in
+`src/features/bearing.py`. It extracts envelope line scores at BPFO, BPFI, 2xBSF,
+and FTF, plus impulsiveness, high/low band energy, and shaft harmonics. Simple
+rules rank the likely cause. Close scores or weak evidence produce
+`inconclusive`.
+
+```text
+healthy baseline windows -> signature reference -> vibration window -> ranked cause and evidence
+```
+
+Run the SIMULATED sweep and the single-run IMS check with:
+
+```bash
+python3 scripts/run_rca_sim.py
+python3 scripts/run_rca_real.py
+```
+
+### SIMULATED sweep
+
+Each case has 20 seeded runs. Severity levels are assumptions in the simulator.
+
+| Cause | Severity | Top-1 | Top-2 | Inconclusive |
+|---|---|---:|---:|---:|
+| healthy | low | 1.00 | 1.00 | 0.00 |
+| healthy | medium | 1.00 | 1.00 | 0.00 |
+| healthy | high | 0.85 | 0.85 | 0.15 |
+| outer race | low | 1.00 | 1.00 | 0.00 |
+| outer race | medium | 1.00 | 1.00 | 0.00 |
+| outer race | high | 1.00 | 1.00 | 0.00 |
+| inner race | low | 1.00 | 1.00 | 0.00 |
+| inner race | medium | 1.00 | 1.00 | 0.00 |
+| inner race | high | 1.00 | 1.00 | 0.00 |
+| roller | low | 1.00 | 1.00 | 0.00 |
+| roller | medium | 1.00 | 1.00 | 0.00 |
+| roller | high | 1.00 | 1.00 | 0.00 |
+| impact | low | 0.00 | 0.20 | 0.75 |
+| impact | medium | 0.35 | 1.00 | 0.65 |
+| impact | high | 1.00 | 1.00 | 0.00 |
+| lubrication loss | low | 0.00 | 1.00 | 1.00 |
+| lubrication loss | medium | 1.00 | 1.00 | 0.00 |
+| lubrication loss | high | 1.00 | 1.00 | 0.00 |
+| overload | low | 0.00 | 0.95 | 0.05 |
+| overload | medium | 1.00 | 1.00 | 0.00 |
+| overload | high | 1.00 | 1.00 | 0.00 |
+
+Low-severity impact and lubrication-loss diagnosis is poor. The confusion
+counts are in [results/rca/sim_confusion.csv](results/rca/sim_confusion.csv),
+and [the SIMULATED figure](figures/rca_confusion.png) shows the same results.
+Per-run evidence is saved in `results/rca/sim_trials.csv`.
+
+### REAL IMS check
+
+The script averages five consecutive first-channel snapshots for each window.
+The windows are snapshots 50–54, 627–631, and 962–966. The ranked top causes
+were:
+
+| Window | Top cause | Top evidence |
+|---|---|---|
+| Early baseline, 50–54 | healthy | BPFO family 1.16 times its baseline reference |
+| iforest_6 alarm, 627–631 | outer race | BPFO family 4.24 times baseline |
+| Last valid, 962–966 | outer race | BPFO family 3.22 times baseline |
+
+This is **consistent** with the recalled statement “outer-race failure on
+bearing 1 in 2nd_test,” which is **UNVERIFIED, verify against the readme**.
+The IMS channel-to-bearing mapping is also UNVERIFIED. This single run does
+not validate the diagnosis. Details are in
+[results/rca/real_ims_rca.json](results/rca/real_ims_rca.json) and
+[the REAL IMS envelope figure](figures/rca_real_envelope.png).
+
+### RCA limitations
+
+- The simulator uses assumed fault shapes and severity levels.
+- The diagnosis uses simple thresholds. Results are weak for low-severity
+  impact and lubrication loss.
+- The real check uses one run, one channel, and five-snapshot averaged windows.
+- The recalled outer-race readme fact is UNVERIFIED. Verify against the readme.
+- The channel-to-bearing mapping is UNVERIFIED, and the RCA has no confirmed
+  fault labels for independent validation.
+
+## Second component and machine twin (start)
+
+The shared interface is `src/components/base.py`. BearingTwin and GearTwin both
+implement it. The gearbox simulator produces a gear mesh frequency from the
+assumed 24-tooth gear and shaft speed. Its twin tracks gear mesh amplitude and
+sideband energy against its first ten healthy messages. The machine twin
+reports the worst component state and lists components that are not healthy.
+
+```text
+bearing stream -> BearingTwin --+
+                                +-> MachineTwin -> machine condition
+gearbox stream -> GearTwin -----+
+```
+
+Run the SIMULATED 20-minute two-component demo with:
+
+```bash
+python3 scripts/run_machine_demo.py
+```
+
+The bearing impact starts at minute 5. The gear chip starts at minute 10 and
+continues through the end of the demo. The bearing entered transient state at
+299 s, recovered at 330 s, and returned healthy at 331 s. The gearbox entered
+transient state at 600 s and progressive degradation at 721 s. The machine
+state followed the gearbox after its chip remained active. The log is
+[results/machine/demo_log.csv](results/machine/demo_log.csv), and the figure is
+[figures/machine_timeline.png](figures/machine_timeline.png).
+
+| Time | Component condition | Machine condition |
+|---:|---|---|
+| 299 s | Bearing transient event | transient event |
+| 330 s | Bearing recovered | recovered |
+| 331 s | Bearing healthy | healthy |
+| 600 s | Gearbox transient event | transient event |
+| 721 s | Gearbox progressive degradation | progressive degradation |
+
+### Machine twin limitations
+
+- Gear signals and faults are SIMULATED with assumed tooth count, amplitudes,
+  noise, sidebands, and growth rates.
+- The rules use GMF amplitude, sideband energy, and simple CUSUM thresholds.
+- The MachineTwin combines states only. Coupling and cascade logic remain a
+  TODO until physical relationships and data are available.
+- The bearing component still uses the existing signal-level simulator and
+  does not use real gearbox measurements.
+
+### Day 11 implementation choices
+
+- RCA severity values are 0.35, 1.0, and 2.0 for low, medium, and high. The
+  synthetic high-severity diagnosis test uses 3.0.
+- RCA uses five healthy reference windows, a 3% frequency tolerance, three
+  inspected harmonics, a 2.0 line-ratio threshold, a 0.55 cause-score
+  threshold, and a 0.12 inconclusive margin.
+- The RCA frequency signatures scale the repository's existing geometry
+  frequencies using current shaft rpm. The simulator runs at 2000 rpm and
+  20 kHz with 20,000 samples per diagnostic window.
+- Real windows average five signals. Their indices are fixed to the known 967
+  valid snapshot run. The recalled outer-race fact and channel mapping remain
+  marked UNVERIFIED.
+- Gear tooth count is assumed to be 24 because gearbox geometry was not
+  provided. Wear growth uses a 300 s time scale. The demo uses a 20-minute
+  run, impact at 300 s, and chip at 600 s.
+- Run project checks with
+  `PYTHONPATH=fedex-hackathon/backend python3 -m pytest -q` because plain pytest
+  also discovers that separate folder's tests. Run `pyflakes src scripts tests`
+  for lint checks.

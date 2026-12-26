@@ -1,0 +1,421 @@
+label,cause,severity,trial,predicted,top2,top1,inconclusive,top_ranked,score,evidence
+SIMULATED,healthy,low,0,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,1,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,2,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,3,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,4,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,5,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,6,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,7,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,8,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,9,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,10,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,11,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,12,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,13,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,14,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,15,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,16,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,17,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,18,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,low,19,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,0,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,1,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,2,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,3,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,4,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,5,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,6,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,7,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,8,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,9,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,10,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,11,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,12,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,13,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,14,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,15,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,16,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,17,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,18,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,medium,19,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,0,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,1,inconclusive,False,False,True,inner_race,0.22304274102534638,BPFI family is 1.22 times baseline across 1x–3x harmonics
+SIMULATED,healthy,high,2,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,3,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,4,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,5,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,6,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,7,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,8,inconclusive,False,False,True,roller,0.1351983476547416,2xBSF family is 1.14 times baseline across 1x–3x harmonics
+SIMULATED,healthy,high,9,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,10,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,11,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,12,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,13,inconclusive,False,False,True,inner_race,0.12002608930677372,BPFI family is 1.12 times baseline across 1x–3x harmonics
+SIMULATED,healthy,high,14,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,15,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,16,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,17,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,18,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,healthy,high,19,healthy,True,True,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,outer_race,low,0,outer_race,True,True,False,outer_race,4.861206972514187,BPFO family is 5.86 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,1,outer_race,True,True,False,outer_race,4.033183071171321,BPFO family is 5.03 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,2,outer_race,True,True,False,outer_race,4.248995828286655,BPFO family is 5.25 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,3,outer_race,True,True,False,outer_race,3.849552835767412,BPFO family is 4.85 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,4,outer_race,True,True,False,outer_race,3.244460873670535,BPFO family is 4.24 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,5,outer_race,True,True,False,outer_race,5.398768625037771,BPFO family is 6.40 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,6,outer_race,True,True,False,outer_race,4.3471723188936755,BPFO family is 5.35 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,7,outer_race,True,True,False,outer_race,3.9749329547747205,BPFO family is 4.97 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,8,outer_race,True,True,False,outer_race,4.8103115257976,BPFO family is 5.81 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,9,outer_race,True,True,False,outer_race,3.8049059549631172,BPFO family is 4.80 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,10,outer_race,True,True,False,outer_race,5.334285113312163,BPFO family is 6.33 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,11,outer_race,True,True,False,outer_race,4.232797511956665,BPFO family is 5.23 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,12,outer_race,True,True,False,outer_race,4.616076552251136,BPFO family is 5.62 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,13,outer_race,True,True,False,outer_race,5.095542017728437,BPFO family is 6.10 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,14,outer_race,True,True,False,outer_race,5.4272174181881985,BPFO family is 6.43 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,15,outer_race,True,True,False,outer_race,4.706747071939159,BPFO family is 5.71 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,16,outer_race,True,True,False,outer_race,3.504611406556827,BPFO family is 4.50 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,17,outer_race,True,True,False,outer_race,4.83016543177696,BPFO family is 5.83 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,18,outer_race,True,True,False,outer_race,4.187698131543727,BPFO family is 5.19 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,low,19,outer_race,True,True,False,outer_race,4.284035937705191,BPFO family is 5.28 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,0,outer_race,True,True,False,outer_race,11.795834044463396,BPFO family is 12.80 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,1,outer_race,True,True,False,outer_race,13.15681799736974,BPFO family is 14.16 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,2,outer_race,True,True,False,outer_race,10.93520998820722,BPFO family is 11.94 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,3,outer_race,True,True,False,outer_race,12.304229855813736,BPFO family is 13.30 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,4,outer_race,True,True,False,outer_race,13.718442163276213,BPFO family is 14.72 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,5,outer_race,True,True,False,outer_race,14.101472054820308,BPFO family is 15.10 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,6,outer_race,True,True,False,outer_race,13.701828390144515,BPFO family is 14.70 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,7,outer_race,True,True,False,outer_race,15.841059427876598,BPFO family is 16.84 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,8,outer_race,True,True,False,outer_race,10.996761615994945,BPFO family is 12.00 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,9,outer_race,True,True,False,outer_race,14.936264157423643,BPFO family is 15.94 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,10,outer_race,True,True,False,outer_race,12.22880699529377,BPFO family is 13.23 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,11,outer_race,True,True,False,outer_race,12.686001408465241,BPFO family is 13.69 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,12,outer_race,True,True,False,outer_race,12.223025012909174,BPFO family is 13.22 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,13,outer_race,True,True,False,outer_race,11.528046129314577,BPFO family is 12.53 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,14,outer_race,True,True,False,outer_race,12.561295658738906,BPFO family is 13.56 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,15,outer_race,True,True,False,outer_race,13.646369301131763,BPFO family is 14.65 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,16,outer_race,True,True,False,outer_race,11.564895823418572,BPFO family is 12.56 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,17,outer_race,True,True,False,outer_race,13.675664926876216,BPFO family is 14.68 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,18,outer_race,True,True,False,outer_race,11.314343206744399,BPFO family is 12.31 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,medium,19,outer_race,True,True,False,outer_race,12.280633119410947,BPFO family is 13.28 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,0,outer_race,True,True,False,outer_race,17.276194571021882,BPFO family is 18.28 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,1,outer_race,True,True,False,outer_race,16.84890407825741,BPFO family is 17.85 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,2,outer_race,True,True,False,outer_race,17.32200788660736,BPFO family is 18.32 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,3,outer_race,True,True,False,outer_race,17.24271938556799,BPFO family is 18.24 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,4,outer_race,True,True,False,outer_race,18.887762532477826,BPFO family is 19.89 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,5,outer_race,True,True,False,outer_race,17.68413188000302,BPFO family is 18.68 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,6,outer_race,True,True,False,outer_race,14.768885959652888,BPFO family is 15.77 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,7,outer_race,True,True,False,outer_race,19.14228924805114,BPFO family is 20.14 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,8,outer_race,True,True,False,outer_race,17.149526196771635,BPFO family is 18.15 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,9,outer_race,True,True,False,outer_race,18.019125747587626,BPFO family is 19.02 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,10,outer_race,True,True,False,outer_race,16.89249603947961,BPFO family is 17.89 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,11,outer_race,True,True,False,outer_race,19.624519156624345,BPFO family is 20.62 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,12,outer_race,True,True,False,outer_race,18.611016577717045,BPFO family is 19.61 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,13,outer_race,True,True,False,outer_race,18.24977966471481,BPFO family is 19.25 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,14,outer_race,True,True,False,outer_race,15.568514002791463,BPFO family is 16.57 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,15,outer_race,True,True,False,outer_race,17.650315873066024,BPFO family is 18.65 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,16,outer_race,True,True,False,outer_race,17.94026498852341,BPFO family is 18.94 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,17,outer_race,True,True,False,outer_race,15.849633715849993,BPFO family is 16.85 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,18,outer_race,True,True,False,outer_race,17.843733844476247,BPFO family is 18.84 times baseline across 1x–3x harmonics
+SIMULATED,outer_race,high,19,outer_race,True,True,False,outer_race,18.22379798664548,BPFO family is 19.22 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,0,inner_race,True,True,False,inner_race,4.413347697114226,BPFI family is 5.41 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,1,inner_race,True,True,False,inner_race,3.6428958281857833,BPFI family is 4.64 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,2,inner_race,True,True,False,inner_race,4.409522714274858,BPFI family is 5.41 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,3,inner_race,True,True,False,inner_race,3.9861732300632537,BPFI family is 4.99 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,4,inner_race,True,True,False,inner_race,3.926037221931325,BPFI family is 4.93 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,5,inner_race,True,True,False,inner_race,3.679048111877319,BPFI family is 4.68 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,6,inner_race,True,True,False,inner_race,3.4704955777917785,BPFI family is 4.47 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,7,inner_race,True,True,False,inner_race,4.154761208909472,BPFI family is 5.15 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,8,inner_race,True,True,False,inner_race,4.611267066127602,BPFI family is 5.61 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,9,inner_race,True,True,False,inner_race,3.7654503181430403,BPFI family is 4.77 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,10,inner_race,True,True,False,inner_race,3.866496105226692,BPFI family is 4.87 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,11,inner_race,True,True,False,inner_race,3.3486187087828467,BPFI family is 4.35 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,12,inner_race,True,True,False,inner_race,4.190106670520678,BPFI family is 5.19 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,13,inner_race,True,True,False,inner_race,3.4262782761736643,BPFI family is 4.43 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,14,inner_race,True,True,False,inner_race,3.9106298146717355,BPFI family is 4.91 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,15,inner_race,True,True,False,inner_race,4.62237746162484,BPFI family is 5.62 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,16,inner_race,True,True,False,inner_race,3.9408687082648495,BPFI family is 4.94 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,17,inner_race,True,True,False,inner_race,3.632556046810315,BPFI family is 4.63 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,18,inner_race,True,True,False,inner_race,3.6244031716009744,BPFI family is 4.62 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,low,19,inner_race,True,True,False,inner_race,4.333663768892685,BPFI family is 5.33 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,0,inner_race,True,True,False,inner_race,11.782066937509803,BPFI family is 12.78 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,1,inner_race,True,True,False,inner_race,9.678947382216837,BPFI family is 10.68 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,2,inner_race,True,True,False,inner_race,10.221179580275052,BPFI family is 11.22 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,3,inner_race,True,True,False,inner_race,9.958235379775616,BPFI family is 10.96 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,4,inner_race,True,True,False,inner_race,10.493275166695575,BPFI family is 11.49 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,5,inner_race,True,True,False,inner_race,11.072260583545837,BPFI family is 12.07 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,6,inner_race,True,True,False,inner_race,10.011338976882225,BPFI family is 11.01 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,7,inner_race,True,True,False,inner_race,10.79423942528643,BPFI family is 11.79 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,8,inner_race,True,True,False,inner_race,9.493044167679482,BPFI family is 10.49 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,9,inner_race,True,True,False,inner_race,8.80102245534385,BPFI family is 9.80 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,10,inner_race,True,True,False,inner_race,10.396958992957975,BPFI family is 11.40 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,11,inner_race,True,True,False,inner_race,10.604254068998655,BPFI family is 11.60 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,12,inner_race,True,True,False,inner_race,11.201307189799333,BPFI family is 12.20 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,13,inner_race,True,True,False,inner_race,10.895769554697452,BPFI family is 11.90 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,14,inner_race,True,True,False,inner_race,10.331685326231995,BPFI family is 11.33 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,15,inner_race,True,True,False,inner_race,9.68336682476702,BPFI family is 10.68 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,16,inner_race,True,True,False,inner_race,9.836092076797563,BPFI family is 10.84 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,17,inner_race,True,True,False,inner_race,9.8399208603308,BPFI family is 10.84 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,18,inner_race,True,True,False,inner_race,11.325645199856401,BPFI family is 12.33 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,medium,19,inner_race,True,True,False,inner_race,9.310874819021477,BPFI family is 10.31 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,0,inner_race,True,True,False,inner_race,12.531812316961947,BPFI family is 13.53 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,1,inner_race,True,True,False,inner_race,12.813476852225417,BPFI family is 13.81 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,2,inner_race,True,True,False,inner_race,13.174927805937495,BPFI family is 14.17 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,3,inner_race,True,True,False,inner_race,14.347019810653368,BPFI family is 15.35 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,4,inner_race,True,True,False,inner_race,14.1485488221715,BPFI family is 15.15 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,5,inner_race,True,True,False,inner_race,11.705092216879816,BPFI family is 12.71 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,6,inner_race,True,True,False,inner_race,14.021139006903777,BPFI family is 15.02 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,7,inner_race,True,True,False,inner_race,13.542214309425127,BPFI family is 14.54 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,8,inner_race,True,True,False,inner_race,12.637733166241572,BPFI family is 13.64 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,9,inner_race,True,True,False,inner_race,12.141367479652148,BPFI family is 13.14 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,10,inner_race,True,True,False,inner_race,12.851303006205136,BPFI family is 13.85 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,11,inner_race,True,True,False,inner_race,12.821411474752802,BPFI family is 13.82 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,12,inner_race,True,True,False,inner_race,13.221258628562367,BPFI family is 14.22 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,13,inner_race,True,True,False,inner_race,12.917801885395294,BPFI family is 13.92 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,14,inner_race,True,True,False,inner_race,11.840154024308587,BPFI family is 12.84 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,15,inner_race,True,True,False,inner_race,12.179513511175317,BPFI family is 13.18 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,16,inner_race,True,True,False,inner_race,12.430463729221641,BPFI family is 13.43 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,17,inner_race,True,True,False,inner_race,12.9626352860722,BPFI family is 13.96 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,18,inner_race,True,True,False,inner_race,12.850680995918212,BPFI family is 13.85 times baseline across 1x–3x harmonics
+SIMULATED,inner_race,high,19,inner_race,True,True,False,inner_race,11.116796127824998,BPFI family is 12.12 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,0,roller,True,True,False,roller,5.313844350423339,2xBSF family is 6.31 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,1,roller,True,True,False,roller,4.249349198375166,2xBSF family is 5.25 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,2,roller,True,True,False,roller,4.137134192910339,2xBSF family is 5.14 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,3,roller,True,True,False,roller,3.9813766527307113,2xBSF family is 4.98 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,4,roller,True,True,False,roller,4.89853901993257,2xBSF family is 5.90 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,5,roller,True,True,False,roller,4.466640275952924,2xBSF family is 5.47 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,6,roller,True,True,False,roller,4.000656833138596,2xBSF family is 5.00 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,7,roller,True,True,False,roller,5.256529526063777,2xBSF family is 6.26 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,8,roller,True,True,False,roller,4.681393429810615,2xBSF family is 5.68 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,9,roller,True,True,False,roller,4.598722548699346,2xBSF family is 5.60 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,10,roller,True,True,False,roller,4.9320402271467465,2xBSF family is 5.93 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,11,roller,True,True,False,roller,5.48087399481635,2xBSF family is 6.48 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,12,roller,True,True,False,roller,4.062263216692989,2xBSF family is 5.06 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,13,roller,True,True,False,roller,5.158240273407993,2xBSF family is 6.16 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,14,roller,True,True,False,roller,4.818903194465155,2xBSF family is 5.82 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,15,roller,True,True,False,roller,4.73583171413058,2xBSF family is 5.74 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,16,roller,True,True,False,roller,4.96604490906621,2xBSF family is 5.97 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,17,roller,True,True,False,roller,5.1198806205691625,2xBSF family is 6.12 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,18,roller,True,True,False,roller,5.311771216320834,2xBSF family is 6.31 times baseline across 1x–3x harmonics
+SIMULATED,roller,low,19,roller,True,True,False,roller,4.56237132555986,2xBSF family is 5.56 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,0,roller,True,True,False,roller,16.0093461040273,2xBSF family is 17.01 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,1,roller,True,True,False,roller,14.582959832938709,2xBSF family is 15.58 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,2,roller,True,True,False,roller,14.276060901208789,2xBSF family is 15.28 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,3,roller,True,True,False,roller,17.69608287104668,2xBSF family is 18.70 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,4,roller,True,True,False,roller,18.183607412571938,2xBSF family is 19.18 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,5,roller,True,True,False,roller,15.620688332359524,2xBSF family is 16.62 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,6,roller,True,True,False,roller,15.997536941626333,2xBSF family is 17.00 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,7,roller,True,True,False,roller,17.97286725991495,2xBSF family is 18.97 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,8,roller,True,True,False,roller,17.860290850697783,2xBSF family is 18.86 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,9,roller,True,True,False,roller,13.62503023437537,2xBSF family is 14.63 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,10,roller,True,True,False,roller,16.295727250842585,2xBSF family is 17.30 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,11,roller,True,True,False,roller,16.106776206768124,2xBSF family is 17.11 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,12,roller,True,True,False,roller,15.04798009401918,2xBSF family is 16.05 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,13,roller,True,True,False,roller,15.24683703990571,2xBSF family is 16.25 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,14,roller,True,True,False,roller,19.831920894858992,2xBSF family is 20.83 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,15,roller,True,True,False,roller,15.330200504377295,2xBSF family is 16.33 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,16,roller,True,True,False,roller,15.683447377594408,2xBSF family is 16.68 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,17,roller,True,True,False,roller,13.899932147100097,2xBSF family is 14.90 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,18,roller,True,True,False,roller,14.999792405496107,2xBSF family is 16.00 times baseline across 1x–3x harmonics
+SIMULATED,roller,medium,19,roller,True,True,False,roller,14.41581658920144,2xBSF family is 15.42 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,0,roller,True,True,False,roller,23.31465484789407,2xBSF family is 24.31 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,1,roller,True,True,False,roller,22.150127879079886,2xBSF family is 23.15 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,2,roller,True,True,False,roller,25.616920715091332,2xBSF family is 26.62 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,3,roller,True,True,False,roller,23.759497472776108,2xBSF family is 24.76 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,4,roller,True,True,False,roller,25.17340638403453,2xBSF family is 26.17 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,5,roller,True,True,False,roller,22.944853703132893,2xBSF family is 23.94 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,6,roller,True,True,False,roller,25.01859766323712,2xBSF family is 26.02 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,7,roller,True,True,False,roller,23.498084097416967,2xBSF family is 24.50 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,8,roller,True,True,False,roller,24.033078131223753,2xBSF family is 25.03 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,9,roller,True,True,False,roller,27.977273925670925,2xBSF family is 28.98 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,10,roller,True,True,False,roller,24.963453862221783,2xBSF family is 25.96 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,11,roller,True,True,False,roller,24.508300269794457,2xBSF family is 25.51 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,12,roller,True,True,False,roller,20.219021468477106,2xBSF family is 21.22 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,13,roller,True,True,False,roller,22.88660145685777,2xBSF family is 23.89 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,14,roller,True,True,False,roller,22.988539605048565,2xBSF family is 23.99 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,15,roller,True,True,False,roller,22.09139193429696,2xBSF family is 23.09 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,16,roller,True,True,False,roller,23.158702601495733,2xBSF family is 24.16 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,17,roller,True,True,False,roller,23.664102901353406,2xBSF family is 24.66 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,18,roller,True,True,False,roller,25.628606709395772,2xBSF family is 26.63 times baseline across 1x–3x harmonics
+SIMULATED,roller,high,19,roller,True,True,False,roller,24.291044688164124,2xBSF family is 25.29 times baseline across 1x–3x harmonics
+SIMULATED,impact,low,0,inconclusive,False,False,True,lubrication_loss,0.17513925856428125,3–10 kHz / 0–3 kHz energy ratio is 1.26 times baseline; impulsiveness ratio 1.19
+SIMULATED,impact,low,1,healthy,False,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,impact,low,2,inconclusive,True,False,True,lubrication_loss,0.1595095022345084,3–10 kHz / 0–3 kHz energy ratio is 1.24 times baseline; impulsiveness ratio 1.14
+SIMULATED,impact,low,3,inconclusive,False,False,True,lubrication_loss,0.18314569979299536,3–10 kHz / 0–3 kHz energy ratio is 1.27 times baseline; impulsiveness ratio 1.23
+SIMULATED,impact,low,4,inconclusive,False,False,True,outer_race,0.2475431258469718,BPFO family is 1.25 times baseline across 1x–3x harmonics
+SIMULATED,impact,low,5,inconclusive,False,False,True,roller,0.21908587754399234,2xBSF family is 1.22 times baseline across 1x–3x harmonics
+SIMULATED,impact,low,6,inconclusive,False,False,True,roller,0.25801104057082536,2xBSF family is 1.26 times baseline across 1x–3x harmonics
+SIMULATED,impact,low,7,inconclusive,True,False,True,lubrication_loss,0.1834198371931084,3–10 kHz / 0–3 kHz energy ratio is 1.28 times baseline; impulsiveness ratio 1.16
+SIMULATED,impact,low,8,inconclusive,False,False,True,lubrication_loss,0.15363862473558942,3–10 kHz / 0–3 kHz energy ratio is 1.23 times baseline; impulsiveness ratio 1.18
+SIMULATED,impact,low,9,inconclusive,False,False,True,lubrication_loss,0.19535634564935375,3–10 kHz / 0–3 kHz energy ratio is 1.29 times baseline; impulsiveness ratio 1.20
+SIMULATED,impact,low,10,healthy,False,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,impact,low,11,inconclusive,False,False,True,lubrication_loss,0.1511573762916593,3–10 kHz / 0–3 kHz energy ratio is 1.23 times baseline; impulsiveness ratio 1.26
+SIMULATED,impact,low,12,inconclusive,False,False,True,lubrication_loss,0.17888405969453114,3–10 kHz / 0–3 kHz energy ratio is 1.27 times baseline; impulsiveness ratio 1.14
+SIMULATED,impact,low,13,inconclusive,True,False,True,lubrication_loss,0.17467459868346427,3–10 kHz / 0–3 kHz energy ratio is 1.26 times baseline; impulsiveness ratio 1.10
+SIMULATED,impact,low,14,inconclusive,False,False,True,lubrication_loss,0.17674897285737248,3–10 kHz / 0–3 kHz energy ratio is 1.27 times baseline; impulsiveness ratio 1.28
+SIMULATED,impact,low,15,healthy,False,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,impact,low,16,inconclusive,False,False,True,lubrication_loss,0.15176614313896986,3–10 kHz / 0–3 kHz energy ratio is 1.23 times baseline; impulsiveness ratio 1.47
+SIMULATED,impact,low,17,healthy,False,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,impact,low,18,healthy,False,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,impact,low,19,inconclusive,True,False,True,lubrication_loss,0.16368770501783012,3–10 kHz / 0–3 kHz energy ratio is 1.25 times baseline; impulsiveness ratio 1.14
+SIMULATED,impact,medium,0,inconclusive,True,False,True,impact,0.5291633436055873,"kurtosis ratio 2.69, crest ratio 1.74, strongest defect-line ratio 1.13"
+SIMULATED,impact,medium,1,inconclusive,True,False,True,impact,0.551819081856213,"kurtosis ratio 2.77, crest ratio 1.77, strongest defect-line ratio 1.03"
+SIMULATED,impact,medium,2,inconclusive,True,False,True,impact,0.6070549148385239,"kurtosis ratio 2.86, crest ratio 1.85, strongest defect-line ratio 1.16"
+SIMULATED,impact,medium,3,impact,True,True,False,impact,0.6459453773138271,"kurtosis ratio 2.80, crest ratio 1.90, strongest defect-line ratio 1.15"
+SIMULATED,impact,medium,4,impact,True,True,False,impact,0.6721038492912477,"kurtosis ratio 2.75, crest ratio 1.94, strongest defect-line ratio 1.17"
+SIMULATED,impact,medium,5,inconclusive,True,False,True,impact,0.5239844668446131,"kurtosis ratio 2.78, crest ratio 1.73, strongest defect-line ratio 1.08"
+SIMULATED,impact,medium,6,inconclusive,True,False,True,impact,0.578704088869036,"kurtosis ratio 2.81, crest ratio 1.81, strongest defect-line ratio 1.05"
+SIMULATED,impact,medium,7,impact,True,True,False,impact,0.6329989952711503,"kurtosis ratio 2.77, crest ratio 1.89, strongest defect-line ratio 1.14"
+SIMULATED,impact,medium,8,inconclusive,True,False,True,impact,0.5728285031148647,"kurtosis ratio 2.78, crest ratio 1.80, strongest defect-line ratio 1.03"
+SIMULATED,impact,medium,9,impact,True,True,False,impact,0.6358826043568159,"kurtosis ratio 2.78, crest ratio 1.89, strongest defect-line ratio 1.20"
+SIMULATED,impact,medium,10,impact,True,True,False,impact,0.6650389713674771,"kurtosis ratio 2.69, crest ratio 1.93, strongest defect-line ratio 1.09"
+SIMULATED,impact,medium,11,impact,True,True,False,impact,0.6675692663778342,"kurtosis ratio 2.74, crest ratio 1.93, strongest defect-line ratio 0.98"
+SIMULATED,impact,medium,12,inconclusive,True,False,True,impact,0.5614629356630929,"kurtosis ratio 2.70, crest ratio 1.79, strongest defect-line ratio 1.21"
+SIMULATED,impact,medium,13,inconclusive,True,False,True,impact,0.5686821263252462,"kurtosis ratio 2.77, crest ratio 1.80, strongest defect-line ratio 1.16"
+SIMULATED,impact,medium,14,impact,True,True,False,impact,0.7151751042090887,"kurtosis ratio 2.70, crest ratio 2.00, strongest defect-line ratio 1.03"
+SIMULATED,impact,medium,15,inconclusive,True,False,True,impact,0.5541571102422607,"kurtosis ratio 2.71, crest ratio 1.78, strongest defect-line ratio 0.98"
+SIMULATED,impact,medium,16,inconclusive,True,False,True,impact,0.6036120915959864,"kurtosis ratio 2.72, crest ratio 1.85, strongest defect-line ratio 1.24"
+SIMULATED,impact,medium,17,inconclusive,True,False,True,impact,0.5717288070126425,"kurtosis ratio 2.71, crest ratio 1.80, strongest defect-line ratio 1.08"
+SIMULATED,impact,medium,18,inconclusive,True,False,True,impact,0.6052131731438307,"kurtosis ratio 2.74, crest ratio 1.85, strongest defect-line ratio 1.35"
+SIMULATED,impact,medium,19,inconclusive,True,False,True,impact,0.5818657234137543,"kurtosis ratio 2.81, crest ratio 1.81, strongest defect-line ratio 1.12"
+SIMULATED,impact,high,0,impact,True,True,False,impact,0.8393433089144262,"kurtosis ratio 6.88, crest ratio 2.18, strongest defect-line ratio 1.12"
+SIMULATED,impact,high,1,impact,True,True,False,impact,0.770257275735102,"kurtosis ratio 6.95, crest ratio 2.08, strongest defect-line ratio 1.13"
+SIMULATED,impact,high,2,impact,True,True,False,impact,0.7870351991816585,"kurtosis ratio 6.97, crest ratio 2.10, strongest defect-line ratio 0.99"
+SIMULATED,impact,high,3,impact,True,True,False,impact,0.9342167130969635,"kurtosis ratio 6.95, crest ratio 2.31, strongest defect-line ratio 1.17"
+SIMULATED,impact,high,4,impact,True,True,False,impact,0.8220875797573046,"kurtosis ratio 6.83, crest ratio 2.15, strongest defect-line ratio 1.22"
+SIMULATED,impact,high,5,impact,True,True,False,impact,0.8700536053217034,"kurtosis ratio 6.86, crest ratio 2.22, strongest defect-line ratio 1.14"
+SIMULATED,impact,high,6,impact,True,True,False,impact,0.8629638206857836,"kurtosis ratio 6.95, crest ratio 2.21, strongest defect-line ratio 1.31"
+SIMULATED,impact,high,7,impact,True,True,False,impact,0.8535271950265235,"kurtosis ratio 6.86, crest ratio 2.19, strongest defect-line ratio 1.13"
+SIMULATED,impact,high,8,impact,True,True,False,impact,0.8315383494114239,"kurtosis ratio 6.94, crest ratio 2.16, strongest defect-line ratio 1.02"
+SIMULATED,impact,high,9,impact,True,True,False,impact,0.8548641674587282,"kurtosis ratio 6.77, crest ratio 2.20, strongest defect-line ratio 1.04"
+SIMULATED,impact,high,10,impact,True,True,False,impact,0.8752923384621789,"kurtosis ratio 6.86, crest ratio 2.23, strongest defect-line ratio 1.01"
+SIMULATED,impact,high,11,impact,True,True,False,impact,0.8175773638876491,"kurtosis ratio 6.80, crest ratio 2.14, strongest defect-line ratio 1.11"
+SIMULATED,impact,high,12,impact,True,True,False,impact,0.7960941700543905,"kurtosis ratio 6.66, crest ratio 2.11, strongest defect-line ratio 1.03"
+SIMULATED,impact,high,13,impact,True,True,False,impact,0.9318808757176783,"kurtosis ratio 6.91, crest ratio 2.30, strongest defect-line ratio 1.06"
+SIMULATED,impact,high,14,impact,True,True,False,impact,0.8184095615693634,"kurtosis ratio 6.85, crest ratio 2.15, strongest defect-line ratio 1.17"
+SIMULATED,impact,high,15,impact,True,True,False,impact,0.8587162135376112,"kurtosis ratio 6.93, crest ratio 2.20, strongest defect-line ratio 1.08"
+SIMULATED,impact,high,16,impact,True,True,False,impact,0.7840927851151672,"kurtosis ratio 6.99, crest ratio 2.10, strongest defect-line ratio 1.28"
+SIMULATED,impact,high,17,impact,True,True,False,impact,0.898105722997151,"kurtosis ratio 6.97, crest ratio 2.26, strongest defect-line ratio 1.08"
+SIMULATED,impact,high,18,impact,True,True,False,impact,0.8334215417872629,"kurtosis ratio 6.94, crest ratio 2.17, strongest defect-line ratio 1.01"
+SIMULATED,impact,high,19,impact,True,True,False,impact,0.898653378760293,"kurtosis ratio 7.01, crest ratio 2.26, strongest defect-line ratio 1.15"
+SIMULATED,lubrication_loss,low,0,inconclusive,True,False,True,lubrication_loss,0.4746881975266821,3–10 kHz / 0–3 kHz energy ratio is 1.71 times baseline; impulsiveness ratio 1.11
+SIMULATED,lubrication_loss,low,1,inconclusive,True,False,True,lubrication_loss,0.46218346519393333,3–10 kHz / 0–3 kHz energy ratio is 1.69 times baseline; impulsiveness ratio 1.13
+SIMULATED,lubrication_loss,low,2,inconclusive,True,False,True,lubrication_loss,0.40993310003510003,3–10 kHz / 0–3 kHz energy ratio is 1.61 times baseline; impulsiveness ratio 1.07
+SIMULATED,lubrication_loss,low,3,inconclusive,True,False,True,lubrication_loss,0.48023575385914974,3–10 kHz / 0–3 kHz energy ratio is 1.72 times baseline; impulsiveness ratio 1.13
+SIMULATED,lubrication_loss,low,4,inconclusive,True,False,True,lubrication_loss,0.4917835330791971,3–10 kHz / 0–3 kHz energy ratio is 1.74 times baseline; impulsiveness ratio 1.06
+SIMULATED,lubrication_loss,low,5,inconclusive,True,False,True,lubrication_loss,0.4391603336066671,3–10 kHz / 0–3 kHz energy ratio is 1.66 times baseline; impulsiveness ratio 1.05
+SIMULATED,lubrication_loss,low,6,inconclusive,True,False,True,lubrication_loss,0.45595043660277446,3–10 kHz / 0–3 kHz energy ratio is 1.68 times baseline; impulsiveness ratio 1.07
+SIMULATED,lubrication_loss,low,7,inconclusive,True,False,True,lubrication_loss,0.46057213334763647,3–10 kHz / 0–3 kHz energy ratio is 1.69 times baseline; impulsiveness ratio 1.07
+SIMULATED,lubrication_loss,low,8,inconclusive,True,False,True,lubrication_loss,0.4644035138934172,3–10 kHz / 0–3 kHz energy ratio is 1.70 times baseline; impulsiveness ratio 1.14
+SIMULATED,lubrication_loss,low,9,inconclusive,True,False,True,lubrication_loss,0.43853947292444256,3–10 kHz / 0–3 kHz energy ratio is 1.66 times baseline; impulsiveness ratio 1.07
+SIMULATED,lubrication_loss,low,10,inconclusive,True,False,True,lubrication_loss,0.4356117051221305,3–10 kHz / 0–3 kHz energy ratio is 1.65 times baseline; impulsiveness ratio 1.05
+SIMULATED,lubrication_loss,low,11,inconclusive,True,False,True,lubrication_loss,0.4506460664562331,3–10 kHz / 0–3 kHz energy ratio is 1.68 times baseline; impulsiveness ratio 1.11
+SIMULATED,lubrication_loss,low,12,inconclusive,True,False,True,lubrication_loss,0.46186737283136026,3–10 kHz / 0–3 kHz energy ratio is 1.69 times baseline; impulsiveness ratio 1.21
+SIMULATED,lubrication_loss,low,13,inconclusive,True,False,True,lubrication_loss,0.43124750328240236,3–10 kHz / 0–3 kHz energy ratio is 1.65 times baseline; impulsiveness ratio 1.05
+SIMULATED,lubrication_loss,low,14,inconclusive,True,False,True,lubrication_loss,0.4635969623804492,3–10 kHz / 0–3 kHz energy ratio is 1.70 times baseline; impulsiveness ratio 1.05
+SIMULATED,lubrication_loss,low,15,inconclusive,True,False,True,lubrication_loss,0.4374399434031771,3–10 kHz / 0–3 kHz energy ratio is 1.66 times baseline; impulsiveness ratio 1.15
+SIMULATED,lubrication_loss,low,16,inconclusive,True,False,True,lubrication_loss,0.471960398632931,3–10 kHz / 0–3 kHz energy ratio is 1.71 times baseline; impulsiveness ratio 1.06
+SIMULATED,lubrication_loss,low,17,inconclusive,True,False,True,lubrication_loss,0.4514653500104983,3–10 kHz / 0–3 kHz energy ratio is 1.68 times baseline; impulsiveness ratio 1.08
+SIMULATED,lubrication_loss,low,18,inconclusive,True,False,True,lubrication_loss,0.4597474126372186,3–10 kHz / 0–3 kHz energy ratio is 1.69 times baseline; impulsiveness ratio 1.07
+SIMULATED,lubrication_loss,low,19,inconclusive,True,False,True,lubrication_loss,0.49239439779212546,3–10 kHz / 0–3 kHz energy ratio is 1.74 times baseline; impulsiveness ratio 1.17
+SIMULATED,lubrication_loss,medium,0,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.36 times baseline; impulsiveness ratio 1.21
+SIMULATED,lubrication_loss,medium,1,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.41 times baseline; impulsiveness ratio 1.17
+SIMULATED,lubrication_loss,medium,2,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.40 times baseline; impulsiveness ratio 1.11
+SIMULATED,lubrication_loss,medium,3,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.44 times baseline; impulsiveness ratio 1.12
+SIMULATED,lubrication_loss,medium,4,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.25 times baseline; impulsiveness ratio 1.15
+SIMULATED,lubrication_loss,medium,5,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.34 times baseline; impulsiveness ratio 1.12
+SIMULATED,lubrication_loss,medium,6,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.39 times baseline; impulsiveness ratio 1.11
+SIMULATED,lubrication_loss,medium,7,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.29 times baseline; impulsiveness ratio 1.10
+SIMULATED,lubrication_loss,medium,8,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.53 times baseline; impulsiveness ratio 1.12
+SIMULATED,lubrication_loss,medium,9,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.28 times baseline; impulsiveness ratio 1.14
+SIMULATED,lubrication_loss,medium,10,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.51 times baseline; impulsiveness ratio 1.31
+SIMULATED,lubrication_loss,medium,11,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.61 times baseline; impulsiveness ratio 1.11
+SIMULATED,lubrication_loss,medium,12,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.39 times baseline; impulsiveness ratio 1.10
+SIMULATED,lubrication_loss,medium,13,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.42 times baseline; impulsiveness ratio 1.13
+SIMULATED,lubrication_loss,medium,14,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.43 times baseline; impulsiveness ratio 1.22
+SIMULATED,lubrication_loss,medium,15,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.33 times baseline; impulsiveness ratio 1.12
+SIMULATED,lubrication_loss,medium,16,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.41 times baseline; impulsiveness ratio 1.12
+SIMULATED,lubrication_loss,medium,17,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.36 times baseline; impulsiveness ratio 1.13
+SIMULATED,lubrication_loss,medium,18,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.31 times baseline; impulsiveness ratio 1.22
+SIMULATED,lubrication_loss,medium,19,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 4.53 times baseline; impulsiveness ratio 1.14
+SIMULATED,lubrication_loss,high,0,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 6.99 times baseline; impulsiveness ratio 1.12
+SIMULATED,lubrication_loss,high,1,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 7.12 times baseline; impulsiveness ratio 1.17
+SIMULATED,lubrication_loss,high,2,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 7.07 times baseline; impulsiveness ratio 1.16
+SIMULATED,lubrication_loss,high,3,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 6.97 times baseline; impulsiveness ratio 1.18
+SIMULATED,lubrication_loss,high,4,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 6.80 times baseline; impulsiveness ratio 1.34
+SIMULATED,lubrication_loss,high,5,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 6.90 times baseline; impulsiveness ratio 1.13
+SIMULATED,lubrication_loss,high,6,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 7.01 times baseline; impulsiveness ratio 1.24
+SIMULATED,lubrication_loss,high,7,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 6.93 times baseline; impulsiveness ratio 1.15
+SIMULATED,lubrication_loss,high,8,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 7.01 times baseline; impulsiveness ratio 1.13
+SIMULATED,lubrication_loss,high,9,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 6.70 times baseline; impulsiveness ratio 1.23
+SIMULATED,lubrication_loss,high,10,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 6.99 times baseline; impulsiveness ratio 1.15
+SIMULATED,lubrication_loss,high,11,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 7.08 times baseline; impulsiveness ratio 1.13
+SIMULATED,lubrication_loss,high,12,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 7.03 times baseline; impulsiveness ratio 1.11
+SIMULATED,lubrication_loss,high,13,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 6.95 times baseline; impulsiveness ratio 1.16
+SIMULATED,lubrication_loss,high,14,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 6.98 times baseline; impulsiveness ratio 1.16
+SIMULATED,lubrication_loss,high,15,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 7.02 times baseline; impulsiveness ratio 1.11
+SIMULATED,lubrication_loss,high,16,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 7.27 times baseline; impulsiveness ratio 1.14
+SIMULATED,lubrication_loss,high,17,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 6.84 times baseline; impulsiveness ratio 1.10
+SIMULATED,lubrication_loss,high,18,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 7.03 times baseline; impulsiveness ratio 1.19
+SIMULATED,lubrication_loss,high,19,lubrication_loss,True,True,False,lubrication_loss,1.0,3–10 kHz / 0–3 kHz energy ratio is 6.93 times baseline; impulsiveness ratio 1.13
+SIMULATED,overload,low,0,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,1,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,2,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,3,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,4,inconclusive,True,False,True,overload,0.2432050690106884,"shaft 1x ratio 1.36, 2x ratio 1.37; strongest defect-line ratio 1.16"
+SIMULATED,overload,low,5,healthy,False,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,6,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,7,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,8,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,9,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,10,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,11,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,12,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,13,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,14,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,15,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,16,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,17,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,18,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,low,19,healthy,True,False,False,healthy,0.6,all rule evidence remains near the healthy reference
+SIMULATED,overload,medium,0,overload,True,True,False,overload,0.6355675065300109,"shaft 1x ratio 2.01, 2x ratio 1.95; strongest defect-line ratio 0.95"
+SIMULATED,overload,medium,1,overload,True,True,False,overload,0.6463417019516013,"shaft 1x ratio 1.97, 2x ratio 2.04; strongest defect-line ratio 1.31"
+SIMULATED,overload,medium,2,overload,True,True,False,overload,0.6764897405001982,"shaft 1x ratio 2.01, 2x ratio 2.05; strongest defect-line ratio 0.95"
+SIMULATED,overload,medium,3,overload,True,True,False,overload,0.6567737360968339,"shaft 1x ratio 1.99, 2x ratio 2.02; strongest defect-line ratio 1.05"
+SIMULATED,overload,medium,4,overload,True,True,False,overload,0.6441116788907316,"shaft 1x ratio 1.98, 2x ratio 1.97; strongest defect-line ratio 1.03"
+SIMULATED,overload,medium,5,overload,True,True,False,overload,0.6780906808597228,"shaft 1x ratio 2.04, 2x ratio 2.02; strongest defect-line ratio 1.05"
+SIMULATED,overload,medium,6,overload,True,True,False,overload,0.6715947075443903,"shaft 1x ratio 2.01, 2x ratio 2.05; strongest defect-line ratio 1.01"
+SIMULATED,overload,medium,7,overload,True,True,False,overload,0.67945485680413,"shaft 1x ratio 2.02, 2x ratio 2.05; strongest defect-line ratio 1.02"
+SIMULATED,overload,medium,8,overload,True,True,False,overload,0.6583555992133471,"shaft 1x ratio 1.99, 2x ratio 2.06; strongest defect-line ratio 1.06"
+SIMULATED,overload,medium,9,overload,True,True,False,overload,0.6207626945286702,"shaft 1x ratio 2.00, 2x ratio 1.93; strongest defect-line ratio 1.15"
+SIMULATED,overload,medium,10,overload,True,True,False,overload,0.6753856063730191,"shaft 1x ratio 2.01, 2x ratio 2.06; strongest defect-line ratio 1.03"
+SIMULATED,overload,medium,11,overload,True,True,False,overload,0.617490035554861,"shaft 1x ratio 2.00, 2x ratio 1.93; strongest defect-line ratio 1.19"
+SIMULATED,overload,medium,12,overload,True,True,False,overload,0.6621491634424338,"shaft 1x ratio 1.99, 2x ratio 2.05; strongest defect-line ratio 1.17"
+SIMULATED,overload,medium,13,overload,True,True,False,overload,0.6770568337518436,"shaft 1x ratio 2.02, 2x ratio 2.05; strongest defect-line ratio 1.13"
+SIMULATED,overload,medium,14,overload,True,True,False,overload,0.6823349750054861,"shaft 1x ratio 2.02, 2x ratio 2.14; strongest defect-line ratio 1.11"
+SIMULATED,overload,medium,15,overload,True,True,False,overload,0.6370983253465202,"shaft 1x ratio 1.96, 2x ratio 2.02; strongest defect-line ratio 1.15"
+SIMULATED,overload,medium,16,overload,True,True,False,overload,0.6506898061059889,"shaft 1x ratio 1.98, 2x ratio 2.00; strongest defect-line ratio 1.17"
+SIMULATED,overload,medium,17,overload,True,True,False,overload,0.6518473878324649,"shaft 1x ratio 1.98, 2x ratio 1.99; strongest defect-line ratio 1.26"
+SIMULATED,overload,medium,18,overload,True,True,False,overload,0.6547329451772758,"shaft 1x ratio 1.98, 2x ratio 2.05; strongest defect-line ratio 1.18"
+SIMULATED,overload,medium,19,overload,True,True,False,overload,0.6671959437304386,"shaft 1x ratio 2.00, 2x ratio 2.02; strongest defect-line ratio 1.06"
+SIMULATED,overload,high,0,overload,True,True,False,overload,1.353942057186672,"shaft 1x ratio 3.03, 2x ratio 3.08; strongest defect-line ratio 0.98"
+SIMULATED,overload,high,1,overload,True,True,False,overload,1.3261615144581247,"shaft 1x ratio 2.99, 2x ratio 3.11; strongest defect-line ratio 1.01"
+SIMULATED,overload,high,2,overload,True,True,False,overload,1.3114721421053706,"shaft 1x ratio 2.97, 2x ratio 3.14; strongest defect-line ratio 1.06"
+SIMULATED,overload,high,3,overload,True,True,False,overload,1.300530830027862,"shaft 1x ratio 2.99, 2x ratio 2.95; strongest defect-line ratio 1.03"
+SIMULATED,overload,high,4,overload,True,True,False,overload,1.3296465596541411,"shaft 1x ratio 2.99, 2x ratio 3.02; strongest defect-line ratio 1.09"
+SIMULATED,overload,high,5,overload,True,True,False,overload,1.3343105416830205,"shaft 1x ratio 3.00, 2x ratio 3.00; strongest defect-line ratio 1.06"
+SIMULATED,overload,high,6,overload,True,True,False,overload,1.3331653819599485,"shaft 1x ratio 3.00, 2x ratio 3.15; strongest defect-line ratio 1.08"
+SIMULATED,overload,high,7,overload,True,True,False,overload,1.2949250275596613,"shaft 1x ratio 2.94, 2x ratio 3.02; strongest defect-line ratio 1.09"
+SIMULATED,overload,high,8,overload,True,True,False,overload,1.2780401844876206,"shaft 1x ratio 2.98, 2x ratio 2.92; strongest defect-line ratio 1.16"
+SIMULATED,overload,high,9,overload,True,True,False,overload,1.339825985786498,"shaft 1x ratio 3.01, 2x ratio 3.01; strongest defect-line ratio 1.00"
+SIMULATED,overload,high,10,overload,True,True,False,overload,1.292472478287914,"shaft 1x ratio 2.97, 2x ratio 2.94; strongest defect-line ratio 1.26"
+SIMULATED,overload,high,11,overload,True,True,False,overload,1.3086371058359128,"shaft 1x ratio 2.99, 2x ratio 2.96; strongest defect-line ratio 0.99"
+SIMULATED,overload,high,12,overload,True,True,False,overload,1.278669685025016,"shaft 1x ratio 3.03, 2x ratio 2.92; strongest defect-line ratio 1.14"
+SIMULATED,overload,high,13,overload,True,True,False,overload,1.3452320304256162,"shaft 1x ratio 3.02, 2x ratio 3.03; strongest defect-line ratio 1.16"
+SIMULATED,overload,high,14,overload,True,True,False,overload,1.2199874635904966,"shaft 1x ratio 3.03, 2x ratio 2.83; strongest defect-line ratio 1.06"
+SIMULATED,overload,high,15,overload,True,True,False,overload,1.2399446352750259,"shaft 1x ratio 3.01, 2x ratio 2.86; strongest defect-line ratio 1.16"
+SIMULATED,overload,high,16,overload,True,True,False,overload,1.3023204776493926,"shaft 1x ratio 3.02, 2x ratio 2.95; strongest defect-line ratio 1.24"
+SIMULATED,overload,high,17,overload,True,True,False,overload,1.300019356850932,"shaft 1x ratio 3.01, 2x ratio 2.95; strongest defect-line ratio 1.01"
+SIMULATED,overload,high,18,overload,True,True,False,overload,1.2651729606451012,"shaft 1x ratio 2.95, 2x ratio 2.90; strongest defect-line ratio 1.02"
+SIMULATED,overload,high,19,overload,True,True,False,overload,1.3132978626800078,"shaft 1x ratio 2.97, 2x ratio 2.98; strongest defect-line ratio 1.11"
