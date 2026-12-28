@@ -1,0 +1,142 @@
+{
+  "label": "MEASURED/CALCULATED/ESTIMATE as marked",
+  "platform": "macOS-15.7.3-arm64-arm-64bit-Mach-O / arm",
+  "raw_total_bytes_hour": 1584360000,
+  "features_total_bytes_hour": 547200,
+  "bandwidth_reduction_ratio": 2895.3947368421054,
+  "healthy_30_min_false_alarms_raw": 0,
+  "healthy_30_min_false_alarms_features": 0,
+  "healthy_duration_s": 1800,
+  "raw_feature_state_agreement": 1.0,
+  "fault_detection_rate_raw": 1.0,
+  "fault_detection_rate_features": 1.0,
+  "raw_detection_delay_s": 0,
+  "feature_detection_delay_s": 0,
+  "healthy_false_alarm_rate_per_hour_raw": 0.0,
+  "healthy_false_alarm_rate_per_hour_features": 0.0,
+  "volume_rows": [
+    {
+      "sensor_id": "acc_motor",
+      "raw_bytes_hour": 288000000,
+      "features_bytes_hour": 86400,
+      "reduction_ratio": 3333.3333333333335,
+      "label": "CALCULATED from assumed YAML rate and float32"
+    },
+    {
+      "sensor_id": "acc_gb_housing",
+      "raw_bytes_hour": 288000000,
+      "features_bytes_hour": 86400,
+      "reduction_ratio": 3333.3333333333335,
+      "label": "CALCULATED from assumed YAML rate and float32"
+    },
+    {
+      "sensor_id": "acc_gb_input",
+      "raw_bytes_hour": 288000000,
+      "features_bytes_hour": 86400,
+      "reduction_ratio": 3333.3333333333335,
+      "label": "CALCULATED from assumed YAML rate and float32"
+    },
+    {
+      "sensor_id": "acc_gb_output",
+      "raw_bytes_hour": 288000000,
+      "features_bytes_hour": 86400,
+      "reduction_ratio": 3333.3333333333335,
+      "label": "CALCULATED from assumed YAML rate and float32"
+    },
+    {
+      "sensor_id": "acc_driven",
+      "raw_bytes_hour": 288000000,
+      "features_bytes_hour": 86400,
+      "reduction_ratio": 3333.3333333333335,
+      "label": "CALCULATED from assumed YAML rate and float32"
+    },
+    {
+      "sensor_id": "tach",
+      "raw_bytes_hour": 144000,
+      "features_bytes_hour": 14400,
+      "reduction_ratio": 10.0,
+      "label": "CALCULATED from assumed YAML rate and float32"
+    },
+    {
+      "sensor_id": "current",
+      "raw_bytes_hour": 144000000,
+      "features_bytes_hour": 14400,
+      "reduction_ratio": 10000.0,
+      "label": "CALCULATED from assumed YAML rate and float32"
+    },
+    {
+      "sensor_id": "temp_motor",
+      "raw_bytes_hour": 14400,
+      "features_bytes_hour": 14400,
+      "reduction_ratio": 1.0,
+      "label": "CALCULATED from assumed YAML rate and float32"
+    },
+    {
+      "sensor_id": "temp_gb_oil",
+      "raw_bytes_hour": 14400,
+      "features_bytes_hour": 14400,
+      "reduction_ratio": 1.0,
+      "label": "CALCULATED from assumed YAML rate and float32"
+    },
+    {
+      "sensor_id": "temp_gb_input",
+      "raw_bytes_hour": 14400,
+      "features_bytes_hour": 14400,
+      "reduction_ratio": 1.0,
+      "label": "CALCULATED from assumed YAML rate and float32"
+    },
+    {
+      "sensor_id": "temp_gb_output",
+      "raw_bytes_hour": 14400,
+      "features_bytes_hour": 14400,
+      "reduction_ratio": 1.0,
+      "label": "CALCULATED from assumed YAML rate and float32"
+    },
+    {
+      "sensor_id": "temp_driven",
+      "raw_bytes_hour": 14400,
+      "features_bytes_hour": 14400,
+      "reduction_ratio": 1.0,
+      "label": "CALCULATED from assumed YAML rate and float32"
+    },
+    {
+      "sensor_id": "load",
+      "raw_bytes_hour": 144000,
+      "features_bytes_hour": 14400,
+      "reduction_ratio": 10.0,
+      "label": "CALCULATED from assumed YAML rate and float32"
+    }
+  ],
+  "compute_rows": [
+    {
+      "stage": "bearing_feature_extraction_median_s",
+      "median_s": 0.001534041999548208,
+      "p95_s": 0.001757212500524474,
+      "label": "MEASURED"
+    },
+    {
+      "stage": "twin_step_median_s",
+      "median_s": 1.5745850032544694e-05,
+      "p95_s": 1.7699374984658787e-05,
+      "label": "MEASURED"
+    },
+    {
+      "stage": "gearbox_twin_step_median_s",
+      "median_s": 0.0006369789989548735,
+      "p95_s": 0.0006897122018926893,
+      "label": "MEASURED"
+    },
+    {
+      "stage": "whole_rig_3_bearings_gearbox_motor_feature_path",
+      "median_s": 0.008672613611110542,
+      "p95_s": null,
+      "label": "MEASURED per SIMULATED second"
+    },
+    {
+      "stage": "estimated_rigs_realtime",
+      "median_s": 115.3054943804822,
+      "p95_s": null,
+      "label": "ESTIMATE"
+    }
+  ]
+}

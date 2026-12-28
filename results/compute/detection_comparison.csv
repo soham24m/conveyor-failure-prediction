@@ -1,0 +1,3 @@
+path,detection_rate,delay_s,false_alarms_per_healthy_hour,label
+raw-fed,1.0,0,0.0,SIMULATED
+feature-fed,1.0,0,0.0,SIMULATED

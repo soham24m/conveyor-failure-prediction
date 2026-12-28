@@ -1,0 +1,9 @@
+start,end,kind,component,severity,source,sensors,features,label
+299.0,,transient_event,driven_bearing,14.997586902428797,detected,acc_driven,"rms,peak,kurtosis,crest_factor,skewness,envelope_energy",SIMULATED
+300.0,315.0,impact,driven_bearing,1.0,injected,acc_driven,"rms,envelope_energy,gmf,sideband",SIMULATED
+600.0,,transient_event,gearbox,16.499576689338166,detected,acc_gb_housing,"rms,peak,kurtosis,crest_factor,skewness,envelope_energy",SIMULATED
+600.0,780.0,tooth_crack_or_chip,gearbox,1.0,injected,acc_gb_housing,"rms,envelope_energy,gmf,sideband",SIMULATED
+721.0,,progressive_degradation,gearbox,111.76231325425334,detected,acc_gb_housing,"rms,peak,kurtosis,crest_factor,skewness,envelope_energy",SIMULATED
+1000.0,,transient_event,driven_bearing,22.447144007857535,detected,acc_driven,"rms,peak,kurtosis,crest_factor,skewness,envelope_energy",SIMULATED
+1000.0,1200.0,lubrication_loss,driven_bearing,1.0,injected,acc_driven,"rms,envelope_energy,gmf,sideband",SIMULATED
+1121.0,,progressive_degradation,driven_bearing,146.03713198719612,detected,acc_driven,"rms,peak,kurtosis,crest_factor,skewness,envelope_energy",SIMULATED

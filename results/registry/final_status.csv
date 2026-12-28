@@ -1,0 +1,8 @@
+component,type,parent,sensor_ids,failure_modes,state,health_index,last_time,completeness,active_event,label,twin
+test_rig,machine,,[],[],healthy,,,1.0,,SIMULATED,
+motor,motor,test_rig,"['acc_motor', 'tach', 'current', 'temp_motor']",['overload'],healthy,,,1.0,,SIMULATED,
+gearbox,gearbox,test_rig,"['acc_gb_housing', 'temp_gb_oil']","['tooth_crack_or_chip', 'wear']",healthy,-0.5123344490029437,1799.0,1.0,,SIMULATED,GearTwin
+gb_input_bearing,bearing,gearbox,"['acc_gb_input', 'temp_gb_input']","['outer_race', 'inner_race', 'roller']",healthy,,,1.0,,SIMULATED,
+gb_output_bearing,bearing,gearbox,"['acc_gb_output', 'temp_gb_output']","['outer_race', 'inner_race', 'roller']",healthy,,,1.0,,SIMULATED,
+gear_pair,gear pair,gearbox,['acc_gb_housing'],"['tooth_crack_or_chip', 'wear']",healthy,,,1.0,,SIMULATED,GearTwin
+driven_bearing,bearing,test_rig,"['acc_driven', 'temp_driven', 'load']","['impact', 'lubrication_loss', 'overload', 'outer_race', 'inner_race']",healthy,-0.06498510580208665,1799.0,1.0,,SIMULATED,BearingTwin

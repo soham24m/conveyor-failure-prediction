@@ -1,6 +1,6 @@
-kind,start_s,end_s,severity
-impact,180,200.0,1.0
-lubrication_loss,420,510.0,0.8
-overload,660,720.0,0.5
-intermittent_race_fault,900,1080.0,1.0
-progressive_fault,1200,1800.0,1.0
+kind,start_s,end_s,severity,label
+impact,180,200.0,1.0,SIMULATED
+lubrication_loss,420,510.0,0.8,SIMULATED
+overload,660,720.0,0.5,SIMULATED
+intermittent_race_fault,900,1080.0,1.0,SIMULATED
+progressive_fault,1200,1800.0,1.0,SIMULATED

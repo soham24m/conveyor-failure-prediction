@@ -352,8 +352,9 @@ state followed the gearbox after its chip remained active. The log is
 - Gear signals and faults are SIMULATED with assumed tooth count, amplitudes,
   noise, sidebands, and growth rates.
 - The rules use GMF amplitude, sideband energy, and simple CUSUM thresholds.
-- The MachineTwin combines states only. Coupling and cascade logic remain a
-  TODO until physical relationships and data are available.
+- Day 11's MachineTwin only combined states. Day 12 adds an assumed dependency
+  graph and throughput estimate, but physical coupling still needs real
+  relationships and measurements.
 - The bearing component still uses the existing signal-level simulator and
   does not use real gearbox measurements.
 
@@ -377,3 +378,92 @@ state followed the gearbox after its chip remained active. The log is
   `PYTHONPATH=fedex-hackathon/backend python3 -m pytest -q` because plain pytest
   also discovers that separate folder's tests. Run `pyflakes src scripts tests`
   for lint checks.
+
+## Sensors and data capture
+
+`config/sensors.yaml` is a **SIMULATED** catalogue of assumed typical sensor
+values, not manufacturer specifications. It covers the motor, gearbox, two
+gearbox bearings, and driven bearing. The local DAQ emits per-sensor rates,
+clock offset/jitter, and optional dropout windows. `src/sensing/schema.py`
+checks rate, units, timestamps, clipping, stale values, and gaps.
+
+Run `python3 scripts/make_sensor_table.py` to regenerate `docs/SENSORS.md`, or
+`python3 scripts/run_registry_demo.py` for the 30-minute rig capture and
+`results/sensing/data_quality_demo.csv`.
+
+Limitations: every added sensor value and physical response is assumed and
+SIMULATED. The DAQ is a local generator, not a networked acquisition device.
+The sensor table is `docs/SENSORS.md`, and the dropout quality output is
+`results/sensing/data_quality_demo.csv`.
+
+## Component registry and tracking
+
+`src/registry/registry.py` maps sensor IDs to twins, stores component state,
+event traceability, and sensor quality in SQLite, and exports CSV files.
+Run `python3 scripts/run_registry_demo.py`. The final status is in
+`results/registry/final_status.csv`; events record supporting sensor and
+feature names.
+
+Limitations: status history is demonstrated for the attached bearing and
+gearbox twins. Other catalogued subcomponents are inventory entries without
+their own real sensor streams or calibrated twin.
+The timeline is `figures/registry_timeline.png`.
+
+## Computation study
+
+Run `python3 scripts/run_compute_study.py`. It reports per-sensor calculated
+float32 data volume, measured feature/twin time and platform, a 30-minute
+healthy false-alarm count, and raw-fed versus feature-fed results. The graphic
+is `figures/compute_volume_vs_time.png`.
+
+Limitations: rates and feature payload size are assumed. Timings are measured
+on one machine and vary by hardware/load. Rigs-per-machine is a direct estimate.
+The output records the platform. On the captured run the measured three-bearing,
+gearbox, and motor-feature processing factor was about 0.0087 seconds per
+simulated second, giving an inference-path estimate of about 115 rigs. Scalar
+channel validation and database writes are outside that timing. The float32 volume
+calculation was about 1.58 GB/hour raw versus 0.55 MB/hour feature payload.
+Feature-fed and raw-fed states agreed on the seeded event, with zero false
+alarms in each 30-minute healthy stretch. These results describe this code and
+machine only.
+
+## Gearbox data and sensor ablation
+
+Run `python3 scripts/run_sensor_ablation.py`. It compares mesh amplitude with
+mesh plus FM4 and sideband-level indicators and writes
+`results/sensing/sensor_ablation.csv` and `figures/sensor_ablation.png`.
+Gear indicators and their simplified definitions are in
+`src/gearbox/features.py`.
+
+Limitations: results are SIMULATED with assumed 24-tooth geometry and fault
+shapes. Temperature/current aid uses explicit simple rules. The low-frequency
+speed estimator can mistake unrelated vibration for shaft speed.
+In the current medium-severity ablation, temperature changed none of the
+recorded rates. Motor current raised overload detection from 95% to 100%, and
+tachometer raised wear detection from 55% to 95%. Impact was detected in 55%
+of trials with every sensor subset, so the simple rules remain weak for that
+simulated cause. The speed estimator's clean simulated error was 4.79 rpm.
+
+## Connections and throughput
+
+`config/machine.yaml` documents assumed dependency gains and delays.
+`MachineTwin` reports the worst state, a throughput estimate, and a
+**CANDIDATE** first-failing component. Run
+`python3 scripts/run_cascade_demo.py`; see `results/machine/cascade_log.csv`
+and `figures/cascade_timeline.png`.
+
+Limitations: dependency graph and capacity mapping are assumptions. The
+candidate is not a diagnosis, and the simulation does not prove physical
+cascading failure or throughput loss on a real machine.
+For this scenario the gearbox was the correct first-source candidate in 20/20
+seeded runs. The demo entered gearbox transient state at 480 seconds and
+progressive degradation at 660 seconds. The bearing impact entered transient
+state at 900 seconds. The throughput estimate fell from 1.0 to 0.8 and then
+0.2 while the simulated gear fault remained active.
+
+## Day 12 report outputs
+
+Run `python3 scripts/make_day12_report_assets.py` after the result scripts to
+regenerate `docs/COMPONENT_INVENTORY.md`, `figures/system_architecture.png`,
+and `results/summary_tables.md`. See `docs/STATE.md` and `docs/DECISIONS.md`
+for completion status and choices.

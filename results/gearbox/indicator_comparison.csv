@@ -1,0 +1,7 @@
+fault,model,detected,delay_s,label
+healthy,mesh amplitude only,False,,SIMULATED
+healthy,mesh + FM4 + sideband level,False,,SIMULATED
+chip,mesh amplitude only,False,,SIMULATED
+chip,mesh + FM4 + sideband level,True,0.0,SIMULATED
+wear,mesh amplitude only,True,123.0,SIMULATED
+wear,mesh + FM4 + sideband level,True,22.0,SIMULATED

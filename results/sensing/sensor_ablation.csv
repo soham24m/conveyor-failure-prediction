@@ -1,0 +1,33 @@
+fault,sensor_subset,runs,detection_rate,mean_delay_s,delay_basis,correct_cause_rate,label
+impact,accelerometer only,20,0.55,1.0,one-window assumed cadence,0.55,SIMULATED
+impact,accelerometer + temperature,20,0.55,1.0,one-window assumed cadence,0.55,SIMULATED
+impact,accelerometer + temperature + motor current,20,0.55,1.0,one-window assumed cadence,0.55,SIMULATED
+impact,accelerometer + temperature + motor current + tachometer,20,0.55,1.0,one-window assumed cadence,0.55,SIMULATED
+lubrication_loss,accelerometer only,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+lubrication_loss,accelerometer + temperature,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+lubrication_loss,accelerometer + temperature + motor current,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+lubrication_loss,accelerometer + temperature + motor current + tachometer,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+overload,accelerometer only,20,0.95,1.0,one-window assumed cadence,0.95,SIMULATED
+overload,accelerometer + temperature,20,0.95,1.0,one-window assumed cadence,0.95,SIMULATED
+overload,accelerometer + temperature + motor current,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+overload,accelerometer + temperature + motor current + tachometer,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+outer_race,accelerometer only,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+outer_race,accelerometer + temperature,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+outer_race,accelerometer + temperature + motor current,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+outer_race,accelerometer + temperature + motor current + tachometer,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+inner_race,accelerometer only,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+inner_race,accelerometer + temperature,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+inner_race,accelerometer + temperature + motor current,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+inner_race,accelerometer + temperature + motor current + tachometer,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+gear_chip,accelerometer only,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+gear_chip,accelerometer + temperature,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+gear_chip,accelerometer + temperature + motor current,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+gear_chip,accelerometer + temperature + motor current + tachometer,20,1.0,1.0,one-window assumed cadence,1.0,SIMULATED
+gear_wear,accelerometer only,20,0.55,1.0,one-window assumed cadence,0.55,SIMULATED
+gear_wear,accelerometer + temperature,20,0.55,1.0,one-window assumed cadence,0.55,SIMULATED
+gear_wear,accelerometer + temperature + motor current,20,0.55,1.0,one-window assumed cadence,0.55,SIMULATED
+gear_wear,accelerometer + temperature + motor current + tachometer,20,0.95,1.0,one-window assumed cadence,0.95,SIMULATED
+accelerometer_dropout,accelerometer only,20,1.0,1.0,one-window assumed cadence,0.0,SIMULATED
+accelerometer_dropout,accelerometer + temperature,20,1.0,1.0,one-window assumed cadence,0.0,SIMULATED
+accelerometer_dropout,accelerometer + temperature + motor current,20,1.0,1.0,one-window assumed cadence,0.0,SIMULATED
+accelerometer_dropout,accelerometer + temperature + motor current + tachometer,20,1.0,1.0,one-window assumed cadence,0.0,SIMULATED

@@ -28,6 +28,7 @@ DEMO_EVENTS = [
 PROGRESSIVE_START_S = 1200  # Progressive fault begins in the final ten demo minutes.
 PROGRESSIVE_SEVERITY = 0.8  # Assumed progressive damage scale for the synthetic example.
 BATCH_RUNS_PER_KIND = 20  # Required independent randomized runs per event kind.
+SEVERITY_LEVELS = {"low": 0.4, "medium": 0.8, "high": 1.2}  # Assumed dimensionless synthetic severities.
 BATCH_DURATION_S = 500  # Long enough to evaluate the 300-second progressive-state rule.
 BATCH_EVENT_START_S = 60  # Leave one minute of healthy baseline before the test event.
 BATCH_EVENT_DURATION_S = 30  # Assumed transient event duration in the batch experiment.
@@ -39,18 +40,18 @@ STATE_COLORS = {"healthy": "#74c476", "transient_event": "#fd8d3c",
 
 
 def run_one(duration_s: int, events: list[Event], progressive_start_s: float | None,
-            seed: int) -> tuple[pd.DataFrame, list[dict]]:
+            seed: int, progressive_severity: float = PROGRESSIVE_SEVERITY) -> tuple[pd.DataFrame, list[dict]]:
     """Run one synthetic machine stream through a fresh twin."""
     machine = MachineSimulator(duration_s, events=events, progressive_start_s=progressive_start_s,
-                               progressive_severity=PROGRESSIVE_SEVERITY, seed=seed)
+                               progressive_severity=progressive_severity, seed=seed)
     twin = BearingTwin()
     rows, event_log = [], []
     previous_state = None
     for message in machine.stream():
         condition = twin.ingest(message)
-        rows.append({key: condition[key] for key in ("time", "rpm", "health_index", "residual", "state", "reason")})
+        rows.append({**{key: condition[key] for key in ("time", "rpm", "health_index", "residual", "state", "reason")}, "label":"SIMULATED"})
         if condition["state"] != previous_state:
-            event_log.append({"time": message["t"], "state": condition["state"], "reason": condition["reason"]})
+            event_log.append({"time": message["t"], "state": condition["state"], "reason": condition["reason"], "label":"SIMULATED"})
             previous_state = condition["state"]
     return pd.DataFrame(rows), event_log
 
@@ -60,38 +61,40 @@ def batch_experiment() -> tuple[pd.DataFrame, pd.DataFrame]:
     event_kinds = (*SUPPORTED_EVENTS, "progressive_fault")
     metric_rows, confusion_rows = [], []
     for kind_index, kind in enumerate(event_kinds):
-        delays, detected, false_per_hour, correct = [], 0, [], 0
-        for trial in range(BATCH_RUNS_PER_KIND):
-            seed = RANDOM_SEED + 100 * kind_index + trial
-            progressive_start = BATCH_EVENT_START_S if kind == "progressive_fault" else None
-            events = [] if progressive_start is not None else [Event(kind, BATCH_EVENT_START_S,
-                                                                       BATCH_EVENT_DURATION_S, 0.8)]
-            frame, log = run_one(BATCH_DURATION_S, events, progressive_start, seed)
-            states = frame["state"].to_numpy()
-            start_index = int(BATCH_EVENT_START_S / MESSAGE_PERIOD_S)
-            elevated_mask = np.isin(states, ["transient_event", "progressive_degradation"])
-            elevated = np.flatnonzero(elevated_mask[start_index:])
-            was_detected = len(elevated) > 0
-            detected += int(was_detected)
-            delay = float(elevated[0] * MESSAGE_PERIOD_S) if was_detected else np.nan
-            if was_detected:
-                delays.append(delay)
-            healthy_states = states[:start_index]
-            alarm_begins = np.flatnonzero(np.isin(healthy_states, ["transient_event", "progressive_degradation"]))
-            healthy_alerts = sum(index == 0 or healthy_states[index - 1] not in
-                                 {"transient_event", "progressive_degradation"} for index in alarm_begins)
-            false_per_hour.append(float(healthy_alerts / max(start_index / 3600.0, MESSAGE_PERIOD_S / 3600.0)))
-            expected = "progressive_degradation" if kind == "progressive_fault" else "transient_event"
-            observed = ("progressive_degradation" if "progressive_degradation" in states[start_index:]
-                        else "transient_event" if was_detected else "missed")
-            correct += int(observed == expected)
-            confusion_rows.append({"true_kind": kind, "expected_class": expected,
-                                   "twin_class": observed, "count": 1, "trial": trial})
-        metric_rows.append({"kind": kind, "runs": BATCH_RUNS_PER_KIND,
-                            "detection_rate": detected / BATCH_RUNS_PER_KIND,
-                            "mean_detection_delay_s": float(np.mean(delays)) if delays else None,
-                            "false_alarms_per_healthy_hour": float(np.mean(false_per_hour)),
-                            "class_correct_rate": correct / BATCH_RUNS_PER_KIND})
+        for severity_name, severity in SEVERITY_LEVELS.items():
+            delays, detected, false_per_hour, correct = [], 0, [], 0
+            for trial in range(BATCH_RUNS_PER_KIND):
+                seed = RANDOM_SEED + 1000 * kind_index + 100 * list(SEVERITY_LEVELS).index(severity_name) + trial
+                progressive_start = BATCH_EVENT_START_S if kind == "progressive_fault" else None
+                events = [] if progressive_start is not None else [Event(kind, BATCH_EVENT_START_S,
+                                                                           BATCH_EVENT_DURATION_S, severity)]
+                frame, log = run_one(BATCH_DURATION_S, events, progressive_start, seed,
+                                     progressive_severity=severity)
+                states = frame["state"].to_numpy()
+                start_index = int(BATCH_EVENT_START_S / MESSAGE_PERIOD_S)
+                elevated_mask = np.isin(states, ["transient_event", "progressive_degradation"])
+                elevated = np.flatnonzero(elevated_mask[start_index:])
+                was_detected = len(elevated) > 0
+                detected += int(was_detected)
+                delay = float(elevated[0] * MESSAGE_PERIOD_S) if was_detected else np.nan
+                if was_detected: delays.append(delay)
+                healthy_states = states[:start_index]
+                alarm_begins = np.flatnonzero(np.isin(healthy_states, ["transient_event", "progressive_degradation"]))
+                healthy_alerts = sum(index == 0 or healthy_states[index - 1] not in
+                                     {"transient_event", "progressive_degradation"} for index in alarm_begins)
+                false_per_hour.append(float(healthy_alerts / max(start_index / 3600.0, MESSAGE_PERIOD_S / 3600.0)))
+                expected = "progressive_degradation" if kind == "progressive_fault" else "transient_event"
+                observed = ("progressive_degradation" if "progressive_degradation" in states[start_index:]
+                            else "transient_event" if was_detected else "missed")
+                correct += int(observed == expected)
+                confusion_rows.append({"true_kind": kind, "severity": severity_name,
+                                       "expected_class": expected, "twin_class": observed, "count": 1,
+                                       "trial": trial, "label":"SIMULATED"})
+            metric_rows.append({"kind": kind, "severity": severity_name, "runs": BATCH_RUNS_PER_KIND,
+                                "detection_rate": detected / BATCH_RUNS_PER_KIND,
+                                "mean_detection_delay_s": float(np.mean(delays)) if delays else None,
+                                "false_alarms_per_healthy_hour": float(np.mean(false_per_hour)),
+                                "class_correct_rate": correct / BATCH_RUNS_PER_KIND, "label":"SIMULATED"})
     return pd.DataFrame(metric_rows), pd.DataFrame(confusion_rows)
 
 
@@ -128,21 +131,24 @@ def main() -> None:
     figures_dir.mkdir(parents=True, exist_ok=True)
     demo, log = run_one(DEMO_DURATION_S, DEMO_EVENTS, PROGRESSIVE_START_S, RANDOM_SEED)
     pd.DataFrame(log).to_csv(results_dir / "demo_log.csv", index=False)
-    MachineSimulator(DEMO_DURATION_S, events=DEMO_EVENTS,
-                     progressive_start_s=PROGRESSIVE_START_S).ground_truth_events().to_csv(
-                         results_dir / "ground_truth_events.csv", index=False)
-    pd.DataFrame({"time": demo["time"], "state": demo["state"], "health_index": demo["health_index"]}).to_csv(
-        results_dir / "demo_trace.csv", index=False)
+    ground_truth=MachineSimulator(DEMO_DURATION_S, events=DEMO_EVENTS,
+                     progressive_start_s=PROGRESSIVE_START_S).ground_truth_events()
+    ground_truth["label"]="SIMULATED"
+    ground_truth.to_csv(results_dir / "ground_truth_events.csv", index=False)
+    pd.DataFrame({"time": demo["time"], "state": demo["state"], "health_index": demo["health_index"],
+                  "label":"SIMULATED"}).to_csv(results_dir / "demo_trace.csv", index=False)
     metrics, confusion = batch_experiment()
     metrics.to_csv(results_dir / "batch_metrics.csv", index=False)
     confusion.to_csv(results_dir / "confusion_trials.csv", index=False)
     confusion_table = pd.crosstab(confusion["expected_class"], confusion["twin_class"])
-    confusion_table.to_csv(results_dir / "confusion_matrix.csv")
+    confusion_export=confusion_table.copy(); confusion_export["label"]="SIMULATED"
+    confusion_export.to_csv(results_dir / "confusion_matrix.csv")
     summary = {"label": "SIMULATED", "demo_duration_s": DEMO_DURATION_S,
                "events": [{"kind": event.kind, "start_s": event.start_s, "end_s": event.end_s,
                            "severity": event.severity} for event in DEMO_EVENTS],
                "progressive_start_s": PROGRESSIVE_START_S,
-               "batch_runs_per_kind": BATCH_RUNS_PER_KIND,
+               "batch_runs_per_kind_per_severity": BATCH_RUNS_PER_KIND,
+               "severity_levels": SEVERITY_LEVELS,
                "assumptions": ["signal-level model, not finite-element physics", "fault severity and durations are assumed",
                                "gateway stream is simulated locally; no actual network", "state thresholds are simple assumed rules"]}
     (results_dir / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")

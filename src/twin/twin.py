@@ -51,13 +51,17 @@ class BearingTwin(Component):
         t = float(message["t"])
         rpm = float(message["rpm"])
         load = float(message["load"])
-        samples = np.asarray(message["samples"], dtype=float)
-        if samples.shape != (20480,) or not np.isfinite(samples).all():
-            raise ValueError("message samples must contain 20,480 finite values")
+        if "feature_values" in message:
+            feature_vector = np.asarray(message["feature_values"], dtype=float)
+            if feature_vector.shape != (6,) or not np.isfinite(feature_vector).all():
+                raise ValueError("feature-fed messages require six finite bearing features")
+        else:
+            samples = np.asarray(message["samples"], dtype=float)
+            if samples.shape != (20480,) or not np.isfinite(samples).all():
+                raise ValueError("message samples must contain 20,480 finite values")
+            feature_vector = features(samples, SAMPLE_RATE_HZ, OUTER_RACE_ORDER * rpm / 60.0)
         gap = self.previous_t is not None and t - self.previous_t > DATA_GAP_MULTIPLIER * MESSAGE_PERIOD_S
         self.previous_t = t
-        bpfo = OUTER_RACE_ORDER * rpm / 60.0
-        feature_vector = features(samples, SAMPLE_RATE_HZ, bpfo)
         measured_rms = float(feature_vector[0])
         physics_factor = (rpm / self.base_rpm if self.base_rpm else 1.0) * np.sqrt(load / self.base_load if self.base_load else 1.0)
         expected = (self.base_expected * physics_factor) if self.base_expected is not None else measured_rms
@@ -111,6 +115,14 @@ class BearingTwin(Component):
                        "residual": float(residual), "state": state, "reason": reason,
                        "features": feature_vector.tolist()}
         return self.current_condition()
+
+    def ingest_features(self, message) -> dict:
+        """Consume edge features with the same state logic as raw-fed input."""
+        vals = dict(zip(message.feature_names, message.values))
+        ordered = [vals[name] for name in
+                   ("rms", "peak", "kurtosis", "crest_factor", "skewness", "envelope_energy")]
+        return self.ingest({"t": message.t_start, "rpm": message.rpm, "load": message.load,
+                            "feature_values": ordered})
 
     def current_condition(self) -> dict:
         """Return latest condition fields, including the reusable feature vector."""

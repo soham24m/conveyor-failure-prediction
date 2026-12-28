@@ -1,0 +1,6 @@
+stage,median_s,p95_s,label
+bearing_feature_extraction_median_s,0.001534041999548208,0.001757212500524474,MEASURED
+twin_step_median_s,1.5745850032544694e-05,1.7699374984658787e-05,MEASURED
+gearbox_twin_step_median_s,0.0006369789989548735,0.0006897122018926893,MEASURED
+whole_rig_3_bearings_gearbox_motor_feature_path,0.008672613611110542,,MEASURED per SIMULATED second
+estimated_rigs_realtime,115.3054943804822,,ESTIMATE

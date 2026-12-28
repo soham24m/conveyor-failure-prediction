@@ -28,11 +28,16 @@
     }
   ],
   "progressive_start_s": 1200,
-  "batch_runs_per_kind": 20,
   "assumptions": [
     "signal-level model, not finite-element physics",
     "fault severity and durations are assumed",
     "gateway stream is simulated locally; no actual network",
     "state thresholds are simple assumed rules"
-  ]
+  ],
+  "batch_runs_per_kind_per_severity": 20,
+  "severity_levels": {
+    "low": 0.4,
+    "medium": 0.8,
+    "high": 1.2
+  }
 }

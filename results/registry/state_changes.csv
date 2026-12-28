@@ -1,0 +1,12 @@
+time,component,from_state,to_state,reason,label
+299.0,driven_bearing,healthy,transient_event,Residual rose recently and remains elevated.,SIMULATED
+315.0,driven_bearing,transient_event,recovered,Residual returned below the event-end threshold after an alarm.,SIMULATED
+316.0,driven_bearing,recovered,healthy,Residual is within the learned healthy range.,SIMULATED
+600.0,gearbox,healthy,transient_event,Gear mesh amplitude or sideband energy rose recently.,SIMULATED
+721.0,gearbox,transient_event,progressive_degradation,Gear mesh residual remained elevated beyond transient duration.,SIMULATED
+780.0,gearbox,progressive_degradation,recovered,Gear mesh residual returned below the event-end threshold.,SIMULATED
+781.0,gearbox,recovered,healthy,GMF amplitude and sideband energy remain near baseline.,SIMULATED
+1000.0,driven_bearing,healthy,transient_event,Residual rose recently and remains elevated.,SIMULATED
+1121.0,driven_bearing,transient_event,progressive_degradation,Residual remained elevated beyond the transient duration range.,SIMULATED
+1200.0,driven_bearing,progressive_degradation,recovered,Residual returned below the event-end threshold after an alarm.,SIMULATED
+1201.0,driven_bearing,recovered,healthy,Residual is within the learned healthy range.,SIMULATED

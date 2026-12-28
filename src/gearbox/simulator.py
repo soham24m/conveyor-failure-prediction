@@ -13,6 +13,7 @@ BASE_RPM = 2000.0  # Assumed shaft speed for the demo gear pair.
 BASE_LOAD = 1.0  # Normalized assumed gearbox load.
 NOISE_STD = 0.20  # Assumed sensor noise level.
 GMF_AMPLITUDE = 0.25  # Assumed healthy gear mesh vibration amplitude.
+SHAFT_HARMONIC_AMPLITUDE = 0.08  # Assumed observable once-per-revolution vibration for speed estimation.
 GMF_HARMONIC_TWO = 0.08  # Assumed healthy second mesh harmonic amplitude.
 GMF_HARMONIC_THREE = 0.03  # Assumed healthy third mesh harmonic amplitude.
 CHIP_IMPULSE_AMPLITUDE = 0.8  # Assumed once-per-revolution chip impulse amplitude.
@@ -79,7 +80,8 @@ class GearSimulator:
                     + GMF_HARMONIC_THREE * np.sin(2 * np.pi * 3 * gmf * t))
             if sideband:
                 mesh *= 1 + sideband * np.cos(2 * np.pi * shaft * t)
-            x = mesh + self.rng.normal(0, NOISE_STD, SAMPLES_PER_MESSAGE)
+            shaft_component = SHAFT_HARMONIC_AMPLITUDE * np.sin(2 * np.pi * shaft * t)
+            x = mesh + shaft_component + self.rng.normal(0, NOISE_STD, SAMPLES_PER_MESSAGE)
             if impulse:
                 phase = np.mod(t * shaft, 1.0)
                 x += impulse * np.exp(-phase * 40) * (phase < 0.08)

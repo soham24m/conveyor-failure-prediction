@@ -1,0 +1,1201 @@
+time,bearing,gearbox,machine,throughput,candidate,root_cause_chain,propagated_effects,label
+0.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+2.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+3.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+4.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+5.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+6.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+7.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+8.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+9.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+10.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+11.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+12.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+13.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+14.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+15.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+16.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+17.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+18.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+19.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+20.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+21.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+22.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+23.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+24.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+25.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+26.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+27.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+28.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+29.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+30.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+31.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+32.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+33.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+34.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+35.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+36.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+37.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+38.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+39.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+40.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+41.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+42.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+43.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+44.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+45.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+46.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+47.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+48.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+49.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+50.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+51.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+52.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+53.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+54.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+55.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+56.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+57.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+58.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+59.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+60.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+61.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+62.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+63.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+64.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+65.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+66.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+67.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+68.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+69.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+70.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+71.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+72.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+73.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+74.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+75.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+76.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+77.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+78.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+79.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+80.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+81.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+82.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+83.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+84.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+85.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+86.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+87.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+88.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+89.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+90.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+91.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+92.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+93.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+94.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+95.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+96.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+97.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+98.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+99.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+100.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+101.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+102.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+103.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+104.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+105.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+106.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+107.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+108.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+109.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+110.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+111.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+112.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+113.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+114.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,,SIMULATED
+115.0,healthy,recovered,recovered,1.0,,,,SIMULATED
+116.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+117.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+118.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+119.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+120.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+121.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+122.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+123.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+124.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+125.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+126.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+127.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+128.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+129.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+130.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+131.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+132.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+133.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+134.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+135.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+136.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+137.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+138.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+139.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+140.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+141.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+142.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+143.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+144.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+145.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+146.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+147.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+148.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+149.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+150.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+151.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+152.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+153.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+154.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+155.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+156.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+157.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+158.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+159.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+160.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+161.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+162.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+163.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+164.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+165.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+166.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+167.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+168.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+169.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+170.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+171.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+172.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+173.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+174.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+175.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+176.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+177.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+178.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+179.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+180.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+181.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+182.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+183.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+184.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+185.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+186.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+187.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+188.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+189.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+190.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+191.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+192.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+193.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+194.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+195.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+196.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+197.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+198.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+199.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+200.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+201.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+202.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+203.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+204.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+205.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+206.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+207.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+208.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+209.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+210.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+211.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+212.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+213.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+214.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+215.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+216.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+217.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+218.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+219.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+220.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+221.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+222.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+223.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+224.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+225.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+226.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+227.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+228.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+229.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+230.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+231.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+232.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+233.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+234.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+235.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+236.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+237.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+238.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+239.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+240.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+241.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+242.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+243.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+244.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+245.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+246.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+247.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+248.0,healthy,recovered,recovered,1.0,,,,SIMULATED
+249.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+250.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+251.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+252.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+253.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+254.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+255.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+256.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+257.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+258.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+259.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+260.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+261.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+262.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+263.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+264.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+265.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+266.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+267.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+268.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+269.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+270.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+271.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+272.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+273.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+274.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+275.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+276.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+277.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+278.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+279.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+280.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+281.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+282.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+283.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+284.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+285.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+286.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+287.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+288.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+289.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+290.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+291.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+292.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+293.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+294.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+295.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+296.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+297.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+298.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+299.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+300.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+301.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+302.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+303.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+304.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+305.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+306.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+307.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+308.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+309.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+310.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+311.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+312.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+313.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+314.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+315.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+316.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+317.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+318.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+319.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+320.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+321.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+322.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+323.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+324.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+325.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+326.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+327.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+328.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+329.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+330.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+331.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+332.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+333.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+334.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+335.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+336.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+337.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+338.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+339.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+340.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+341.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+342.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+343.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+344.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+345.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+346.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+347.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+348.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+349.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+350.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+351.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+352.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+353.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+354.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+355.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+356.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+357.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+358.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+359.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+360.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+361.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+362.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+363.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+364.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+365.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+366.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+367.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+368.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+369.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+370.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+371.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+372.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+373.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+374.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+375.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+376.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+377.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+378.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+379.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+380.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+381.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+382.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+383.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+384.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+385.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+386.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+387.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+388.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+389.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+390.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+391.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+392.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+393.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+394.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+395.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+396.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+397.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,,SIMULATED
+398.0,healthy,recovered,recovered,1.0,,,,SIMULATED
+399.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+400.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+401.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+402.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+403.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+404.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+405.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+406.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+407.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+408.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+409.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+410.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+411.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+412.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+413.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+414.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+415.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+416.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+417.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+418.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+419.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+420.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+421.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+422.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+423.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+424.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+425.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+426.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+427.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+428.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+429.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+430.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+431.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+432.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+433.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+434.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+435.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+436.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+437.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+438.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+439.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+440.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+441.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+442.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+443.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+444.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+445.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+446.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+447.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+448.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+449.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+450.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+451.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+452.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+453.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+454.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+455.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+456.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+457.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+458.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+459.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+460.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+461.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+462.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+463.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+464.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+465.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+466.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+467.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+468.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+469.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+470.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+471.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+472.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+473.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+474.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+475.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+476.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+477.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+478.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+479.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+480.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,,SIMULATED
+481.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,,SIMULATED
+482.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,vibration_leakage@482.0s,SIMULATED
+483.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+484.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+485.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+486.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+487.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+488.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+489.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+490.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+491.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+492.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+493.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+494.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+495.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+496.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+497.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+498.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+499.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+500.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+501.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+502.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+503.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+504.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+505.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+506.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+507.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+508.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+509.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+510.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+511.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+512.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+513.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+514.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+515.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+516.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+517.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+518.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+519.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+520.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+521.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+522.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+523.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+524.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+525.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+526.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+527.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+528.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+529.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+530.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+531.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+532.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+533.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+534.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+535.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+536.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+537.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+538.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+539.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+540.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+541.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+542.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+543.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+544.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+545.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+546.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+547.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+548.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+549.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+550.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+551.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+552.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+553.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+554.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+555.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+556.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+557.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+558.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+559.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+560.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+561.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+562.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+563.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+564.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+565.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+566.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+567.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+568.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+569.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+570.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+571.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+572.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+573.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+574.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+575.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+576.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+577.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+578.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+579.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+580.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+581.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+582.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+583.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+584.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+585.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+586.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+587.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+588.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+589.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+590.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+591.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+592.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+593.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+594.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+595.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+596.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+597.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+598.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+599.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+600.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+601.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+602.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+603.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+604.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+605.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+606.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+607.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+608.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+609.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+610.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+611.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+612.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+613.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+614.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+615.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+616.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+617.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+618.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+619.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+620.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+621.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+622.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+623.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+624.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+625.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+626.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+627.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+628.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+629.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+630.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+631.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+632.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+633.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+634.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+635.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+636.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+637.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+638.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+639.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+640.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+641.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+642.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+643.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+644.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+645.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+646.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+647.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+648.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+649.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+650.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+651.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+652.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+653.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+654.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+655.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+656.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+657.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+658.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+659.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+660.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+661.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+662.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+663.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+664.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+665.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+666.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+667.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+668.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+669.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+670.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+671.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+672.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+673.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+674.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+675.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+676.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+677.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+678.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+679.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+680.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+681.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+682.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+683.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+684.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+685.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+686.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+687.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+688.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+689.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+690.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+691.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+692.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+693.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+694.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+695.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+696.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+697.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+698.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+699.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+700.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+701.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+702.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+703.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+704.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+705.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+706.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+707.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+708.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+709.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+710.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+711.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+712.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+713.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+714.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+715.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+716.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+717.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+718.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+719.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+720.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+721.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+722.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+723.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+724.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+725.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+726.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+727.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+728.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+729.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+730.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+731.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+732.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+733.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+734.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+735.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+736.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+737.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+738.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+739.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+740.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+741.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+742.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+743.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+744.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+745.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+746.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+747.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+748.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+749.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+750.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+751.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+752.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+753.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+754.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+755.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+756.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+757.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+758.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+759.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+760.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+761.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+762.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+763.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+764.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+765.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+766.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+767.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+768.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+769.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+770.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+771.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+772.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+773.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+774.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+775.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+776.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+777.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+778.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+779.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+780.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+781.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+782.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+783.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+784.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+785.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+786.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+787.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+788.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+789.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+790.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+791.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+792.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+793.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+794.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+795.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+796.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+797.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+798.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+799.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+800.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+801.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+802.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+803.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+804.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+805.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+806.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+807.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+808.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+809.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+810.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+811.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+812.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+813.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+814.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+815.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+816.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+817.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+818.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+819.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+820.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+821.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+822.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+823.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+824.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+825.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+826.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+827.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+828.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+829.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+830.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+831.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+832.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+833.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+834.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+835.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+836.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+837.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+838.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+839.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+840.0,healthy,progressive_degradation,progressive_degradation,0.2,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+841.0,healthy,progressive_degradation,progressive_degradation,0.23370266641756354,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+842.0,healthy,progressive_degradation,progressive_degradation,0.34581692886468174,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,current_ripple@483.0s; vibration_leakage@482.0s,SIMULATED
+843.0,healthy,recovered,recovered,1.0,,,,SIMULATED
+844.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+845.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+846.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+847.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+848.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+849.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+850.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+851.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+852.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+853.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+854.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+855.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+856.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+857.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+858.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+859.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+860.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+861.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+862.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+863.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+864.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+865.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+866.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+867.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+868.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+869.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+870.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+871.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+872.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+873.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+874.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+875.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+876.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+877.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+878.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+879.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+880.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+881.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+882.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+883.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+884.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+885.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+886.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+887.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+888.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+889.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+890.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+891.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+892.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+893.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+894.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+895.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+896.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+897.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+898.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+899.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+900.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+901.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+902.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+903.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+904.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+905.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+906.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+907.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+908.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+909.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+910.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+911.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+912.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+913.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+914.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+915.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+916.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+917.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+918.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+919.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+920.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+921.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+922.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+923.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+924.0,transient_event,transient_event,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+925.0,transient_event,recovered,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+926.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+927.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+928.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+929.0,transient_event,healthy,transient_event,0.8,bearing,bearing -> throughput_loss,,SIMULATED
+930.0,recovered,healthy,recovered,1.0,,,,SIMULATED
+931.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+932.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+933.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+934.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+935.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+936.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+937.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+938.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+939.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+940.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+941.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+942.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+943.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+944.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+945.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+946.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+947.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+948.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+949.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+950.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+951.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+952.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+953.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+954.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+955.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+956.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+957.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+958.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+959.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+960.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+961.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+962.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+963.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+964.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+965.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+966.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+967.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+968.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+969.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+970.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+971.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+972.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+973.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+974.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+975.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+976.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+977.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+978.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+979.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+980.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+981.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+982.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+983.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+984.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+985.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+986.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+987.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+988.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+989.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+990.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+991.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+992.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+993.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+994.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+995.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+996.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+997.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+998.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+999.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1000.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1001.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1002.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1003.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1004.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1005.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1006.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1007.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1008.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1009.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1010.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1011.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1012.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1013.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1014.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1015.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1016.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1017.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1018.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1019.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1020.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1021.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1022.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1023.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1024.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1025.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1026.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1027.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1028.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1029.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1030.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1031.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1032.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1033.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1034.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1035.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1036.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1037.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1038.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1039.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1040.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1041.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1042.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1043.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1044.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1045.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1046.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1047.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1048.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1049.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1050.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1051.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1052.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1053.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1054.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1055.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1056.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1057.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1058.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1059.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1060.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1061.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1062.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1063.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1064.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1065.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1066.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1067.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1068.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1069.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1070.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1071.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1072.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1073.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1074.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1075.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1076.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1077.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1078.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1079.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1080.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1081.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1082.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1083.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1084.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1085.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1086.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1087.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1088.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1089.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1090.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1091.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1092.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1093.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1094.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1095.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1096.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1097.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1098.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1099.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1100.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1101.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1102.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1103.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1104.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,,SIMULATED
+1105.0,healthy,transient_event,transient_event,0.8,gearbox,gearbox -> current_ripple -> vibration_leakage -> throughput_loss,,SIMULATED
+1106.0,healthy,recovered,recovered,1.0,,,,SIMULATED
+1107.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1108.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1109.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1110.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1111.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1112.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1113.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1114.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1115.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1116.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1117.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1118.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1119.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1120.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1121.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1122.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1123.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1124.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1125.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1126.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1127.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1128.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1129.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1130.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1131.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1132.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1133.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1134.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1135.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1136.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1137.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1138.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1139.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1140.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1141.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1142.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1143.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1144.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1145.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1146.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1147.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1148.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1149.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1150.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1151.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1152.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1153.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1154.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1155.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1156.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1157.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1158.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1159.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1160.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1161.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1162.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1163.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1164.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1165.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1166.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1167.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1168.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1169.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1170.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1171.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1172.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1173.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1174.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1175.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1176.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1177.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1178.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1179.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1180.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1181.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1182.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1183.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1184.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1185.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1186.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1187.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1188.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1189.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1190.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1191.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1192.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1193.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1194.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1195.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1196.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1197.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1198.0,healthy,healthy,healthy,1.0,,,,SIMULATED
+1199.0,healthy,healthy,healthy,1.0,,,,SIMULATED

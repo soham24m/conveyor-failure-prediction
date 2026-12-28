@@ -1,0 +1,15 @@
+label: SIMULATED; assumed typical values, not manufacturer specifications
+sensors:
+  - {sensor_id: acc_motor, type: accelerometer, component_id: motor, location: motor housing, quantity: vibration acceleration, unit: m/s^2, fs: 20000, bits: 16, range: [-50, 50], mounting: stud mounted radial}
+  - {sensor_id: acc_gb_housing, type: accelerometer, component_id: gearbox, location: gearbox housing near gear mesh, quantity: vibration acceleration, unit: m/s^2, fs: 20000, bits: 16, range: [-50, 50], mounting: stud mounted radial}
+  - {sensor_id: acc_gb_input, type: accelerometer, component_id: gb_input_bearing, location: gearbox input bearing housing, quantity: vibration acceleration, unit: m/s^2, fs: 20000, bits: 16, range: [-50, 50], mounting: stud mounted radial}
+  - {sensor_id: acc_gb_output, type: accelerometer, component_id: gb_output_bearing, location: gearbox output bearing housing, quantity: vibration acceleration, unit: m/s^2, fs: 20000, bits: 16, range: [-50, 50], mounting: stud mounted radial}
+  - {sensor_id: acc_driven, type: accelerometer, component_id: driven_bearing, location: driven shaft bearing housing, quantity: vibration acceleration, unit: m/s^2, fs: 20000, bits: 16, range: [-50, 50], mounting: stud mounted radial}
+  - {sensor_id: tach, type: tachometer, component_id: motor, location: motor shaft, quantity: speed, unit: rpm, fs: 10, bits: 16, range: [0, 5000], mounting: optical pickup, mode: rpm value}
+  - {sensor_id: current, type: current_sensor, component_id: motor, location: motor phase lead, quantity: current, unit: A, fs: 10000, bits: 16, range: [0, 100], mounting: isolated clamp}
+  - {sensor_id: temp_motor, type: temperature, component_id: motor, location: motor housing, quantity: temperature, unit: degC, fs: 1, bits: 16, range: [-20, 150], mounting: surface bonded}
+  - {sensor_id: temp_gb_oil, type: temperature, component_id: gearbox, location: gearbox oil sump, quantity: temperature, unit: degC, fs: 1, bits: 16, range: [-20, 150], mounting: immersed probe}
+  - {sensor_id: temp_gb_input, type: temperature, component_id: gb_input_bearing, location: input bearing housing, quantity: temperature, unit: degC, fs: 1, bits: 16, range: [-20, 150], mounting: surface bonded}
+  - {sensor_id: temp_gb_output, type: temperature, component_id: gb_output_bearing, location: output bearing housing, quantity: temperature, unit: degC, fs: 1, bits: 16, range: [-20, 150], mounting: surface bonded}
+  - {sensor_id: temp_driven, type: temperature, component_id: driven_bearing, location: driven bearing housing, quantity: temperature, unit: degC, fs: 1, bits: 16, range: [-20, 150], mounting: surface bonded}
+  - {sensor_id: load, type: torque_sensor, component_id: driven_shaft, location: driven shaft coupling, quantity: torque, unit: Nm, fs: 10, bits: 16, range: [0, 500], mounting: inline torque transducer}
