@@ -16,6 +16,9 @@ MOTOR_BASELINE_MESSAGES = 60
 MOTOR_EWMA_ALPHA = 0.12
 MOTOR_CUSUM_DRIFT = 0.5
 MOTOR_CUSUM_THRESHOLD = 150.0
+MOTOR_CLEAR_CUSUM_THRESHOLD = 2.0
+MOTOR_CLEAR_RESIDUAL_Z = 0.5
+MOTOR_CLEAR_MESSAGES = 5
 MOTOR_RESIDUAL_SCALE_FLOOR_C = 0.08
 MOTOR_OVERLOAD_CURRENT_RATIO = 1.15
 MOTOR_TREND_WINDOW_S = 90.0
@@ -40,6 +43,8 @@ class MotorTwin(Component):
         self.residual_scale = MOTOR_RESIDUAL_SCALE_FLOOR_C
         self.cusum = 0.0
         self.elevated_since = None
+        self.clear_count = 0
+        self.ended = False
         self.residual_history: deque[tuple[float, float]] = deque(maxlen=int(MOTOR_TREND_WINDOW_S) + 2)
         self.temperature_history: deque[float] = deque(maxlen=MOTOR_STUCK_MESSAGES)
         self.latest = {"time": None, "component": "motor", "state": "healthy", "health_index": 0.0,
@@ -86,6 +91,13 @@ class MotorTwin(Component):
             self.cusum = max(0.0, self.cusum + normalized - MOTOR_CUSUM_DRIFT)
         if self.cusum >= MOTOR_CUSUM_THRESHOLD and self.elevated_since is None:
             self.elevated_since = t
+        if (self.elevated_since is not None and self.cusum <= MOTOR_CLEAR_CUSUM_THRESHOLD
+                and normalized <= MOTOR_CLEAR_RESIDUAL_Z):
+            self.clear_count += 1
+            if self.clear_count >= MOTOR_CLEAR_MESSAGES:
+                self.elevated_since = None; self.cusum = 0.0; self.clear_count = 0; self.ended = True
+        else:
+            self.clear_count = 0
         old_smoothed = self.latest.get("smoothed_residual")
         smoothed = residual if old_smoothed is None else MOTOR_EWMA_ALPHA * residual + (1 - MOTOR_EWMA_ALPHA) * old_smoothed
         self.residual_history.append((t, smoothed))
@@ -103,6 +115,9 @@ class MotorTwin(Component):
             state, reason = "progressive_degradation", "Positive thermal residual is sustained and rising."
         elif self.elevated_since is not None:
             state, reason = "transient_event", "Thermal residual CUSUM crossed its named threshold."
+        elif self.ended:
+            state, reason = "recovered", "Thermal residual returned below the named hysteresis clear thresholds."
+            self.ended = False
         else:
             state, reason = "healthy", "Measured temperature follows the fitted thermal response."
         self.latest = {"time": t, "component": "motor", "state": state,
