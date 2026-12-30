@@ -28,3 +28,13 @@ MachineTwin wrapper were present. Day 11 outputs and prior tests were present.
 All synthetic data and assumed rig values are labelled SIMULATED. The only real
 data reference remains IMS 2nd_test. Any recalled readme fact stays UNVERIFIED
 and must be verified against the readme.
+
+## Day 13 gearbox data status (2026-12-30)
+
+- Starting branch: `day12-sensing-registry`, commit `1da8b4c`; the Day 12 checkout's uncommitted user files were left untouched in a separate worktree.
+- Baseline checks: 40 tests passed; `pyflakes src scripts tests` passed before Day 13 work.
+- Selected Kaggle candidate: PHM 2009 gearbox fault dataset, Kaggle card reports 394.96 MB and 110 files. Card license is Unknown. The card preview lists the input-side and output-side accelerometers plus tachometer for `Run_1.csv`.
+- The Kaggle CLI is unavailable here and no authenticated session is configured. No raw data was downloaded and no Kaggle access restriction was bypassed.
+- Loader, explicit metadata manifest contract, analysis runner, and real-window GearTwin replay were added. Runners skip with a plain message and write not-run artifacts when files or a verified manifest are absent.
+- Real-data cold-start, supervised, load-level, ablation, and replay results: **not run: data unavailable**. Simulated-versus-real comparison has simulated ratios only; real ratios are empty.
+- Dataset-specific rate, condition mapping, load levels, units, and tooth/speed facts remain unstated in the accessible Kaggle card. A metadata manifest must be transcribed from the dataset's included `readme2.docx` before any real analysis.

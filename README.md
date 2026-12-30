@@ -409,6 +409,39 @@ gearbox twins. Other catalogued subcomponents are inventory entries without
 their own real sensor streams or calibrated twin.
 The timeline is `figures/registry_timeline.png`.
 
+## Gearbox on real data
+
+The selected candidate is the Kaggle mirror of the PHM 2009 gearbox fault
+dataset. Its card reports 394.96 MB and 110 files, but lists the license as
+Unknown. It points to an included `readme2.docx` for details. The accessible
+card does not state sample rate, load levels, run-to-condition mapping, or
+units, so the analysis does not guess them. See
+[`docs/GEARBOX_DATASET.md`](docs/GEARBOX_DATASET.md) and
+[`docs/KAGGLE_SETUP.md`](docs/KAGGLE_SETUP.md).
+
+```bash
+python3 scripts/run_gearbox_real.py --sample 12
+python3 scripts/run_gearbox_real.py
+python3 scripts/run_gearbox_twin_real.py
+```
+
+Current status:
+
+| Result | Status |
+|---|---|
+| Cold-start detection vs supervised classifier | Not run: Kaggle data and verified manifest unavailable |
+| Per-load performance and feature ablation | Not run: load metadata not available |
+| Real vs SIMULATED feature direction and ratio | Real side not run; simulated ratios are in `results/gearbox_real/simulated_comparison.csv` |
+| GearTwin replay | Not run: data unavailable; joined stream will be labelled SEMI-SYNTHETIC |
+
+![Real gearbox result status](figures/gearbox_real_summary.png)
+
+Limitations: no real-data performance claim is made; the Kaggle card's license
+is Unknown; data rate, physical units, tooth geometry, load, and exact run
+labels remain unverified; the loader requires metadata transcribed from the
+dataset documentation; all available fault waveforms in the comparison are
+SIMULATED.
+
 ## Computation study
 
 Run `python3 scripts/run_compute_study.py`. It reports per-sensor calculated

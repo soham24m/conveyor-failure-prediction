@@ -2,6 +2,7 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 data/ims/
+data/gearbox/
 results/real/*
 !results/real/.gitkeep
 results/mplconfig/

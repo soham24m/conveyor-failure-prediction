@@ -1,0 +1,14 @@
+feature,real_ratio,simulated_ratio,real_direction,simulated_direction
+rms,,,not run: data unavailable,not run
+peak,,,not run: data unavailable,not run
+kurtosis,,,not run: data unavailable,not run
+skewness,,,not run: data unavailable,not run
+crest_factor,,,not run: data unavailable,not run
+band_low,,,not run: data unavailable,not run
+band_mid,,,not run: data unavailable,not run
+band_high,,,not run: data unavailable,not run
+envelope_energy,,,not run: data unavailable,not run
+gmf,,,not run: data unavailable,not run
+sideband,,,not run: data unavailable,not run
+fm4,,,not run: data unavailable,not run
+sideband_level_factor,,,not run: data unavailable,not run

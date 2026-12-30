@@ -32,3 +32,12 @@
   and SQLite persistence are not included in that real-time factor.
 - Timing outputs state the current platform string and are run-specific. Rig
   count is a direct reciprocal estimate, not a benchmark claim.
+
+## Day 13 decisions
+
+- Selected the Kaggle PHM 2009 gearbox mirror because its page reports a 394.96 MB download and gearbox vibration/tachometer content. Its license is listed as Unknown, so redistribution is not assumed.
+- Did not download data because the Kaggle CLI and authenticated session are unavailable. No credentials were inspected or access restrictions bypassed.
+- Required a local `data/gearbox/metadata.csv` mapping from the dataset documentation. Sampling rate, condition, load, and sensor channel are not guessed from run filenames.
+- Used one-second non-overlapping windows. If verified shaft speed or tooth count is not in the metadata, the feature extractor estimates dominant shaft and mesh peaks from the window spectrum and records that method. FM4 is unavailable when too few revolutions fit in a window.
+- Kept the existing Isolation Forest and Mahalanobis detectors. The cold-start threshold is the 95th percentile of training scores from up to three healthy training recordings; all splits are by recording.
+- Marked every real-data result not run while the required data and manifest are unavailable. Existing simulated data is used only for an explicitly SIMULATED feature direction/ratio table.
