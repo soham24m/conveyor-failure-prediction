@@ -1,0 +1,3 @@
+start,end,kind,component,severity,source,sensors,features,label
+574.0,,transient_event,motor,0.7918542086144146,detected,"current,tach,temp_motor","state,health_index",SIMULATED
+574.0,,transient_event,motor,0.782952165304336,detected,"current,tach,temp_motor","state,health_index",SIMULATED

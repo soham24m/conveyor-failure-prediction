@@ -1,0 +1,2 @@
+label,alpha_fit,beta_fit,capacity_normalized,time_constant_s,baseline_messages,heldout_rmse_c,train_recordings,heldout_recording
+SIMULATED,0.0003670246027459405,0.005357268981046909,1.0,186.66227205276178,60,0.044143387313512056,4,sim-profile-900

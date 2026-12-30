@@ -1,0 +1,3 @@
+time,component,from_state,to_state,reason,label
+574.0,motor,healthy,transient_event,Thermal residual CUSUM crossed its named threshold.,SIMULATED
+574.0,motor,healthy,transient_event,Thermal residual CUSUM crossed its named threshold.,SIMULATED

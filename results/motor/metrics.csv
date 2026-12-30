@@ -1,0 +1,13 @@
+label,fault,severity,detection_rate,mean_delay_s,false_alarms_per_healthy_hour,correct_label_rate,missed,expected_label
+SIMULATED,cooling_loss,0.2,1.0,126.6,0.0,1.0,0,progressive_degradation
+SIMULATED,cooling_loss,0.4,1.0,82.7,0.0,1.0,0,progressive_degradation
+SIMULATED,cooling_loss,0.6,1.0,65.3,0.0,1.0,0,progressive_degradation
+SIMULATED,overload,0.2,1.0,0.15,0.0,1.0,0,transient_event
+SIMULATED,overload,0.4,1.0,0.0,0.0,1.0,0,transient_event
+SIMULATED,overload,0.6,1.0,0.0,0.0,1.0,0,transient_event
+SIMULATED,stuck_temperature,0.2,1.0,9.0,0.0,1.0,0,data_gap
+SIMULATED,stuck_temperature,0.4,1.0,9.0,0.0,1.0,0,data_gap
+SIMULATED,stuck_temperature,0.6,1.0,9.0,0.0,1.0,0,data_gap
+SIMULATED,temperature_dropout,0.2,1.0,0.0,0.0,1.0,0,data_gap
+SIMULATED,temperature_dropout,0.4,1.0,0.0,0.0,1.0,0,data_gap
+SIMULATED,temperature_dropout,0.6,1.0,0.0,0.0,1.0,0,data_gap

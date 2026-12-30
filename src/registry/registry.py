@@ -41,19 +41,27 @@ class Registry:
         else:
             result = twin.ingest_features(message)
         entry = self.components[cid]; old = entry["state"]
-        entry.update(state=result.get("state", old), health_index=result.get("health_index"),
-                     last_time=message.t_start)
+        self.update_state(cid, message.t_start, result.get("state", old), result.get("health_index"),
+                          result.get("reason", ""), result.get("label", "SIMULATED"))
+        return result
+
+    def update_state(self, component_id, timestamp, state, health_index=None, reason="", label="SIMULATED"):
+        """Persist a component's current state and every state transition."""
+        if component_id not in self.components:
+            raise KeyError(f"Unknown component {component_id}")
+        entry = self.components[component_id]; old = entry["state"]
+        entry.update(state=str(state), health_index=health_index, last_time=float(timestamp), label=label)
         if entry["state"] != old:
             with self.db() as db:
                 db.execute("INSERT INTO state_changes VALUES(?,?,?,?,?,?)",
-                           (message.t_start, cid, old, entry["state"], result.get("reason", ""), "SIMULATED"))
-            if entry["state"] in {"healthy", "recovered"}: entry["active_event"] = ""
-            if entry["state"] in {"transient_event", "progressive_degradation"}:
-                names = ["rms", "peak", "kurtosis", "crest_factor", "skewness", "envelope_energy"]
-                self.record_event(message.t_start, None, entry["state"], cid,
-                                  float(result.get("health_index") or 0.0), "detected",
-                                  [message.sensor_id], names)
-        return result
+                           (float(timestamp), component_id, old, entry["state"], reason, label))
+            if entry["state"] in {"healthy", "recovered"}:
+                entry["active_event"] = ""
+            elif entry["state"] in {"transient_event", "progressive_degradation", "data_gap", "failed"}:
+                self.record_event(float(timestamp), None, entry["state"], component_id,
+                                  float(health_index or 0.0), "detected", entry["sensor_ids"],
+                                  ["state", "health_index"])
+        return dict(entry)
 
     def record_health(self, timestamp, sensor_id, completeness, issues):
         cid = self.sensor_to_component.get(sensor_id)
@@ -92,3 +100,12 @@ class Registry:
                 cur = db.execute(f"SELECT * FROM {table}"); rows = cur.fetchall(); headers = [c[0] for c in cur.description]
             with open(Path(directory)/(table+".csv"), "w", newline="", encoding="utf-8") as f:
                 writer = csv.writer(f, lineterminator="\n"); writer.writerow(headers); writer.writerows(rows)
+        with open(Path(directory) / "final_status.csv", "w", newline="", encoding="utf-8") as f:
+            rows = self.status()
+            fields = ["component", "type", "parent", "sensor_ids", "failure_modes", "state",
+                      "health_index", "last_time", "completeness", "active_event", "label", "twin"]
+            writer = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
+            writer.writeheader()
+            for row in rows:
+                writer.writerow({key: ";".join(value) if isinstance(value, list) else value
+                                 for key, value in row.items()})

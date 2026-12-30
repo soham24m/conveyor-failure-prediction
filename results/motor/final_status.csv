@@ -1,0 +1,2 @@
+component,type,parent,sensor_ids,failure_modes,state,health_index,last_time,completeness,active_event,label,twin
+motor,motor,test_rig,current;tach;temp_motor,overload;cooling_loss;sensor_fault,healthy,0.6692824707170462,599.0,1.0,,SIMULATED,MotorTwin
