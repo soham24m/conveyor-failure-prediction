@@ -41,3 +41,14 @@
 - Used one-second non-overlapping windows. If verified shaft speed or tooth count is not in the metadata, the feature extractor estimates dominant shaft and mesh peaks from the window spectrum and records that method. FM4 is unavailable when too few revolutions fit in a window.
 - Kept the existing Isolation Forest and Mahalanobis detectors. The cold-start threshold is the 95th percentile of training scores from up to three healthy training recordings; all splits are by recording.
 - Marked every real-data result not run while the required data and manifest are unavailable. Existing simulated data is used only for an explicitly SIMULATED feature direction/ratio table.
+
+## Day 14 and machine decisions
+
+- Motor input uses one SIMULATED sample per second: current, speed, load, coolant, and winding temperature. Four independent profiles fit the model; a separate fifth profile measures held-out error.
+- Absolute thermal capacity cannot be estimated separately from heating/cooling coefficients with only current and temperature. The model sets normalized `C=1` and estimates `a/C` and `b/C` by least squares.
+- Thermal residual CUSUM was tuned on 20 healthy SIMULATED profiles. Threshold 14 produced 18 transitions to alarm; threshold 150 produced zero in that tuning batch and detected all five weak cooling-loss probes. A separate 20-profile set is used for the reportable false-alarm rate. This is still only simulator tuning.
+- Motor fault severities are cooling reductions 20/40/60%, current increases 20/40/60% for 60 seconds, and temperature stuck/dropout spans of 10/30/60 seconds. Sensor faults are scored as data-gap detection, not transient/progressive classification.
+- The machine graph uses named assumed gain/delay values in `config/machine.yaml`. It does not fabricate target-component sensor readings; it reports delayed coupling effects, a throughput estimate, and a CANDIDATE chain.
+- Overlapping first-fault onsets within five seconds and any active data gap make the machine result inconclusive. This deliberately favors abstention over choosing a source from weak evidence.
+- Machine throughput is the minimum estimated component capacity. Health-to-capacity mapping is a demonstration rule, not measured production throughput.
+- Maintenance thresholds in `src/components/decision.py` are rule-based demo values and are explicitly marked unvalidated.

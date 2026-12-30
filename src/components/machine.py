@@ -9,6 +9,8 @@ except ModuleNotFoundError:
 
 STATE_PRIORITY = {"healthy": 0, "recovered": 1, "data_gap": 2,
                   "transient_event": 3, "progressive_degradation": 4, "failed": 5}
+ROOT_CAUSE_TIE_WINDOW_S = 5.0
+HEALTH_TO_CAPACITY_SCALE = 0.01
 
 
 class MachineTwin:
@@ -51,25 +53,47 @@ class MachineTwin:
             factor = (0.0 if state == "failed" else 1.0 if state in {"healthy", "recovered"} else
                       (0.8 if state == "transient_event" else max(0.2, 1.0-min(abs(float(health))*0.01, 0.8))))
             capacities.append(factor)
-        candidate = min(self.onsets, key=self.onsets.get) if self.onsets else None
-        chain = []
-        if candidate:
-            chain = [candidate]
-            chain.extend(edge["effect"] for edge in self.dependencies if edge["source"] == candidate)
-            chain.append("throughput_loss")
         now = max((item.get("time") for item in conditions if item.get("time") is not None), default=0.0)
         effects = self.propagated_effects(now)
+        active = [key for key, item in self.latest.items()
+                  if item.get("state") not in {"healthy", "recovered"}]
+        uncertain = any(item.get("state") == "data_gap" for item in conditions)
+        ordered_onsets = sorted((self.onsets[key], key) for key in active if key in self.onsets)
+        tied = len(ordered_onsets) > 1 and ordered_onsets[1][0] - ordered_onsets[0][0] <= ROOT_CAUSE_TIE_WINDOW_S
+        candidate = ordered_onsets[0][1] if ordered_onsets and not tied and not uncertain else None
+        throughput = min(capacities, default=1.0)
+        state = "inconclusive" if tied or uncertain else worst.get("state", "healthy")
+        reason = ("Evidence is weak because component onsets overlap." if tied else
+                  "Evidence is incomplete because a component has a data gap." if uncertain else
+                  worst.get("reason", "No component reports a fault."))
+        chain = self._candidate_chain(candidate, effects) if candidate else []
+        if chain and throughput < 1.0 and chain[-1] != "throughput loss":
+            chain.append("throughput loss")
         return {"time": now,
-                "state": worst.get("state", "healthy"), "components_not_healthy": affected,
-                "reason": worst.get("reason", "No component reports a fault."),
-                "throughput": float(min(capacities, default=1.0)),
+                "state": state, "components_not_healthy": affected,
+                "reason": reason,
+                "throughput": float(throughput),
                 "first_failing_candidate": {"component": candidate, "label": "CANDIDATE"} if candidate else None,
-                "root_cause_chain": chain, "propagated_effects": effects}
+                "root_cause_chain": chain, "root_cause_label": "CANDIDATE" if chain else "inconclusive",
+                "propagated_effects": effects}
+
+    @staticmethod
+    def _candidate_chain(candidate, effects):
+        source_phrase = {"motor": "motor overload or overheating", "gearbox": "gear fault",
+                         "driven_bearing": "bearing fault"}.get(candidate, candidate)
+        chain = [source_phrase]
+        active = [item["effect"] for item in effects if item["source"] == candidate]
+        if "gearbox_load_increase" in active: chain.append("gearbox load increase")
+        if "current_ripple" in active: chain.append("motor current ripple rise")
+        if "vibration_leakage" in active: chain.append("neighbouring vibration rise")
+        return chain
 
     def propagated_effects(self, time_s: float) -> list[dict]:
         """Return dependency edges whose assumed delay elapsed after source onset."""
         active = {key for key, value in self.latest.items()
                   if value.get("state") not in {"healthy", "recovered"}}
-        return [{**edge, "active_at_s": self.onsets[edge["source"]] + edge["delay_s"], "label": "SIMULATED"}
+        return [{**edge, "active_at_s": self.onsets[edge["source"]] + edge["delay_s"],
+                 "intensity": min(1.0, abs(float(self.latest[edge["source"]].get("health_index") or 0.0))
+                                  * HEALTH_TO_CAPACITY_SCALE * edge["gain"]), "label": "SIMULATED"}
                 for edge in self.dependencies if edge["source"] in active and edge["source"] in self.onsets
                 and time_s >= self.onsets[edge["source"]] + edge["delay_s"]]

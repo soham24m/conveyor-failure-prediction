@@ -1,0 +1,1201 @@
+scenario,time,machine_state,throughput,candidate,root_cause_chain,motor_state,gearbox_state,bearing_state,label
+motor_cooling_loss,0,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,5,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,10,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,15,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,20,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,25,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,30,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,35,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,40,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,45,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,50,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,55,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,60,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,65,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,70,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,75,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,80,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,85,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,90,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,95,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,100,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,105,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,110,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,115,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,120,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,125,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,130,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,135,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,140,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,145,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,150,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,155,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,160,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,165,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,170,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,175,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,180,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,185,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,190,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,195,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,200,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,205,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,210,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,215,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,220,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,225,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,230,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,235,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,240,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,245,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,250,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,255,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,260,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,265,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,270,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,275,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,280,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,285,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,290,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,295,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+motor_cooling_loss,300,progressive_degradation,0.8,motor,motor overload or overheating -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,305,progressive_degradation,0.798,motor,motor overload or overheating -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,310,progressive_degradation,0.796,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,315,progressive_degradation,0.794,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,320,progressive_degradation,0.792,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,325,progressive_degradation,0.79,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,330,progressive_degradation,0.788,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,335,progressive_degradation,0.786,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,340,progressive_degradation,0.784,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,345,progressive_degradation,0.782,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,350,progressive_degradation,0.78,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,355,progressive_degradation,0.778,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,360,progressive_degradation,0.776,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,365,progressive_degradation,0.774,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,370,progressive_degradation,0.772,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,375,progressive_degradation,0.77,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,380,progressive_degradation,0.768,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,385,progressive_degradation,0.766,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,390,progressive_degradation,0.764,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,395,progressive_degradation,0.762,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,400,progressive_degradation,0.76,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,405,progressive_degradation,0.758,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,410,progressive_degradation,0.756,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,415,progressive_degradation,0.754,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,420,progressive_degradation,0.752,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,425,progressive_degradation,0.75,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,430,progressive_degradation,0.748,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,435,progressive_degradation,0.746,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,440,progressive_degradation,0.744,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,445,progressive_degradation,0.742,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,450,progressive_degradation,0.74,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,455,progressive_degradation,0.738,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,460,progressive_degradation,0.736,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,465,progressive_degradation,0.734,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,470,progressive_degradation,0.732,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,475,progressive_degradation,0.73,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,480,progressive_degradation,0.728,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,485,progressive_degradation,0.726,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,490,progressive_degradation,0.724,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,495,progressive_degradation,0.722,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,500,progressive_degradation,0.72,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,505,progressive_degradation,0.718,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,510,progressive_degradation,0.716,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,515,progressive_degradation,0.714,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,520,progressive_degradation,0.712,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,525,progressive_degradation,0.71,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,530,progressive_degradation,0.708,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,535,progressive_degradation,0.706,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,540,progressive_degradation,0.704,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,545,progressive_degradation,0.702,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,550,progressive_degradation,0.7,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,555,progressive_degradation,0.698,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,560,progressive_degradation,0.696,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,565,progressive_degradation,0.694,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,570,progressive_degradation,0.692,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,575,progressive_degradation,0.69,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,580,progressive_degradation,0.688,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,585,progressive_degradation,0.6859999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,590,progressive_degradation,0.6839999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,595,progressive_degradation,0.6819999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,600,progressive_degradation,0.6799999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,605,progressive_degradation,0.6779999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,610,progressive_degradation,0.6759999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,615,progressive_degradation,0.6739999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,620,progressive_degradation,0.672,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,625,progressive_degradation,0.6699999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,630,progressive_degradation,0.6679999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,635,progressive_degradation,0.6659999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,640,progressive_degradation,0.6639999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,645,progressive_degradation,0.662,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,650,progressive_degradation,0.6599999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,655,progressive_degradation,0.6579999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,660,progressive_degradation,0.656,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,665,progressive_degradation,0.6539999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,670,progressive_degradation,0.652,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,675,progressive_degradation,0.6499999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,680,progressive_degradation,0.6479999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,685,progressive_degradation,0.646,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,690,progressive_degradation,0.6439999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,695,progressive_degradation,0.642,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,700,progressive_degradation,0.64,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,705,progressive_degradation,0.6379999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,710,progressive_degradation,0.636,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,715,progressive_degradation,0.6339999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,720,progressive_degradation,0.632,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,725,progressive_degradation,0.63,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,730,progressive_degradation,0.6279999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,735,progressive_degradation,0.6259999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,740,progressive_degradation,0.624,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,745,progressive_degradation,0.622,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,750,progressive_degradation,0.62,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,755,progressive_degradation,0.6179999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,760,progressive_degradation,0.6159999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,765,progressive_degradation,0.614,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,770,progressive_degradation,0.6120000000000001,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,775,progressive_degradation,0.61,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,780,progressive_degradation,0.608,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,785,progressive_degradation,0.6059999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,790,progressive_degradation,0.604,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,795,progressive_degradation,0.6020000000000001,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,800,progressive_degradation,0.6,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,805,progressive_degradation,0.598,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,810,progressive_degradation,0.5959999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,815,progressive_degradation,0.594,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,820,progressive_degradation,0.5920000000000001,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,825,progressive_degradation,0.59,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,830,progressive_degradation,0.588,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,835,progressive_degradation,0.5859999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,840,progressive_degradation,0.584,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,845,progressive_degradation,0.5820000000000001,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,850,progressive_degradation,0.5800000000000001,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,855,progressive_degradation,0.578,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,860,progressive_degradation,0.576,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,865,progressive_degradation,0.574,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,870,progressive_degradation,0.5720000000000001,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,875,progressive_degradation,0.5700000000000001,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,880,progressive_degradation,0.568,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,885,progressive_degradation,0.566,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,890,progressive_degradation,0.5640000000000001,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,895,progressive_degradation,0.562,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,900,progressive_degradation,0.56,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,905,progressive_degradation,0.5579999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,910,progressive_degradation,0.5559999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,915,progressive_degradation,0.554,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,920,progressive_degradation,0.552,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,925,progressive_degradation,0.55,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,930,progressive_degradation,0.548,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,935,progressive_degradation,0.5459999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,940,progressive_degradation,0.544,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,945,progressive_degradation,0.542,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,950,progressive_degradation,0.54,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,955,progressive_degradation,0.538,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,960,progressive_degradation,0.5359999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,965,progressive_degradation,0.534,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,970,progressive_degradation,0.532,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,975,progressive_degradation,0.53,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,980,progressive_degradation,0.528,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,985,progressive_degradation,0.5259999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,990,progressive_degradation,0.524,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,995,progressive_degradation,0.522,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1000,progressive_degradation,0.52,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1005,progressive_degradation,0.518,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1010,progressive_degradation,0.516,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1015,progressive_degradation,0.514,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1020,progressive_degradation,0.512,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1025,progressive_degradation,0.51,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1030,progressive_degradation,0.508,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1035,progressive_degradation,0.506,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1040,progressive_degradation,0.504,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1045,progressive_degradation,0.502,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1050,progressive_degradation,0.5,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1055,progressive_degradation,0.498,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1060,progressive_degradation,0.4959999999999999,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1065,progressive_degradation,0.494,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1070,progressive_degradation,0.492,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1075,progressive_degradation,0.49,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1080,progressive_degradation,0.488,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1085,progressive_degradation,0.486,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1090,progressive_degradation,0.484,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1095,progressive_degradation,0.482,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1100,progressive_degradation,0.48,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1105,progressive_degradation,0.478,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1110,progressive_degradation,0.476,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1115,progressive_degradation,0.474,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1120,progressive_degradation,0.472,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1125,progressive_degradation,0.47,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1130,progressive_degradation,0.46799999999999997,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1135,progressive_degradation,0.46599999999999997,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1140,progressive_degradation,0.46399999999999997,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1145,progressive_degradation,0.46199999999999997,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1150,progressive_degradation,0.45999999999999996,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1155,progressive_degradation,0.45799999999999996,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1160,progressive_degradation,0.45599999999999996,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1165,progressive_degradation,0.45399999999999996,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1170,progressive_degradation,0.45199999999999996,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1175,progressive_degradation,0.44999999999999996,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1180,progressive_degradation,0.44799999999999995,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1185,progressive_degradation,0.44599999999999995,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1190,progressive_degradation,0.44399999999999995,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+motor_cooling_loss,1195,progressive_degradation,0.44199999999999995,motor,motor overload or overheating -> gearbox load increase -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+gear_chip,0,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,5,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,10,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,15,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,20,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,25,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,30,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,35,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,40,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,45,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,50,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,55,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,60,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,65,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,70,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,75,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,80,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,85,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,90,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,95,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,100,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,105,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,110,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,115,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,120,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,125,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,130,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,135,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,140,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,145,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,150,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,155,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,160,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,165,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,170,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,175,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,180,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,185,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,190,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,195,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,200,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,205,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,210,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,215,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,220,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,225,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,230,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,235,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,240,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,245,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,250,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,255,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,260,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,265,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,270,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,275,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,280,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,285,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,290,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,295,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+gear_chip,300,transient_event,0.8,gearbox,gear fault -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,305,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,310,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,315,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,320,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,325,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,330,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,335,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,340,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,345,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,350,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,355,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,360,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,365,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,370,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,375,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,380,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,385,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,390,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,395,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,400,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,405,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,410,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,415,transient_event,0.8,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,transient_event,healthy,SIMULATED
+gear_chip,420,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,425,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,430,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,435,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,440,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,445,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,450,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,455,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,460,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,465,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,470,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,475,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,480,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,485,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,490,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,495,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,500,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,505,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,510,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,515,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,520,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,525,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,530,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,535,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,540,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,545,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,550,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,555,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,560,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,565,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,570,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,575,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,580,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,585,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,590,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,595,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,600,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,605,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,610,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,615,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,620,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,625,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,630,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,635,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,640,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,645,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,650,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,655,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,660,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,665,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,670,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,675,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,680,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,685,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,690,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,695,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,700,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,705,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,710,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,715,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,720,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,725,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,730,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,735,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,740,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,745,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,750,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,755,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,760,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,765,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,770,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,775,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,780,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,785,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,790,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,795,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,800,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,805,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,810,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,815,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,820,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,825,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,830,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,835,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,840,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,845,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,850,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,855,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,860,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,865,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,870,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,875,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,880,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,885,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,890,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,895,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,900,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,905,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,910,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,915,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,920,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,925,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,930,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,935,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,940,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,945,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,950,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,955,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,960,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,965,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,970,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,975,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,980,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,985,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,990,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,995,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1000,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1005,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1010,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1015,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1020,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1025,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1030,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1035,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1040,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1045,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1050,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1055,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1060,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1065,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1070,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1075,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1080,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1085,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1090,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1095,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1100,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1105,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1110,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1115,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1120,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1125,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1130,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1135,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1140,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1145,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1150,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1155,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1160,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1165,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1170,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1175,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1180,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1185,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1190,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+gear_chip,1195,progressive_degradation,0.44999999999999996,gearbox,gear fault -> motor current ripple rise -> neighbouring vibration rise -> throughput loss,healthy,progressive_degradation,healthy,SIMULATED
+bearing_impact,0,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,5,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,10,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,15,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,20,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,25,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,30,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,35,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,40,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,45,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,50,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,55,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,60,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,65,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,70,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,75,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,80,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,85,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,90,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,95,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,100,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,105,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,110,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,115,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,120,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,125,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,130,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,135,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,140,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,145,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,150,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,155,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,160,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,165,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,170,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,175,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,180,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,185,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,190,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,195,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,200,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,205,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,210,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,215,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,220,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,225,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,230,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,235,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,240,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,245,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,250,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,255,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,260,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,265,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,270,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,275,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,280,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,285,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,290,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,295,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,300,transient_event,0.8,driven_bearing,bearing fault -> throughput loss,healthy,healthy,transient_event,SIMULATED
+bearing_impact,305,transient_event,0.8,driven_bearing,bearing fault -> neighbouring vibration rise -> throughput loss,healthy,healthy,transient_event,SIMULATED
+bearing_impact,310,transient_event,0.8,driven_bearing,bearing fault -> neighbouring vibration rise -> throughput loss,healthy,healthy,transient_event,SIMULATED
+bearing_impact,315,transient_event,0.8,driven_bearing,bearing fault -> neighbouring vibration rise -> throughput loss,healthy,healthy,transient_event,SIMULATED
+bearing_impact,320,transient_event,0.8,driven_bearing,bearing fault -> neighbouring vibration rise -> throughput loss,healthy,healthy,transient_event,SIMULATED
+bearing_impact,325,transient_event,0.8,driven_bearing,bearing fault -> neighbouring vibration rise -> throughput loss,healthy,healthy,transient_event,SIMULATED
+bearing_impact,330,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,335,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,340,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,345,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,350,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,355,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,360,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,365,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,370,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,375,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,380,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,385,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,390,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,395,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,400,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,405,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,410,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,415,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,420,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,425,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,430,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,435,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,440,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,445,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,450,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,455,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,460,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,465,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,470,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,475,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,480,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,485,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,490,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,495,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,500,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,505,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,510,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,515,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,520,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,525,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,530,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,535,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,540,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,545,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,550,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,555,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,560,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,565,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,570,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,575,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,580,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,585,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,590,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,595,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,600,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,605,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,610,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,615,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,620,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,625,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,630,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,635,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,640,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,645,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,650,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,655,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,660,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,665,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,670,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,675,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,680,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,685,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,690,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,695,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,700,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,705,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,710,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,715,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,720,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,725,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,730,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,735,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,740,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,745,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,750,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,755,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,760,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,765,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,770,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,775,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,780,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,785,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,790,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,795,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,800,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,805,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,810,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,815,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,820,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,825,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,830,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,835,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,840,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,845,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,850,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,855,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,860,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,865,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,870,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,875,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,880,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,885,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,890,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,895,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,900,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,905,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,910,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,915,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,920,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,925,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,930,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,935,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,940,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,945,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,950,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,955,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,960,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,965,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,970,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,975,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,980,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,985,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,990,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,995,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1000,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1005,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1010,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1015,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1020,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1025,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1030,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1035,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1040,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1045,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1050,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1055,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1060,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1065,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1070,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1075,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1080,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1085,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1090,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1095,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1100,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1105,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1110,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1115,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1120,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1125,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1130,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1135,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1140,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1145,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1150,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1155,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1160,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1165,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1170,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1175,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1180,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1185,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1190,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+bearing_impact,1195,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,0,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,5,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,10,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,15,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,20,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,25,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,30,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,35,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,40,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,45,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,50,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,55,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,60,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,65,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,70,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,75,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,80,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,85,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,90,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,95,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,100,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,105,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,110,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,115,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,120,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,125,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,130,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,135,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,140,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,145,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,150,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,155,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,160,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,165,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,170,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,175,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,180,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,185,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,190,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,195,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,200,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,205,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,210,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,215,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,220,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,225,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,230,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,235,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,240,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,245,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,250,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,255,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,260,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,265,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,270,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,275,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,280,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,285,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,290,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,295,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+two_overlapping_faults,300,progressive_degradation,0.5,motor,motor overload or overheating -> throughput loss,progressive_degradation,healthy,healthy,SIMULATED
+two_overlapping_faults,305,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,310,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,315,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,320,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,325,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,330,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,335,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,340,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,345,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,350,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,355,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,360,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,365,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,370,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,375,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,380,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,385,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,390,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,395,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,400,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,405,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,410,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,415,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,420,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,425,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,430,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,435,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,440,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,445,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,450,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,455,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,460,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,465,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,470,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,475,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,480,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,485,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,490,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,495,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,500,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,505,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,510,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,515,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,520,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,525,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,530,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,535,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,540,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,545,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,550,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,555,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,560,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,565,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,570,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,575,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,580,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,585,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,590,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,595,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,600,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,605,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,610,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,615,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,620,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,625,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,630,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,635,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,640,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,645,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,650,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,655,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,660,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,665,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,670,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,675,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,680,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,685,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,690,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,695,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,700,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,705,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,710,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,715,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,720,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,725,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,730,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,735,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,740,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,745,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,750,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,755,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,760,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,765,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,770,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,775,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,780,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,785,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,790,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,795,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,800,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,805,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,810,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,815,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,820,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,825,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,830,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,835,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,840,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,845,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,850,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,855,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,860,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,865,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,870,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,875,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,880,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,885,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,890,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,895,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,900,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,905,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,910,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,915,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,920,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,925,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,930,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,935,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,940,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,945,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,950,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,955,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,960,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,965,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,970,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,975,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,980,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,985,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,990,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,995,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1000,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1005,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1010,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1015,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1020,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1025,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1030,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1035,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1040,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1045,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1050,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1055,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1060,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1065,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1070,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1075,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1080,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1085,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1090,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1095,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1100,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1105,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1110,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1115,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1120,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1125,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1130,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1135,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1140,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1145,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1150,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1155,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1160,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1165,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1170,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1175,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1180,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1185,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1190,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+two_overlapping_faults,1195,inconclusive,0.5,inconclusive,,progressive_degradation,progressive_degradation,healthy,SIMULATED
+sensor_dropout,0,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,5,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,10,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,15,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,20,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,25,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,30,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,35,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,40,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,45,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,50,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,55,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,60,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,65,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,70,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,75,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,80,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,85,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,90,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,95,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,100,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,105,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,110,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,115,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,120,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,125,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,130,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,135,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,140,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,145,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,150,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,155,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,160,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,165,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,170,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,175,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,180,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,185,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,190,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,195,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,200,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,205,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,210,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,215,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,220,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,225,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,230,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,235,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,240,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,245,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,250,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,255,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,260,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,265,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,270,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,275,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,280,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,285,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,290,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,295,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,300,inconclusive,1.0,inconclusive,,healthy,data_gap,healthy,SIMULATED
+sensor_dropout,305,inconclusive,1.0,inconclusive,,healthy,data_gap,healthy,SIMULATED
+sensor_dropout,310,inconclusive,1.0,inconclusive,,healthy,data_gap,healthy,SIMULATED
+sensor_dropout,315,inconclusive,1.0,inconclusive,,healthy,data_gap,healthy,SIMULATED
+sensor_dropout,320,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,325,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,330,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,335,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,340,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,345,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,350,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,355,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,360,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,365,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,370,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,375,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,380,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,385,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,390,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,395,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,400,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,405,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,410,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,415,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,420,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,425,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,430,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,435,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,440,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,445,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,450,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,455,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,460,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,465,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,470,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,475,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,480,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,485,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,490,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,495,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,500,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,505,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,510,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,515,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,520,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,525,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,530,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,535,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,540,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,545,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,550,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,555,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,560,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,565,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,570,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,575,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,580,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,585,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,590,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,595,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,600,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,605,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,610,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,615,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,620,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,625,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,630,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,635,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,640,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,645,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,650,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,655,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,660,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,665,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,670,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,675,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,680,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,685,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,690,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,695,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,700,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,705,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,710,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,715,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,720,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,725,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,730,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,735,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,740,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,745,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,750,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,755,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,760,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,765,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,770,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,775,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,780,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,785,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,790,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,795,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,800,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,805,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,810,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,815,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,820,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,825,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,830,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,835,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,840,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,845,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,850,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,855,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,860,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,865,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,870,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,875,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,880,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,885,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,890,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,895,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,900,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,905,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,910,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,915,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,920,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,925,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,930,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,935,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,940,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,945,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,950,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,955,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,960,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,965,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,970,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,975,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,980,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,985,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,990,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,995,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1000,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1005,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1010,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1015,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1020,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1025,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1030,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1035,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1040,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1045,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1050,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1055,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1060,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1065,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1070,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1075,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1080,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1085,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1090,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1095,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1100,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1105,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1110,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1115,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1120,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1125,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1130,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1135,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1140,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1145,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1150,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1155,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1160,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1165,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1170,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1175,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1180,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1185,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1190,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED
+sensor_dropout,1195,healthy,1.0,inconclusive,,healthy,healthy,healthy,SIMULATED

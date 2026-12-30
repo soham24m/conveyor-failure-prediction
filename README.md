@@ -442,6 +442,92 @@ labels remain unverified; the loader requires metadata transcribed from the
 dataset documentation; all available fault waveforms in the comparison are
 SIMULATED.
 
+## Motor twin
+
+The motor twin compares measured temperature with a fitted first-order thermal
+response. Run the profile fit and fault batch with:
+
+```bash
+python3 scripts/run_motor_twin.py
+```
+
+The fit uses four whole SIMULATED training profiles and one held-out profile.
+It estimates the normalized coefficients `a/C` and `b/C` because absolute
+thermal capacity is not identifiable from current/temperature alone.
+
+| SIMULATED fault | Detection | Delay range across 3 severities | Correct state label |
+|---|---:|---:|---:|
+| Cooling loss | 100% | 65.3–126.6 s | 100% progressive |
+| 60-second overload | 100% | 0.0–0.15 s | 100% transient |
+| Stuck temperature | 100% | 9 s | 100% data gap |
+| Temperature dropout | 100% | 0 s | 100% data gap |
+
+Held-out thermal fit RMSE was **0.0441 degC** using four training profiles
+and a separate held-out profile. Across 20 separate healthy profiles (3.33
+healthy hours), the tuned threshold produced 0 false alarms. The threshold was
+tuned on another 20 simulator profiles, so these figures are not real-motor
+validation. Full rows are in `results/motor/metrics.csv` and `fit.csv`.
+
+![SIMULATED motor twin thermal fit](figures/motor_fit.png)
+
+![SIMULATED motor fault timelines](figures/motor_twin_timeline.png)
+
+Limitations: motor profiles are SIMULATED; no real thermal profile is used;
+temperature model coefficients are not calibrated for a physical motor;
+thresholds are simulator-tuned; the thermal residual has not been validated
+against field data; absolute heat capacity is normalized to one.
+
+## Machine twin (bearing, gearbox, motor)
+
+The machine combines the existing bearing and gearbox twins with the motor
+thermal twin. The graph in `config/machine.yaml` is explicitly assumed; machine
+root chains are CANDIDATE, and missing/overlapping evidence returns
+`inconclusive`.
+
+```bash
+python3 scripts/run_machine_scenarios.py
+python3 scripts/make_status_report.py
+```
+
+The scenario script runs 20 seeds each for motor cooling loss, gear chip,
+bearing impact, overlapping faults, and a sensor dropout burst. It also
+measures false alarms over 30 healthy minutes per seed.
+
+| SIMULATED scenario | Candidate or appropriate abstention | Chain correct | False alarms/hr |
+|---|---:|---:|---:|
+| Motor cooling loss | 20/20 | 20/20 | 0.00 |
+| Gear chip | 20/20 | 20/20 | 0.00 |
+| Bearing impact | 20/20 | 20/20 | 0.00 |
+| Two overlapping faults | 20/20 inconclusive | 20/20 | 0.00 |
+| Sensor dropout | 20/20 inconclusive | 20/20 | 0.00 |
+
+Healthy false alarms were measured on 20 independent 30-minute runs (10 total
+healthy hours). These perfect scenario results check the synthetic rule
+wiring; they do not validate fault localization on a physical machine.
+| Event and state history | `results/machine/event_log.csv`, `scenario_state_changes.csv`, `registry_final.csv` |
+
+![SIMULATED machine scenario strips](figures/machine_scenarios.png)
+
+![SIMULATED machine candidate confusion](figures/machine_confusion.png)
+
+The self-contained HTML snapshot is `reports/machine_status.html`.
+
+Limitations: graph gains, delays, sensor effects, and throughput are assumptions;
+scenario traces are SIMULATED; the one-second step is not a real-time control
+loop; CANDIDATE chains do not establish physical causality; there is no
+field-validated coupling model.
+
+## One-command demo
+
+Run all available Day 13/14 paths and write a summary from saved outputs:
+
+```bash
+python3 scripts/run_all_demo.py
+```
+
+It skips the real gearbox run when data or its verified metadata manifest is
+missing and writes `results/DEMO_SUMMARY.md`.
+
 ## Computation study
 
 Run `python3 scripts/run_compute_study.py`. It reports per-sensor calculated

@@ -1,0 +1,161 @@
+scenario,seed,component,time,event,label
+motor_cooling_loss,0,motor,300,cooling loss injected,SIMULATED
+motor_cooling_loss,1,motor,301,cooling loss injected,SIMULATED
+motor_cooling_loss,2,motor,302,cooling loss injected,SIMULATED
+motor_cooling_loss,3,motor,303,cooling loss injected,SIMULATED
+motor_cooling_loss,4,motor,304,cooling loss injected,SIMULATED
+motor_cooling_loss,5,motor,305,cooling loss injected,SIMULATED
+motor_cooling_loss,6,motor,306,cooling loss injected,SIMULATED
+motor_cooling_loss,7,motor,307,cooling loss injected,SIMULATED
+motor_cooling_loss,8,motor,308,cooling loss injected,SIMULATED
+motor_cooling_loss,9,motor,309,cooling loss injected,SIMULATED
+motor_cooling_loss,10,motor,310,cooling loss injected,SIMULATED
+motor_cooling_loss,11,motor,311,cooling loss injected,SIMULATED
+motor_cooling_loss,12,motor,312,cooling loss injected,SIMULATED
+motor_cooling_loss,13,motor,300,cooling loss injected,SIMULATED
+motor_cooling_loss,14,motor,301,cooling loss injected,SIMULATED
+motor_cooling_loss,15,motor,302,cooling loss injected,SIMULATED
+motor_cooling_loss,16,motor,303,cooling loss injected,SIMULATED
+motor_cooling_loss,17,motor,304,cooling loss injected,SIMULATED
+motor_cooling_loss,18,motor,305,cooling loss injected,SIMULATED
+motor_cooling_loss,19,motor,306,cooling loss injected,SIMULATED
+gear_chip,0,gearbox,300,gear chip injected,SIMULATED
+gear_chip,1,gearbox,301,gear chip injected,SIMULATED
+gear_chip,2,gearbox,302,gear chip injected,SIMULATED
+gear_chip,3,gearbox,303,gear chip injected,SIMULATED
+gear_chip,4,gearbox,304,gear chip injected,SIMULATED
+gear_chip,5,gearbox,305,gear chip injected,SIMULATED
+gear_chip,6,gearbox,306,gear chip injected,SIMULATED
+gear_chip,7,gearbox,307,gear chip injected,SIMULATED
+gear_chip,8,gearbox,308,gear chip injected,SIMULATED
+gear_chip,9,gearbox,309,gear chip injected,SIMULATED
+gear_chip,10,gearbox,310,gear chip injected,SIMULATED
+gear_chip,11,gearbox,311,gear chip injected,SIMULATED
+gear_chip,12,gearbox,312,gear chip injected,SIMULATED
+gear_chip,13,gearbox,300,gear chip injected,SIMULATED
+gear_chip,14,gearbox,301,gear chip injected,SIMULATED
+gear_chip,15,gearbox,302,gear chip injected,SIMULATED
+gear_chip,16,gearbox,303,gear chip injected,SIMULATED
+gear_chip,17,gearbox,304,gear chip injected,SIMULATED
+gear_chip,18,gearbox,305,gear chip injected,SIMULATED
+gear_chip,19,gearbox,306,gear chip injected,SIMULATED
+bearing_impact,0,driven_bearing,300,bearing impact injected,SIMULATED
+bearing_impact,0,driven_bearing,330,bearing impact cleared,SIMULATED
+bearing_impact,1,driven_bearing,301,bearing impact injected,SIMULATED
+bearing_impact,1,driven_bearing,331,bearing impact cleared,SIMULATED
+bearing_impact,2,driven_bearing,302,bearing impact injected,SIMULATED
+bearing_impact,2,driven_bearing,332,bearing impact cleared,SIMULATED
+bearing_impact,3,driven_bearing,303,bearing impact injected,SIMULATED
+bearing_impact,3,driven_bearing,333,bearing impact cleared,SIMULATED
+bearing_impact,4,driven_bearing,304,bearing impact injected,SIMULATED
+bearing_impact,4,driven_bearing,334,bearing impact cleared,SIMULATED
+bearing_impact,5,driven_bearing,305,bearing impact injected,SIMULATED
+bearing_impact,5,driven_bearing,335,bearing impact cleared,SIMULATED
+bearing_impact,6,driven_bearing,306,bearing impact injected,SIMULATED
+bearing_impact,6,driven_bearing,336,bearing impact cleared,SIMULATED
+bearing_impact,7,driven_bearing,307,bearing impact injected,SIMULATED
+bearing_impact,7,driven_bearing,337,bearing impact cleared,SIMULATED
+bearing_impact,8,driven_bearing,308,bearing impact injected,SIMULATED
+bearing_impact,8,driven_bearing,338,bearing impact cleared,SIMULATED
+bearing_impact,9,driven_bearing,309,bearing impact injected,SIMULATED
+bearing_impact,9,driven_bearing,339,bearing impact cleared,SIMULATED
+bearing_impact,10,driven_bearing,310,bearing impact injected,SIMULATED
+bearing_impact,10,driven_bearing,340,bearing impact cleared,SIMULATED
+bearing_impact,11,driven_bearing,311,bearing impact injected,SIMULATED
+bearing_impact,11,driven_bearing,341,bearing impact cleared,SIMULATED
+bearing_impact,12,driven_bearing,312,bearing impact injected,SIMULATED
+bearing_impact,12,driven_bearing,342,bearing impact cleared,SIMULATED
+bearing_impact,13,driven_bearing,300,bearing impact injected,SIMULATED
+bearing_impact,13,driven_bearing,330,bearing impact cleared,SIMULATED
+bearing_impact,14,driven_bearing,301,bearing impact injected,SIMULATED
+bearing_impact,14,driven_bearing,331,bearing impact cleared,SIMULATED
+bearing_impact,15,driven_bearing,302,bearing impact injected,SIMULATED
+bearing_impact,15,driven_bearing,332,bearing impact cleared,SIMULATED
+bearing_impact,16,driven_bearing,303,bearing impact injected,SIMULATED
+bearing_impact,16,driven_bearing,333,bearing impact cleared,SIMULATED
+bearing_impact,17,driven_bearing,304,bearing impact injected,SIMULATED
+bearing_impact,17,driven_bearing,334,bearing impact cleared,SIMULATED
+bearing_impact,18,driven_bearing,305,bearing impact injected,SIMULATED
+bearing_impact,18,driven_bearing,335,bearing impact cleared,SIMULATED
+bearing_impact,19,driven_bearing,306,bearing impact injected,SIMULATED
+bearing_impact,19,driven_bearing,336,bearing impact cleared,SIMULATED
+two_overlapping_faults,0,motor,300,motor cooling loss injected,SIMULATED
+two_overlapping_faults,0,gearbox,302,gear chip injected,SIMULATED
+two_overlapping_faults,1,motor,301,motor cooling loss injected,SIMULATED
+two_overlapping_faults,1,gearbox,303,gear chip injected,SIMULATED
+two_overlapping_faults,2,motor,302,motor cooling loss injected,SIMULATED
+two_overlapping_faults,2,gearbox,304,gear chip injected,SIMULATED
+two_overlapping_faults,3,motor,303,motor cooling loss injected,SIMULATED
+two_overlapping_faults,3,gearbox,305,gear chip injected,SIMULATED
+two_overlapping_faults,4,motor,304,motor cooling loss injected,SIMULATED
+two_overlapping_faults,4,gearbox,306,gear chip injected,SIMULATED
+two_overlapping_faults,5,motor,305,motor cooling loss injected,SIMULATED
+two_overlapping_faults,5,gearbox,307,gear chip injected,SIMULATED
+two_overlapping_faults,6,motor,306,motor cooling loss injected,SIMULATED
+two_overlapping_faults,6,gearbox,308,gear chip injected,SIMULATED
+two_overlapping_faults,7,motor,307,motor cooling loss injected,SIMULATED
+two_overlapping_faults,7,gearbox,309,gear chip injected,SIMULATED
+two_overlapping_faults,8,motor,308,motor cooling loss injected,SIMULATED
+two_overlapping_faults,8,gearbox,310,gear chip injected,SIMULATED
+two_overlapping_faults,9,motor,309,motor cooling loss injected,SIMULATED
+two_overlapping_faults,9,gearbox,311,gear chip injected,SIMULATED
+two_overlapping_faults,10,motor,310,motor cooling loss injected,SIMULATED
+two_overlapping_faults,10,gearbox,312,gear chip injected,SIMULATED
+two_overlapping_faults,11,motor,311,motor cooling loss injected,SIMULATED
+two_overlapping_faults,11,gearbox,313,gear chip injected,SIMULATED
+two_overlapping_faults,12,motor,312,motor cooling loss injected,SIMULATED
+two_overlapping_faults,12,gearbox,314,gear chip injected,SIMULATED
+two_overlapping_faults,13,motor,300,motor cooling loss injected,SIMULATED
+two_overlapping_faults,13,gearbox,302,gear chip injected,SIMULATED
+two_overlapping_faults,14,motor,301,motor cooling loss injected,SIMULATED
+two_overlapping_faults,14,gearbox,303,gear chip injected,SIMULATED
+two_overlapping_faults,15,motor,302,motor cooling loss injected,SIMULATED
+two_overlapping_faults,15,gearbox,304,gear chip injected,SIMULATED
+two_overlapping_faults,16,motor,303,motor cooling loss injected,SIMULATED
+two_overlapping_faults,16,gearbox,305,gear chip injected,SIMULATED
+two_overlapping_faults,17,motor,304,motor cooling loss injected,SIMULATED
+two_overlapping_faults,17,gearbox,306,gear chip injected,SIMULATED
+two_overlapping_faults,18,motor,305,motor cooling loss injected,SIMULATED
+two_overlapping_faults,18,gearbox,307,gear chip injected,SIMULATED
+two_overlapping_faults,19,motor,306,motor cooling loss injected,SIMULATED
+two_overlapping_faults,19,gearbox,308,gear chip injected,SIMULATED
+sensor_dropout,0,gearbox,300,sensor dropout started,SIMULATED
+sensor_dropout,0,gearbox,320,sensor dropout ended,SIMULATED
+sensor_dropout,1,gearbox,301,sensor dropout started,SIMULATED
+sensor_dropout,1,gearbox,321,sensor dropout ended,SIMULATED
+sensor_dropout,2,gearbox,302,sensor dropout started,SIMULATED
+sensor_dropout,2,gearbox,322,sensor dropout ended,SIMULATED
+sensor_dropout,3,gearbox,303,sensor dropout started,SIMULATED
+sensor_dropout,3,gearbox,323,sensor dropout ended,SIMULATED
+sensor_dropout,4,gearbox,304,sensor dropout started,SIMULATED
+sensor_dropout,4,gearbox,324,sensor dropout ended,SIMULATED
+sensor_dropout,5,gearbox,305,sensor dropout started,SIMULATED
+sensor_dropout,5,gearbox,325,sensor dropout ended,SIMULATED
+sensor_dropout,6,gearbox,306,sensor dropout started,SIMULATED
+sensor_dropout,6,gearbox,326,sensor dropout ended,SIMULATED
+sensor_dropout,7,gearbox,307,sensor dropout started,SIMULATED
+sensor_dropout,7,gearbox,327,sensor dropout ended,SIMULATED
+sensor_dropout,8,gearbox,308,sensor dropout started,SIMULATED
+sensor_dropout,8,gearbox,328,sensor dropout ended,SIMULATED
+sensor_dropout,9,gearbox,309,sensor dropout started,SIMULATED
+sensor_dropout,9,gearbox,329,sensor dropout ended,SIMULATED
+sensor_dropout,10,gearbox,310,sensor dropout started,SIMULATED
+sensor_dropout,10,gearbox,330,sensor dropout ended,SIMULATED
+sensor_dropout,11,gearbox,311,sensor dropout started,SIMULATED
+sensor_dropout,11,gearbox,331,sensor dropout ended,SIMULATED
+sensor_dropout,12,gearbox,312,sensor dropout started,SIMULATED
+sensor_dropout,12,gearbox,332,sensor dropout ended,SIMULATED
+sensor_dropout,13,gearbox,300,sensor dropout started,SIMULATED
+sensor_dropout,13,gearbox,320,sensor dropout ended,SIMULATED
+sensor_dropout,14,gearbox,301,sensor dropout started,SIMULATED
+sensor_dropout,14,gearbox,321,sensor dropout ended,SIMULATED
+sensor_dropout,15,gearbox,302,sensor dropout started,SIMULATED
+sensor_dropout,15,gearbox,322,sensor dropout ended,SIMULATED
+sensor_dropout,16,gearbox,303,sensor dropout started,SIMULATED
+sensor_dropout,16,gearbox,323,sensor dropout ended,SIMULATED
+sensor_dropout,17,gearbox,304,sensor dropout started,SIMULATED
+sensor_dropout,17,gearbox,324,sensor dropout ended,SIMULATED
+sensor_dropout,18,gearbox,305,sensor dropout started,SIMULATED
+sensor_dropout,18,gearbox,325,sensor dropout ended,SIMULATED
+sensor_dropout,19,gearbox,306,sensor dropout started,SIMULATED
+sensor_dropout,19,gearbox,326,sensor dropout ended,SIMULATED

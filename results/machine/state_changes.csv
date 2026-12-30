@@ -1,0 +1,15 @@
+time,component,from_state,to_state,reason,label
+300.0,motor,healthy,progressive_degradation,SIMULATED scenario state change,SIMULATED
+300.0,machine,healthy,progressive_degradation,SIMULATED scenario state change,SIMULATED
+300.0,motor,healthy,progressive_degradation,SIMULATED scenario state change,SIMULATED
+300.0,machine,healthy,progressive_degradation,SIMULATED scenario state change,SIMULATED
+300.0,motor,healthy,progressive_degradation,SIMULATED scenario state change,SIMULATED
+300.0,machine,healthy,progressive_degradation,SIMULATED scenario state change,SIMULATED
+300.0,motor,healthy,progressive_degradation,SIMULATED scenario state change,SIMULATED
+300.0,machine,healthy,progressive_degradation,SIMULATED scenario state change,SIMULATED
+300.0,motor,healthy,progressive_degradation,SIMULATED scenario state change,SIMULATED
+300.0,machine,healthy,progressive_degradation,SIMULATED scenario state change,SIMULATED
+300.0,motor,healthy,progressive_degradation,SIMULATED scenario state change,SIMULATED
+300.0,machine,healthy,progressive_degradation,SIMULATED scenario state change,SIMULATED
+300.0,motor,healthy,progressive_degradation,SIMULATED scenario state change,SIMULATED
+300.0,machine,healthy,progressive_degradation,SIMULATED scenario state change,SIMULATED

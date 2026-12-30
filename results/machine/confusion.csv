@@ -1,0 +1,5 @@
+expected_first,driven_bearing,gearbox,inconclusive,motor
+driven_bearing,20,0,0,0
+gearbox,0,20,0,0
+inconclusive,0,0,40,0
+motor,0,0,0,20

@@ -1,0 +1,5 @@
+component,type,parent,sensor_ids,failure_modes,state,health_index,last_time,completeness,active_event,label,twin
+motor,motor,,current;tach;temp_motor,,progressive_degradation,,300.0,1.0,progressive_degradation,SIMULATED,
+gearbox,gearbox,,acc_gb_housing;temp_gb_oil,,healthy,,,1.0,,SIMULATED,
+driven_bearing,driven_bearing,,acc_driven;temp_driven,,healthy,,,1.0,,SIMULATED,
+machine,machine,,,,progressive_degradation,,300.0,1.0,progressive_degradation,SIMULATED,

@@ -38,3 +38,14 @@ and must be verified against the readme.
 - Loader, explicit metadata manifest contract, analysis runner, and real-window GearTwin replay were added. Runners skip with a plain message and write not-run artifacts when files or a verified manifest are absent.
 - Real-data cold-start, supervised, load-level, ablation, and replay results: **not run: data unavailable**. Simulated-versus-real comparison has simulated ratios only; real ratios are empty.
 - Dataset-specific rate, condition mapping, load levels, units, and tooth/speed facts remain unstated in the accessible Kaggle card. A metadata manifest must be transcribed from the dataset's included `readme2.docx` before any real analysis.
+
+## Day 14 motor and machine status (2026-12-30)
+
+- No suitable real motor time-series dataset was downloaded; the thermal fit and injected motor faults are **SIMULATED**.
+- The normalized first-order model estimates `alpha=a/C` and `beta=b/C`; `C=1` is a normalization because absolute capacity is not identifiable from these signals alone.
+- Four separate simulated profiles train the model and one separate profile is held out. Fault tests use 20 seeds per fault type and severity.
+- The `current`, `tach`/speed, and `temp_motor` entries were already present in the assumed SIMULATED sensor catalogue. MotorTwin is registered with these IDs by `scripts/run_motor_twin.py`.
+- MachineTwin now consumes the motor, gearbox, and driven-bearing Component interface; applies the assumed graph gains/delays; estimates throughput; and returns a CANDIDATE root chain or inconclusive when onsets overlap or data is missing.
+- `scripts/run_machine_scenarios.py` runs 20 seeds for each of five scenarios plus 30-minute healthy runs. Scenario outputs are SIMULATED and stored under `results/machine/`.
+- The all-seed injected event log and component transitions are in `event_log.csv` and `scenario_state_changes.csv`; `registry_final.csv` and the SQLite registry are a traceable representative run.
+- Maintenance rules, the self-contained status HTML, and the one-command demo summary are implemented in the optional extras.
