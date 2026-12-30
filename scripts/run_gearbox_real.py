@@ -125,9 +125,7 @@ def _write_empty_outputs(reason):
             ha="center", va="center", fontsize=13)
     ax.set_axis_off(); fig.savefig(ROOT / "figures/gearbox_real_summary.png", dpi=300, bbox_inches="tight")
     plt.close(fig)
-    pd.DataFrame([{"feature": name, "real_ratio": np.nan, "simulated_ratio": np.nan,
-                   "real_direction": "not run: data unavailable", "simulated_direction": "not run"}
-                  for name in FEATURE_NAMES]).to_csv(out / "simulated_comparison.csv", index=False)
+    _write_simulated_only_comparison(out)
 
 
 def _score_metrics(name, truth, scores, threshold):
@@ -238,10 +236,7 @@ def main():
 
 
 def _write_feature_comparison(outputs, frame, rows):
-    healthy = next(GearSimulator(1, seed=10).stream())
-    faulty = next(GearSimulator(1, events=[GearEvent("tooth_crack_or_chip", 0, 1, 1.0)], seed=10).stream())
-    h = feature_row(healthy["samples"], 20_000, healthy["rpm"], 24)
-    f = feature_row(faulty["samples"], 20_000, faulty["rpm"], 24)
+    h, f = _simulated_chip_pair()
     comparison = []
     for key in FEATURE_NAMES:
         sim_ratio = float(f[key] / max(abs(h[key]), 1e-12)) if np.isfinite(f[key]) and np.isfinite(h[key]) else np.nan
@@ -255,6 +250,24 @@ def _write_feature_comparison(outputs, frame, rows):
     pd.DataFrame(comparison).to_csv(outputs / "simulated_comparison.csv", index=False)
 
 
+def _simulated_chip_pair():
+    healthy = next(GearSimulator(1, seed=10).stream())
+    faulty = next(GearSimulator(1, events=[GearEvent("tooth_crack_or_chip", 0, 1, 1.0)], seed=10).stream())
+    return (feature_row(healthy["samples"], 20_000, healthy["rpm"], 24),
+            feature_row(faulty["samples"], 20_000, faulty["rpm"], 24))
+
+
+def _write_simulated_only_comparison(outputs):
+    healthy, faulty = _simulated_chip_pair()
+    rows = []
+    for key in FEATURE_NAMES:
+        ratio = float(faulty[key] / max(abs(healthy[key]), 1e-12)) if np.isfinite(faulty[key]) and np.isfinite(healthy[key]) else np.nan
+        rows.append({"feature": key, "real_ratio": np.nan, "simulated_ratio": ratio,
+                     "real_direction": "not run: data unavailable",
+                     "simulated_direction": "higher" if ratio > 1 else "lower" if ratio < 1 else "unavailable"})
+    pd.DataFrame(rows).to_csv(outputs / "simulated_comparison.csv", index=False)
+
+
 def _plot_real_summary(windows, labels, test_idx, scores, threshold):
     healthy_index = next((i for i, label in enumerate(labels) if label == HEALTHY_LABEL), None)
     faulty_index = next((i for i, label in enumerate(labels) if label != HEALTHY_LABEL), None)
@@ -264,13 +277,25 @@ def _plot_real_summary(windows, labels, test_idx, scores, threshold):
         window = windows[index]; x = window.samples - np.mean(window.samples)
         spectrum = np.abs(np.fft.rfft(x)); freq = np.fft.rfftfreq(len(x), 1.0 / window.metadata["sampling_rate_hz"])
         axes[0].plot(freq, spectrum, label=f"{label}: {window.metadata['recording_id']}", alpha=.8)
+        details = feature_row(window.samples, window.metadata["sampling_rate_hz"],
+                              window.metadata["shaft_speed_rpm"], window.metadata["tooth_count"])
+        if details["mesh_hz"] is not None and details["mesh_hz"] < freq[-1]:
+            axes[0].axvline(details["mesh_hz"], color="tab:red", alpha=.5, linestyle="--")
+            if details["shaft_hz"] is not None:
+                for side in (details["mesh_hz"] - details["shaft_hz"], details["mesh_hz"] + details["shaft_hz"]):
+                    axes[0].axvline(side, color="tab:orange", alpha=.35, linestyle=":")
     axes[0].set_xlim(0, min(2000, max(w.metadata["sampling_rate_hz"] for w in windows[:2]) / 2))
     axes[0].set_xlabel("Frequency (Hz)"); axes[0].set_ylabel("FFT magnitude"); axes[0].legend()
     axes[0].set_title("REAL gearbox spectrum; frequency markers require verified geometry", fontfamily="serif")
     if scores is not None:
-        axes[1].plot(np.arange(len(scores)), scores, linewidth=.8)
+        test_groups = np.asarray([windows[index].metadata["recording_id"] for index in test_idx])
+        test_labels = labels[test_idx]
+        faulty = np.flatnonzero(test_labels != HEALTHY_LABEL)
+        selected_group = test_groups[faulty[0]] if len(faulty) else test_groups[0]
+        selected = test_groups == selected_group
+        axes[1].plot(np.arange(int(selected.sum())), scores[selected], linewidth=.8)
         axes[1].axhline(threshold, color="tab:red", linestyle="--", label="healthy training threshold")
-        axes[1].set_title("Held-out Isolation Forest score", fontfamily="serif"); axes[1].legend()
+        axes[1].set_title(f"Held-out score over recording {selected_group}", fontfamily="serif"); axes[1].legend()
     else:
         axes[1].text(.5, .5, "No held-out detection scores", ha="center", va="center")
     axes[1].set_xlabel("Held-out window index"); axes[1].set_ylabel("Anomaly score")
