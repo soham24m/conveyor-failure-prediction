@@ -27,7 +27,13 @@ NOISE_SCALE_EPSILON = 1e-8  # Prevent zero scale for a constant synthetic baseli
 
 
 class BearingTwin(Component):
-    """Update a current-condition summary from each incoming machine message."""
+    """Update a current-condition summary from each incoming machine message.
+
+    How it decides: learn HEALTHY_MESSAGES baseline windows; add positive
+    normalized residual evidence to a one-sided CUSUM with CUSUM_DRIFT; alarm
+    at CUSUM_THRESHOLD. END_THRESHOLD clears an event, while duration and trend
+    constants distinguish transient from progressive behavior.
+    """
 
     def __init__(self):
         self.baseline_rms: list[float] = []

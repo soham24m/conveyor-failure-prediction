@@ -52,3 +52,12 @@
 - Overlapping first-fault onsets within five seconds and any active data gap make the machine result inconclusive. This deliberately favors abstention over choosing a source from weak evidence.
 - Machine throughput is the minimum estimated component capacity. Health-to-capacity mapping is a demonstration rule, not measured production throughput.
 - Maintenance thresholds in `src/components/decision.py` are rule-based demo values and are explicitly marked unvalidated.
+# Day 15 GUI and conveyor decisions
+
+- Started branch `day15-gui` from `day13-14-gearbox-motor` in an isolated `/private/tmp` worktree to preserve the existing dirty checkout.
+- Used FastAPI, Uvicorn, WebSockets, static HTML and locally bundled Plotly.js because those packages were installed and support two separate offline localhost processes.
+- Kept simulator fault truth out of the `/stream` frame; `/truth` is a separate route and the twin requests it only after the evaluation overlay is enabled.
+- Encoded raw accelerometer windows as base64 float32. Feature mode calls the existing shared bearing and gearbox feature functions.
+- Used a one-second outer sensor-message cadence; edge feature computation is CPU-bound, so high time scales may fall behind in raw mode.
+- Conveyor drive geometry and throughput scale are assumed constants; the twin uses named feature thresholds and emits candidate causes.
+- Skipped screenshots because Playwright is unavailable in the current environment.

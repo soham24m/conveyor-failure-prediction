@@ -49,3 +49,10 @@ and must be verified against the readme.
 - `scripts/run_machine_scenarios.py` runs 20 seeds for each of five scenarios plus 30-minute healthy runs. Scenario outputs are SIMULATED and stored under `results/machine/`.
 - The all-seed injected event log and component transitions are in `event_log.csv` and `scenario_state_changes.csv`; `registry_final.csv` and the SQLite registry are a traceable representative run.
 - Maintenance rules, the self-contained status HTML, and the one-command demo summary are implemented in the optional extras.
+# Day 15 status
+
+Branch `day15-gui` adds separate simulator and digital-twin localhost apps,
+sensor streaming, optional truth evaluation overlay, code map, walkthrough,
+and a simulated conveyor component. The conveyor results are written to
+`results/conveyor/metrics.csv`. GUI and conveyor thresholds and physical values
+remain demo assumptions. IMS replay is not wired into the GUI yet.

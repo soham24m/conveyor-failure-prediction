@@ -13,3 +13,7 @@ start,end,kind,component,severity,source,sensors,features,label
 300.0,,progressive_degradation,machine,0.0,detected,,"state,health_index",SIMULATED
 300.0,,progressive_degradation,motor,0.0,detected,"current,tach,temp_motor","state,health_index",SIMULATED
 300.0,,progressive_degradation,machine,0.0,detected,,"state,health_index",SIMULATED
+300.0,,progressive_degradation,motor,0.0,detected,"current,tach,temp_motor","state,health_index",SIMULATED
+300.0,,progressive_degradation,machine,0.0,detected,,"state,health_index",SIMULATED
+300.0,,progressive_degradation,motor,0.0,detected,"current,tach,temp_motor","state,health_index",SIMULATED
+300.0,,progressive_degradation,machine,0.0,detected,,"state,health_index",SIMULATED

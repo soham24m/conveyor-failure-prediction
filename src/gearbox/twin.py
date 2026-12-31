@@ -33,7 +33,12 @@ SCALE_FLOOR = 1e-8  # Prevent division by zero in learned baseline spread.
 
 
 class GearTwin(Component):
-    """Track gear mesh and sidebands using the shared component contract."""
+    """Track gear mesh and sidebands using the shared component contract.
+
+    How it decides: learn a ten-message healthy baseline for GMF, sideband,
+    FM4, and sideband-level factor, then accumulate normalized positive evidence
+    using the shared CUSUM_DRIFT/CUSUM_THRESHOLD and hysteresis constants.
+    """
 
     def __init__(self):
         self.baseline: list[tuple[float, float]] = []

@@ -14,18 +14,28 @@ HEALTH_TO_CAPACITY_SCALE = 0.01
 
 
 class MachineTwin:
-    """Hold component twins and summarize their latest conditions."""
+    """Hold component twins and summarize their latest conditions.
+
+    How it decides: pick the highest-priority reported state, estimate capacity
+    from component health, and name a first-failing CANDIDATE only when onset
+    times are separated by more than ROOT_CAUSE_TIE_WINDOW_S and no data gap
+    exists. Coupling effects use the configured ASSUMED gains and delays.
+    """
 
     def __init__(self, components: list[Component]):
         self.components = components
         self.latest: dict[str, dict] = {}
         self.onsets: dict[str, float] = {}
-        self.dependencies = yaml.safe_load(open("config/machine.yaml", encoding="utf-8"))["dependencies"]
+        cfg = yaml.safe_load(open("config/machine.yaml", encoding="utf-8"))
+        self.dependencies = cfg["dependencies"]
+        self.nominal_throughput_kg_s = float(cfg.get("nominal_throughput_kg_s", 30.0))
 
     def ingest(self, messages: dict[str, dict]) -> dict:
         """Ingest messages keyed by component name, updating provided components."""
         for component in self.components:
             key = component.current_condition().get("component")
+            if key == "bearing":
+                key = "driven_bearing"
             if key in messages:
                 self.latest[key] = component.ingest(messages[key])
                 if self.latest[key].get("state") not in {"healthy", "recovered"}:
@@ -39,8 +49,12 @@ class MachineTwin:
 
         Coupling and capacity rules are SIMULATED assumptions from config/machine.yaml.
         """
-        conditions = [self.latest.get(component.current_condition().get("component"),
-                                      component.current_condition()) for component in self.components]
+        conditions = []
+        for component in self.components:
+            key = component.current_condition().get("component")
+            if key == "bearing": key = "driven_bearing"
+            condition = self.latest.get(key, component.current_condition())
+            conditions.append({**condition, "component": key})
         if not conditions:
             return {"time": None, "state": "healthy", "components_not_healthy": [], "reason": "No components configured.", "throughput": 1.0, "first_failing_candidate": None, "root_cause_chain": []}
         worst = max(conditions, key=lambda item: STATE_PRIORITY.get(item.get("state", "healthy"), 0))
@@ -61,7 +75,11 @@ class MachineTwin:
         ordered_onsets = sorted((self.onsets[key], key) for key in active if key in self.onsets)
         tied = len(ordered_onsets) > 1 and ordered_onsets[1][0] - ordered_onsets[0][0] <= ROOT_CAUSE_TIE_WINDOW_S
         candidate = ordered_onsets[0][1] if ordered_onsets and not tied and not uncertain else None
-        throughput = min(capacities, default=1.0)
+        throughput_factor = min(capacities, default=1.0)
+        conveyor = self.latest.get("conveyor")
+        nominal = self.nominal_throughput_kg_s
+        belt_rate = float(conveyor.get("throughput_kg_s", nominal)) if conveyor else nominal
+        throughput = max(0.0, min(1.0, belt_rate / max(nominal, 1e-9))) * throughput_factor
         state = "inconclusive" if tied or uncertain else worst.get("state", "healthy")
         reason = ("Evidence is weak because component onsets overlap." if tied else
                   "Evidence is incomplete because a component has a data gap." if uncertain else
@@ -80,12 +98,14 @@ class MachineTwin:
     @staticmethod
     def _candidate_chain(candidate, effects):
         source_phrase = {"motor": "motor overload or overheating", "gearbox": "gear fault",
-                         "driven_bearing": "bearing fault"}.get(candidate, candidate)
+                         "driven_bearing": "bearing fault", "conveyor": "conveyor fault"}.get(candidate, candidate)
         chain = [source_phrase]
         active = [item["effect"] for item in effects if item["source"] == candidate]
         if "gearbox_load_increase" in active: chain.append("gearbox load increase")
         if "current_ripple" in active: chain.append("motor current ripple rise")
         if "vibration_leakage" in active: chain.append("neighbouring vibration rise")
+        if "belt_speed_drop" in active: chain.append("belt speed drop")
+        if "motor_current_temperature_rise" in active: chain.append("motor current and temperature rise")
         return chain
 
     def propagated_effects(self, time_s: float) -> list[dict]:

@@ -1,7 +1,11 @@
 label: SIMULATED; assumed dependency graph and coupling values
 nominal_throughput: 1.0
+nominal_throughput_kg_s: 30.0
 dependencies:
   - {source: motor, target: gearbox, effect: gearbox_load_increase, gain: 0.25, delay_s: 8}
   - {source: gearbox, target: motor, effect: current_ripple, gain: 0.35, delay_s: 3}
   - {source: gearbox, target: driven_bearing, effect: vibration_leakage, gain: 0.20, delay_s: 2}
   - {source: driven_bearing, target: gearbox, effect: vibration_leakage, gain: 0.20, delay_s: 2}
+  - {source: motor, target: conveyor, effect: belt_speed_drop, gain: 0.25, delay_s: 8}
+  - {source: conveyor, target: motor, effect: motor_current_temperature_rise, gain: 0.35, delay_s: 3}
+  - {source: conveyor, target: gearbox, effect: gearbox_load_increase, gain: 0.20, delay_s: 2}

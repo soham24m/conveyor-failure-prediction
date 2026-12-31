@@ -1,5 +1,67 @@
 # Industrial Physical AI: bearing failure prediction
 
+## GUI
+
+Run both independent localhost apps:
+
+```bash
+python scripts/run_gui.py
+```
+
+- Physical AI Simulator: `http://127.0.0.1:8001`
+- Digital Twin Monitor: `http://127.0.0.1:8002`
+- The simulator produces sensor data and displays its own ground truth.
+- The monitor consumes the sensor stream and estimates component and machine health.
+- The monitor never receives ground truth unless the separate evaluation overlay is enabled.
+- The pages use locally bundled Plotly.js and work offline.
+
+Screenshots were skipped because Playwright is not installed in this environment.
+See [docs/GUI.md](docs/GUI.md), [docs/CODE_MAP.md](docs/CODE_MAP.md), and
+[docs/WALKTHROUGH.md](docs/WALKTHROUGH.md) for the app routes and code paths.
+
+**Limitations:** data is simulated except for prior offline IMS analyses; the
+conveyor and machine couplings are assumed; one machine is modeled; both apps
+bind to localhost and have no authentication; real IMS replay is not connected
+to this GUI branch.
+
+## Conveyor
+
+The conveyor component models belt speed, pulley speed, belt-scale throughput,
+idler vibration, and idler temperature. Its assumed faults are belt slip, belt
+damage, idler seizure, material jam, and mistracking. The conveyor twin ranks
+rule-based candidate causes; these signals are **SIMULATED** and the couplings
+are **ASSUMED**.
+
+Run the component batch:
+
+```bash
+python scripts/run_conveyor_twin.py
+```
+
+| Fault | Severity | Detection | Mean delay (s) | Correct cause | False alarms / hr |
+|---|---:|---:|---:|---:|---:|
+| Belt slip | 0.2 | 100% | 3.00 | 100% | 0.00 |
+| Belt slip | 0.4 | 100% | 1.00 | 100% | 0.00 |
+| Belt slip | 0.6 | 100% | 0.00 | 100% | 0.00 |
+| Belt damage | 0.2 | 100% | 6.15 | 100% | 0.00 |
+| Belt damage | 0.4 | 100% | 2.00 | 100% | 0.00 |
+| Belt damage | 0.6 | 100% | 1.00 | 100% | 0.00 |
+| Idler seizure | 0.2 | 100% | 2.00 | 100% | 0.00 |
+| Idler seizure | 0.4 | 100% | 0.00 | 100% | 0.00 |
+| Idler seizure | 0.6 | 100% | 0.00 | 100% | 0.00 |
+| Material jam | 0.2 | 100% | 1.00 | 100% | 0.00 |
+| Material jam | 0.4 | 100% | 0.00 | 100% | 0.00 |
+| Material jam | 0.6 | 100% | 0.00 | 100% | 0.00 |
+| Mistracking | 0.2 | 100% | 14.00 | 100% | 0.00 |
+| Mistracking | 0.4 | 100% | 4.00 | 100% | 0.00 |
+| Mistracking | 0.6 | 100% | 2.00 | 100% | 0.00 |
+
+Takeaway: the assumed features separated all simulated cases in these 20-seed
+batches, but the perfect cause rate and zero false alarms reflect this
+simulator’s built-in signatures and do not establish real conveyor performance.
+
+![SIMULATED conveyor twin evidence](figures/conveyor_twin_timeline.png)
+
 This repository contains an earlier Day 4/5 synthetic experiment and a new,
 teaching-oriented bearing pipeline. The new pipeline extracts eleven vibration
 features, fits baseline-only anomaly detectors, applies a five-snapshot alarm

@@ -29,7 +29,13 @@ MOTOR_DATA_GAP_MULTIPLIER = 1.5
 
 
 class MotorTwin(Component):
-    """Compare measured winding temperature with a first-order thermal model."""
+    """Compare measured winding temperature with a first-order thermal model.
+
+    How it decides: learn MOTOR_BASELINE_MESSAGES residuals, accumulate positive
+    normalized residuals to MOTOR_CUSUM_THRESHOLD, and clear only after
+    MOTOR_CLEAR_MESSAGES satisfy both named hysteresis thresholds. High current
+    is transient; a sustained rising residual is progressive degradation.
+    """
 
     def __init__(self, model: ThermalModel):
         self.model = model

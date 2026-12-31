@@ -1,0 +1,16 @@
+label,fault,severity,trials,detection_rate,mean_delay_s,false_alarms_per_healthy_hour,correct_cause_rate,missed
+SIMULATED,belt_slip,0.2,20,1.0,3.0,0.0,1.0,0
+SIMULATED,belt_slip,0.4,20,1.0,1.0,0.0,1.0,0
+SIMULATED,belt_slip,0.6,20,1.0,0.0,0.0,1.0,0
+SIMULATED,belt_damage,0.2,20,1.0,6.15,0.0,1.0,0
+SIMULATED,belt_damage,0.4,20,1.0,2.0,0.0,1.0,0
+SIMULATED,belt_damage,0.6,20,1.0,1.0,0.0,1.0,0
+SIMULATED,idler_seizure,0.2,20,1.0,2.0,0.0,1.0,0
+SIMULATED,idler_seizure,0.4,20,1.0,0.0,0.0,1.0,0
+SIMULATED,idler_seizure,0.6,20,1.0,0.0,0.0,1.0,0
+SIMULATED,material_jam,0.2,20,1.0,1.0,0.0,1.0,0
+SIMULATED,material_jam,0.4,20,1.0,0.0,0.0,1.0,0
+SIMULATED,material_jam,0.6,20,1.0,0.0,0.0,1.0,0
+SIMULATED,mistracking,0.2,20,1.0,14.0,0.0,1.0,0
+SIMULATED,mistracking,0.4,20,1.0,4.0,0.0,1.0,0
+SIMULATED,mistracking,0.6,20,1.0,2.0,0.0,1.0,0

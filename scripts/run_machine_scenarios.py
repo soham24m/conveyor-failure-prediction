@@ -23,7 +23,8 @@ SCENARIO_ONSET_S = 300
 OVERLAP_ONSET_DELTA_S = 2
 BEARING_TRANSIENT_DURATION_S = 30
 SENSOR_DROPOUT_DURATION_S = 20
-SCENARIOS = ("motor_cooling_loss", "gear_chip", "bearing_impact", "two_overlapping_faults", "sensor_dropout")
+SCENARIOS = ("motor_cooling_loss", "gear_chip", "bearing_impact", "two_overlapping_faults", "sensor_dropout",
+             "conveyor_jam_motor_overheating", "belt_slip_gearbox_healthy")
 HEALTHY_STATES = {"healthy", "recovered"}
 FAULT_STATES = {"transient_event", "progressive_degradation", "data_gap"}
 
@@ -62,11 +63,18 @@ def _fault_state(scenario, component, t, onset, seed):
             return "progressive_degradation", 50.0, "SIMULATED chip in overlap scenario"
     if scenario == "sensor_dropout" and component == "gearbox" and event <= t < event + SENSOR_DROPOUT_DURATION_S:
         return "data_gap", 0.0, "SIMULATED gearbox sensor dropout burst"
+    if scenario == "conveyor_jam_motor_overheating":
+        if component == "conveyor" and t >= event:
+            return "transient_event", 45.0, "SIMULATED conveyor material jam"
+        if component == "motor" and t >= event + 20:
+            return "progressive_degradation", 45.0, "SIMULATED motor overheating after conveyor jam"
+    if scenario == "belt_slip_gearbox_healthy" and component == "conveyor" and t >= event:
+        return "progressive_degradation", 40.0, "SIMULATED belt slip; gearbox remains healthy"
     return "healthy", 0.0, "SIMULATED healthy component"
 
 
 def run_trial(scenario, seed, duration=SIMULATED_DURATION_S):
-    components = [ScenarioComponent(name) for name in ("motor", "gearbox", "driven_bearing")]
+    components = [ScenarioComponent(name) for name in ("motor", "gearbox", "driven_bearing", "conveyor")]
     machine = MachineTwin(components)
     records = []; onset = SCENARIO_ONSET_S
     for t in range(duration):
@@ -80,7 +88,8 @@ def run_trial(scenario, seed, duration=SIMULATED_DURATION_S):
                   "candidate": (output.get("first_failing_candidate") or {}).get("component") or "inconclusive",
                   "root_cause_chain": " -> ".join(output.get("root_cause_chain", [])),
                   "motor_state": components[0].latest["state"], "gearbox_state": components[1].latest["state"],
-                  "bearing_state": components[2].latest["state"], "label": "SIMULATED"}
+                  "bearing_state": components[2].latest["state"], "conveyor_state": components[3].latest["state"],
+                  "label": "SIMULATED"}
         records.append(record)
     return records, machine
 
@@ -90,7 +99,9 @@ def _expected(scenario):
             "gear_chip": ("gearbox", "gear fault", "motor current ripple rise"),
             "bearing_impact": ("driven_bearing", "bearing fault", "neighbouring vibration rise"),
             "two_overlapping_faults": ("inconclusive",),
-            "sensor_dropout": ("inconclusive",)}[scenario]
+            "sensor_dropout": ("inconclusive",),
+            "conveyor_jam_motor_overheating": ("conveyor", "conveyor fault", "motor current and temperature rise", "gearbox load increase"),
+            "belt_slip_gearbox_healthy": ("conveyor", "conveyor fault")}[scenario]
 
 
 def _measure(scenario, records, seed):
@@ -126,7 +137,8 @@ def main():
             previous = None
             for row in records:
                 for component, key in (("motor", "motor_state"), ("gearbox", "gearbox_state"),
-                                       ("driven_bearing", "bearing_state"), ("machine", "machine_state")):
+                                       ("driven_bearing", "bearing_state"), ("conveyor", "conveyor_state"),
+                                       ("machine", "machine_state")):
                     current = row[key]
                     old = previous.get(key) if previous else "healthy"
                     if current != old:
@@ -168,25 +180,29 @@ def _scenario_events(scenario, seed):
                                     ("gearbox", event_time + OVERLAP_ONSET_DELTA_S, "gear chip injected")],
         "sensor_dropout": [("gearbox", event_time, "sensor dropout started"),
                            ("gearbox", event_time + SENSOR_DROPOUT_DURATION_S, "sensor dropout ended")],
+        "conveyor_jam_motor_overheating": [("conveyor", event_time, "material jam injected"),
+                                            ("motor", event_time + 20, "motor overheating propagated")],
+        "belt_slip_gearbox_healthy": [("conveyor", event_time, "belt slip injected")],
     }
     return [{"scenario": scenario, "seed": seed, "component": component, "time": time_s,
              "event": event, "label": "SIMULATED"} for component, time_s, event in events[scenario]]
 
 
 def _make_figures(representative, trials, confusion):
-    fig, axes = plt.subplots(len(SCENARIOS), 1, figsize=(11, 10), sharex=True)
+    fig, axes = plt.subplots(len(SCENARIOS), 1, figsize=(11, 12), sharex=True)
     state_codes = {"healthy": 0, "recovered": 0, "transient_event": 1, "progressive_degradation": 2,
                    "data_gap": 3, "inconclusive": 4}
     for ax, scenario in zip(axes, SCENARIOS):
         frame = pd.DataFrame(representative[scenario])
         for column, label in (("motor_state", "motor"), ("gearbox_state", "gearbox"),
-                              ("bearing_state", "bearing"), ("machine_state", "machine")):
+                              ("bearing_state", "bearing"), ("conveyor_state", "conveyor"), ("machine_state", "machine")):
             ax.step(frame["time"] / 60, frame[column].map(state_codes), where="post", label=label, linewidth=1)
         ax.plot(frame["time"] / 60, 4 * (1 - frame["throughput"]), color="black", alpha=.55, label="4 x (1-throughput)")
         ax.set_ylabel(scenario.replace("_", "\n")); ax.set_yticks([0, 1, 2, 3, 4])
     axes[0].legend(ncol=5, fontsize=8); axes[-1].set_xlabel("Simulated minutes")
     fig.suptitle("SIMULATED machine scenarios; state and scaled throughput strips", fontfamily="serif")
-    fig.tight_layout(); fig.savefig(ROOT / "figures/machine_scenarios.png", dpi=300); plt.close(fig)
+    fig.tight_layout(); fig.savefig(ROOT / "figures/machine_scenarios.png", dpi=300)
+    fig.savefig(ROOT / "figures/machine_scenarios_with_conveyor.png", dpi=300); plt.close(fig)
     fig, ax = plt.subplots(figsize=(6, 4)); image = ax.imshow(confusion.to_numpy(), cmap="Blues")
     ax.set_xticks(range(len(confusion.columns)), confusion.columns, rotation=30, ha="right")
     ax.set_yticks(range(len(confusion.index)), confusion.index)
@@ -202,13 +218,15 @@ def _write_registry(records, output):
     for component, sensors in (("motor", ["current", "tach", "temp_motor"]),
                                ("gearbox", ["acc_gb_housing", "temp_gb_oil"]),
                                ("driven_bearing", ["acc_driven", "temp_driven"]),
+                               ("conveyor", ["belt_speed", "belt_scale", "acc_idler", "temp_idler"]),
                                ("machine", [])):
         registry.register(component, "machine" if component == "machine" else component,
                           sensor_ids=sensors)
-    previous = {name: "healthy" for name in ("motor", "gearbox", "driven_bearing", "machine")}
+    previous = {name: "healthy" for name in ("motor", "gearbox", "driven_bearing", "conveyor", "machine")}
     for row in records:
         for component, key in (("motor", "motor_state"), ("gearbox", "gearbox_state"),
-                               ("driven_bearing", "bearing_state"), ("machine", "machine_state")):
+                               ("driven_bearing", "bearing_state"), ("conveyor", "conveyor_state"),
+                               ("machine", "machine_state")):
             state = row[key]
             if state != previous[component]:
                 registry.update_state(component, row["time"], state, None, "SIMULATED scenario state change", "SIMULATED")

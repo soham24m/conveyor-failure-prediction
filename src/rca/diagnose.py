@@ -15,11 +15,49 @@ CAUSE_SCORE_THRESHOLD = 0.55  # A candidate must reach this normalized rule scor
 INCONCLUSIVE_MARGIN = 0.12  # Close top scores are ambiguous and reported inconclusive.
 HEALTHY_SCORE = 0.6  # Healthy passes the shared 0.55 score threshold when evidence stays near baseline.
 HEALTHY_RATIO_LIMIT = 1.5  # Scores below this ratio are treated as ordinary baseline variation.
+CONVEYOR_CAUSE_SCORE_THRESHOLD = 0.55
+
+
+def diagnose_conveyor(features: dict, twin_state: str | None = None) -> dict:
+    """Rank conveyor candidates from normalized belt and idler evidence.
+
+    The input is a ConveyorTwin feature summary. Outputs are explicitly
+    candidate causes; thresholds are assumed and are not field validated.
+    """
+    slip = float(features.get("slip_ratio", 0.0))
+    periodicity = float(features.get("belt_revolution_periodicity", 0.0))
+    rms = float(features.get("idler_rms_ratio", 1.0))
+    envelope = float(features.get("envelope_energy_ratio", 1.0))
+    throughput = float(features.get("throughput_deviation", 0.0))
+    temp = float(features.get("idler_temperature_rate_c_s", 0.0))
+    temp_rise = float(features.get("idler_temperature_rise_c", 0.0))
+    current = float(features.get("current_ratio", 1.0))
+    scores = {"belt_slip": min(1.0, slip / .08),
+              "belt_damage": min(1.0, max(periodicity, envelope / 3) / .8),
+              "idler_seizure": min(1.0, (rms / 2 + max(temp, 0) / .3 + temp_rise / .1) / 1.2),
+              "material_jam": min(1.0, (throughput + max(current - 1, 0)) / .4),
+              "mistracking": min(1.0, periodicity / .9 + max(current - 1, 0) * .2)}
+    ranked = sorted(scores, key=scores.get, reverse=True)
+    likely = ranked[0] if scores[ranked[0]] >= CONVEYOR_CAUSE_SCORE_THRESHOLD else "inconclusive"
+    evidence = {"belt_slip": f"slip ratio {slip:.3f}",
+                "belt_damage": f"belt periodicity {periodicity:.2f}, envelope ratio {envelope:.2f}",
+                "idler_seizure": f"idler RMS ratio {rms:.2f}, temperature rate {temp:.3f} °C/s, temperature rise {temp_rise:.2f} °C",
+                "material_jam": f"throughput deviation {throughput:.1%}, current ratio {current:.2f}",
+                "mistracking": f"belt periodicity {periodicity:.2f}, current ratio {current:.2f}"}
+    return {"likely_cause": likely,
+            "display": f"{likely.replace('_', ' ')} {'wear' if twin_state == 'progressive_degradation' else 'transient' if twin_state == 'transient_event' else ''}".strip(),
+            "ranked": [{"cause": cause, "score": float(scores[cause]), "evidence": evidence[cause]} for cause in ranked],
+            "label": "CANDIDATE" if likely != "inconclusive" else "inconclusive"}
 
 
 def diagnose(window, rpm: float, healthy_reference: dict[str, float],
              twin_state: str | None = None) -> dict:
-    """Rank likely causes and attach transient/wear wording from an optional twin state."""
+    """Rank likely bearing causes and attach transient/wear wording.
+
+    How it decides: compare envelope defect lines, impulsiveness, friction, and
+    shaft harmonics to a healthy reference; require CAUSE_SCORE_THRESHOLD and
+    INCONCLUSIVE_MARGIN before presenting one candidate.
+    """
     ratio = relative_signatures(window, rpm, healthy_reference)
     # Race and roller causes use defect-frequency line families with harmonics.
     line_scores = {"outer_race": max(ratio["bpfo"] - 1, 0),

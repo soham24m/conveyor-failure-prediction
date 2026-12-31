@@ -13,3 +13,8 @@ sensors:
   - {sensor_id: temp_gb_output, type: temperature, component_id: gb_output_bearing, location: output bearing housing, quantity: temperature, unit: degC, fs: 1, bits: 16, range: [-20, 150], mounting: surface bonded}
   - {sensor_id: temp_driven, type: temperature, component_id: driven_bearing, location: driven bearing housing, quantity: temperature, unit: degC, fs: 1, bits: 16, range: [-20, 150], mounting: surface bonded}
   - {sensor_id: load, type: torque_sensor, component_id: driven_shaft, location: driven shaft coupling, quantity: torque, unit: Nm, fs: 10, bits: 16, range: [0, 500], mounting: inline torque transducer}
+  - {sensor_id: belt_speed, type: encoder, component_id: conveyor, location: drive pulley, quantity: belt speed, unit: m/s, fs: 1, bits: 16, range: [0, 10], mounting: encoder wheel}
+  - {sensor_id: tail_speed, type: encoder, component_id: conveyor, location: tail pulley, quantity: pulley speed, unit: rpm, fs: 1, bits: 16, range: [0, 500], mounting: shaft encoder}
+  - {sensor_id: belt_scale, type: belt_scale, component_id: conveyor, location: carrying belt, quantity: throughput, unit: kg/s, fs: 1, bits: 16, range: [0, 1000], mounting: load cell frame}
+  - {sensor_id: acc_idler, type: accelerometer, component_id: conveyor, location: idler bearing housing, quantity: vibration acceleration, unit: m/s^2, fs: 20000, bits: 16, range: [-50, 50], mounting: stud mounted radial}
+  - {sensor_id: temp_idler, type: temperature, component_id: conveyor, location: idler bearing housing, quantity: temperature, unit: degC, fs: 1, bits: 16, range: [-20, 150], mounting: surface bonded}
