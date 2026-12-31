@@ -31,7 +31,8 @@ class MachineSimulator:
     def __init__(self, duration_s: int, *, events: list[Event] | None = None,
                  progressive_start_s: float | None = None, progressive_severity: float = 1.0,
                  speed_profile: str = "constant", dropout_probability: float = DROP_PROBABILITY,
-                 seed: int = 2026):
+                 seed: int = 2026, base_rpm: float = BASE_RPM, base_load: float = BASE_LOAD,
+                 noise_std: float = BASE_NOISE_STD):
         if duration_s <= 0 or not 0 <= dropout_probability < 1:
             raise ValueError("duration_s must be positive and dropout_probability in [0, 1)")
         if speed_profile not in {"constant", "ramp"}:
@@ -42,13 +43,16 @@ class MachineSimulator:
         self.progressive_severity = progressive_severity
         self.speed_profile = speed_profile
         self.dropout_probability = dropout_probability
+        self.base_rpm = float(base_rpm)
+        self.base_load = float(base_load)
+        self.noise_std = float(noise_std)
         self.rng = np.random.default_rng(seed)
 
     def rpm_at(self, time_s: float) -> float:
         """Return constant rpm or the named slow ramp profile."""
         if self.speed_profile == "ramp":
-            return BASE_RPM + RAMP_RPM_PER_MINUTE * time_s / 60.0
-        return BASE_RPM
+            return self.base_rpm + RAMP_RPM_PER_MINUTE * time_s / 60.0
+        return self.base_rpm
 
     def defect_frequency_hz(self, rpm: float) -> float:
         """Return assumed BPFO from current shaft speed, so a ramp shifts BPFO."""
@@ -70,11 +74,11 @@ class MachineSimulator:
                 continue
             t0 = second * MESSAGE_PERIOD_S
             rpm = self.rpm_at(t0)
-            load = BASE_LOAD
+            load = self.base_load
             t = t0 + np.arange(SAMPLES_PER_MESSAGE) / SAMPLE_RATE_HZ
             shaft_hz = rpm / 60.0
             x = (SHAFT_AMPLITUDE * np.sin(2 * np.pi * shaft_hz * t)
-                 + self.rng.normal(0, BASE_NOISE_STD, SAMPLES_PER_MESSAGE))
+                 + self.rng.normal(0, self.noise_std, SAMPLES_PER_MESSAGE))
             bpfo_hz = self.defect_frequency_hz(rpm)
             x += 0.05 * np.maximum(0, np.sin(2 * np.pi * bpfo_hz * t)) * np.sin(2 * np.pi * RESONANCE_HZ * t)
             if self.progressive_start_s is not None and t0 >= self.progressive_start_s:

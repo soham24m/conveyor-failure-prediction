@@ -6,3 +6,5 @@ data/gearbox/
 results/real/*
 !results/real/.gitkeep
 results/mplconfig/
+data/sessions/
+results/gui/

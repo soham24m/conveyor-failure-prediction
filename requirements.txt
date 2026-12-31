@@ -3,4 +3,8 @@ scipy
 pandas
 scikit-learn
 matplotlib
+fastapi
+uvicorn
+websockets
+plotly
 pytest
